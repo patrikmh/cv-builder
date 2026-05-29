@@ -1,0 +1,235 @@
+{
+  "id": "project-1780086228611-1",
+  "name": "Untitled CV",
+  "version": 1,
+  "canvas": {
+    "pageSize": "A4",
+    "orientation": "portrait",
+    "scale": 1
+  },
+  "theme": {
+    "id": "professional-blue",
+    "name": "Dark Mode",
+    "primaryColor": "#60a5fa",
+    "secondaryColor": "#94a3b8",
+    "headingColor": "#f1f5f9",
+    "bodyColor": "#cbd5e1",
+    "accentColor": "#38bdf8",
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "headingFont": "Inter, system-ui, sans-serif",
+    "fontSize": 14,
+    "lineHeight": 1.5,
+    "margins": {
+      "top": 20,
+      "right": 20,
+      "bottom": 20,
+      "left": 20
+    },
+    "backgroundColor": "#0f172a",
+    "headerBackgroundColor": "#1e293b",
+    "headerTextColor": "#f1f5f9",
+    "sidebarColor": "#1e293b",
+    "sectionDividerColor": "#60a5fa",
+    "borderColor": "#334155",
+    "linkColor": "#60a5fa"
+  },
+  "components": {
+    "comp-1780086236669-3": {
+      "id": "comp-1780086236669-3",
+      "type": "section",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "100%",
+        "height": "auto"
+      },
+      "style": {
+        "marginTop": 16,
+        "marginBottom": 8
+      },
+      "content": {
+        "title": "New Section"
+      },
+      "children": []
+    },
+    "comp-1780086237744-4": {
+      "id": "comp-1780086237744-4",
+      "type": "experience-item",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "100%",
+        "height": "auto"
+      },
+      "style": {
+        "marginBottom": 12
+      },
+      "content": {
+        "role": "Job Title",
+        "company": "Company Name",
+        "startDate": "2020",
+        "endDate": "2024",
+        "current": false,
+        "bullets": [
+          "Key achievement or responsibility",
+          "Another accomplishment"
+        ],
+        "location": "City"
+      },
+      "children": []
+    },
+    "comp-1780086238819-5": {
+      "id": "comp-1780086238819-5",
+      "type": "education-item",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "100%",
+        "height": "auto"
+      },
+      "style": {
+        "marginBottom": 12
+      },
+      "content": {
+        "degree": "Degree Name",
+        "school": "University Name",
+        "year": "2016 – 2020",
+        "honors": ""
+      },
+      "children": []
+    },
+    "comp-1780086241045-8": {
+      "id": "comp-1780086241045-8",
+      "type": "columns",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "100%",
+        "height": "auto"
+      },
+      "style": {
+        "marginBottom": 12
+      },
+      "content": {
+        "count": 2,
+        "gap": 24
+      },
+      "children": [
+        "comp-1780086241045-6",
+        "comp-1780086241045-7"
+      ]
+    },
+    "comp-1780086241045-6": {
+      "id": "comp-1780086241045-6",
+      "type": "column",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "50%",
+        "height": "auto"
+      },
+      "style": {},
+      "content": {},
+      "children": []
+    },
+    "comp-1780086241045-7": {
+      "id": "comp-1780086241045-7",
+      "type": "column",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "50%",
+        "height": "auto"
+      },
+      "style": {},
+      "content": {},
+      "children": []
+    },
+    "comp-1780086242119-9": {
+      "id": "comp-1780086242119-9",
+      "type": "row",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "100%",
+        "height": "auto"
+      },
+      "style": {
+        "marginBottom": 12
+      },
+      "content": {
+        "gap": 16,
+        "alignItems": "stretch",
+        "justifyContent": "flex-start"
+      },
+      "children": []
+    },
+    "comp-1780086415835-10": {
+      "id": "comp-1780086415835-10",
+      "type": "section",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": "100%",
+        "height": "auto"
+      },
+      "style": {
+        "marginTop": 16,
+        "marginBottom": 8
+      },
+      "content": {
+        "title": "New Section"
+      },
+      "children": []
+    }
+  },
+  "componentOrder": [
+    "comp-1780086415835-10",
+    "comp-1780086236669-3",
+    "comp-1780086237744-4",
+    "comp-1780086238819-5",
+    "comp-1780086241045-8",
+    "comp-1780086242119-9"
+  ],
+  "groups": {},
+  "pages": [
+    {
+      "pageNumber": 1,
+      "componentIds": []
+    }
+  ],
+  "formData": {
+    "header": {
+      "name": "",
+      "title": "",
+      "contact": {}
+    },
+    "summary": "",
+    "experience": [],
+    "education": [],
+    "skills": [],
+    "projects": [],
+    "certifications": [],
+    "languages": [],
+    "references": [],
+    "otherSections": []
+  },
+  "createdAt": "2026-05-29T20:23:48.611Z",
+  "updatedAt": "2026-05-29T20:27:00.393Z"
+}

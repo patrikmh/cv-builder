@@ -1,0 +1,143 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: https://a2ui.org/composer/#a2ui-composer
+  - banner [ref=e3]:
+    - navigation "Header" [ref=e4]:
+      - link "A2UI" [ref=e5] [cursor=pointer]:
+        - /url: https://a2ui.org/
+        - img "logo" [ref=e6]
+      - generic [ref=e8]:
+        - generic [ref=e10]: A2UI
+        - generic:
+          - generic: A2UI Composer ⭐
+      - generic [ref=e11]:
+        - radio "Switch to dark mode"
+        - generic "Switch to dark mode" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+        - radio "Switch to light mode"
+      - dialog [ref=e15]:
+        - search [ref=e16]:
+          - generic [ref=e17]:
+            - textbox "Search" [ref=e18]
+            - generic:
+              - img
+            - navigation "Search":
+              - button "Clear":
+                - img
+          - generic [ref=e20]: Initializing search
+      - link "google/A2UI 15k 1.2k" [ref=e22] [cursor=pointer]:
+        - /url: https://github.com/google/A2UI
+        - img [ref=e24]
+        - generic [ref=e26]:
+          - text: google/A2UI
+          - list:
+            - listitem: 15k
+            - listitem: 1.2k
+  - generic [ref=e27]:
+    - main [ref=e28]:
+      - generic [ref=e29]:
+        - navigation "Navigation" [ref=e33]:
+          - generic [ref=e34]: A2UI
+          - list [ref=e35]:
+            - listitem [ref=e36]:
+              - link "Home" [ref=e37] [cursor=pointer]:
+                - /url: https://a2ui.org/
+                - generic [ref=e38]: Home
+            - listitem [ref=e39]:
+              - generic [ref=e41]: Introduction & FAQ
+            - listitem [ref=e43]:
+              - link "Quickstart" [ref=e44] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/
+                - generic [ref=e45]: Quickstart
+            - listitem [ref=e46]:
+              - link "A2UI Composer ⭐" [ref=e47] [cursor=pointer]:
+                - /url: https://a2ui.org/composer/
+                - generic [ref=e48]: A2UI Composer ⭐
+            - listitem [ref=e49]:
+              - generic [ref=e51]: Concepts
+            - listitem [ref=e53]:
+              - generic [ref=e55]: Guides
+            - listitem [ref=e57]:
+              - generic [ref=e59]: Reference
+            - listitem [ref=e61]:
+              - generic [ref=e63]: Specifications
+            - listitem [ref=e65]:
+              - generic [ref=e67]: Ecosystem
+            - listitem [ref=e69]:
+              - link "Roadmap" [ref=e70] [cursor=pointer]:
+                - /url: https://a2ui.org/roadmap/
+                - generic [ref=e71]: Roadmap
+        - navigation "Table of contents" [ref=e75]:
+          - generic [ref=e76]: Table of contents
+          - list [ref=e77]:
+            - listitem [ref=e78]:
+              - link "What it does" [ref=e79] [cursor=pointer]:
+                - /url: https://a2ui.org/composer/#what-it-does
+                - generic [ref=e80]: What it does
+        - article [ref=e82]:
+          - link "View source of this page" [ref=e83] [cursor=pointer]:
+            - /url: https://github.com/google/A2UI/raw/main/docs/composer.md
+            - img [ref=e84]
+          - heading "A2UI Composer ¶" [level=1] [ref=e86]:
+            - text: A2UI Composer
+            - link "¶" [ref=e87] [cursor=pointer]:
+              - /url: https://a2ui.org/composer/#a2ui-composer
+          - paragraph [ref=e88]:
+            - text: Try building A2UI widgets interactively with the
+            - strong [ref=e89]: CopilotKit A2UI Widget Builder
+            - text: .
+          - paragraph [ref=e90]:
+            - link "A2UI Composer" [ref=e91] [cursor=pointer]:
+              - /url: https://go.copilotkit.ai/A2UI-widget-builder
+              - img "A2UI Composer" [ref=e92]
+          - paragraph [ref=e93]:
+            - strong [ref=e94]:
+              - link "Launch Widget Builder →" [ref=e95] [cursor=pointer]:
+                - /url: https://go.copilotkit.ai/A2UI-widget-builder
+          - heading "What it does ¶" [level=2] [ref=e96]:
+            - text: What it does
+            - link "¶" [ref=e97] [cursor=pointer]:
+              - /url: https://a2ui.org/composer/#what-it-does
+          - paragraph [ref=e98]: "The Widget Builder enables you to:"
+          - list [ref=e99]:
+            - listitem [ref=e100]: Experiment with A2UI components visually.
+            - listitem [ref=e101]: Generate A2UI JSON by describing desired interfaces.
+            - listitem [ref=e102]: View real-time previews.
+            - listitem [ref=e103]: Copy the generated JSON for use in agents.
+          - paragraph [ref=e104]:
+            - text: Built by the
+            - link "CopilotKit" [ref=e105] [cursor=pointer]:
+              - /url: https://www.copilotkit.ai/
+            - text: team.
+      - button "Back to top":
+        - img
+        - text: Back to top
+    - contentinfo [ref=e106]:
+      - navigation "Footer" [ref=e107]:
+        - 'link "Previous: Quickstart" [ref=e108] [cursor=pointer]':
+          - /url: https://a2ui.org/quickstart/
+          - img [ref=e110]
+          - generic [ref=e112]:
+            - text: Previous
+            - generic [ref=e113]: Quickstart
+        - 'link "Next: Overview" [ref=e114] [cursor=pointer]':
+          - /url: https://a2ui.org/concepts/overview/
+          - generic [ref=e115]:
+            - text: Next
+            - generic [ref=e116]: Overview
+          - img [ref=e118]
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - text: Copyright Google 2025 |
+          - link "Terms" [ref=e124] [cursor=pointer]:
+            - /url: //policies.google.com/terms
+          - text: "|"
+          - link "Privacy" [ref=e125] [cursor=pointer]:
+            - /url: //policies.google.com/privacy
+          - text: "|"
+          - link "Manage cookies" [ref=e126] [cursor=pointer]:
+            - /url: https://a2ui.org/composer/#__consent
+        - text: Made with
+        - link "Material for MkDocs" [ref=e127] [cursor=pointer]:
+          - /url: https://squidfunk.github.io/mkdocs-material/
+  - progressbar

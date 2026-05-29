@@ -1,0 +1,848 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]: A2UI Composer
+      - separator [ref=e11]
+      - navigation [ref=e12]:
+        - link "Create" [ref=e14] [cursor=pointer]:
+          - /url: /
+          - img [ref=e15]
+          - generic [ref=e18]: Create
+        - link "Gallery" [ref=e20] [cursor=pointer]:
+          - /url: /gallery
+          - img [ref=e21]
+          - generic [ref=e27]: Gallery
+        - link "Basic Catalog" [ref=e29] [cursor=pointer]:
+          - /url: /basic-catalog
+          - img [ref=e30]
+          - generic [ref=e34]: Basic Catalog
+        - link "Custom Catalog" [ref=e36] [cursor=pointer]:
+          - /url: /custom-catalog
+          - img [ref=e37]
+          - generic [ref=e41]: Custom Catalog
+        - link "Icons" [ref=e43] [cursor=pointer]:
+          - /url: /icons
+          - img [ref=e44]
+          - generic [ref=e49]: Icons
+        - link "Theater JSONL Playback" [ref=e51] [cursor=pointer]:
+          - /url: /theater
+          - img [ref=e52]
+          - generic [ref=e54]:
+            - generic [ref=e55]: Theater
+            - generic [ref=e56]: JSONL Playback
+        - link "Tutorial CopilotKit + A2UI" [ref=e58] [cursor=pointer]:
+          - /url: https://docs.copilotkit.ai/a2a/generative-ui/declarative-a2ui
+          - img [ref=e59]
+          - generic [ref=e61]:
+            - generic [ref=e62]: Tutorial
+            - generic [ref=e63]: CopilotKit + A2UI
+      - separator [ref=e64]
+      - generic [ref=e65]:
+        - generic [ref=e67]: Widgets
+        - generic [ref=e69]: No widgets yet
+    - main [ref=e70]:
+      - generic [active] [ref=e80]:
+        - heading "Gallery" [level=1] [ref=e82]
+        - generic [ref=e83]:
+          - button "Flight Status send OS 87 Mon, Dec 15 Vienna → New York Departs 11:15 AM Status On Time Arrives 3:30 PM" [ref=e85] [cursor=pointer]:
+            - generic [ref=e86]:
+              - generic [ref=e87]: Flight Status
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: send
+                            - heading "OS 87" [level=3]
+                          - generic: Mon, Dec 15
+                        - generic:
+                          - heading "Vienna" [level=2]
+                          - heading "→" [level=2]
+                          - heading "New York" [level=2]
+                        - generic:
+                          - generic:
+                            - generic: Departs
+                            - heading "11:15 AM" [level=3]
+                          - generic:
+                            - generic: Status
+                            - generic: On Time
+                          - generic:
+                            - generic: Arrives
+                            - heading "3:30 PM" [level=3]
+          - button "Email Compose FROM alex@acme.com TO jordan@acme.com SUBJECT Q4 Revenue Forecast Hi Jordan, Following up on our call. Please review the attached Q4 forecast and let me know if you have questions before the board meeting. Best, Alex Send email Discard" [ref=e89] [cursor=pointer]:
+            - generic [ref=e90]:
+              - generic [ref=e91]: Email Compose
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: FROM
+                          - generic: alex@acme.com
+                        - generic:
+                          - generic: TO
+                          - generic: jordan@acme.com
+                        - generic:
+                          - generic: SUBJECT
+                          - generic: Q4 Revenue Forecast
+                        - generic:
+                          - generic: Hi Jordan,
+                          - generic: Following up on our call. Please review the attached Q4 forecast and let me know if you have questions before the board meeting.
+                          - generic: Best,
+                          - generic: Alex
+                        - generic:
+                          - button "Send email":
+                            - generic: Send email
+                          - button "Discard":
+                            - generic: Discard
+          - button "Calendar Day Sunday 28 Lunch 12:00 - 12:45 PM Q1 roadmap review 1:00 - 2:00 PM Team standup 3:30 - 4:00 PM Add to calendar Discard" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]:
+              - generic [ref=e95]: Calendar Day
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Sunday
+                            - heading "28" [level=1]
+                          - generic:
+                            - generic:
+                              - generic: Lunch
+                              - generic: 12:00 - 12:45 PM
+                            - generic:
+                              - generic: Q1 roadmap review
+                              - generic: 1:00 - 2:00 PM
+                            - generic:
+                              - generic: Team standup
+                              - generic: 3:30 - 4:00 PM
+                        - generic:
+                          - button "Add to calendar":
+                            - generic: Add to calendar
+                          - button "Discard":
+                            - generic: Discard
+          - button "Weather Current 72° 58° Austin, TX Clear skies with light breeze Tue ☀️ 74° Wed ☀️ 76° Thu ⛅ 71° Fri ☀️ 73° Sat ☀️ 75°" [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]:
+              - generic [ref=e99]: Weather Current
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading "72°" [level=1]
+                          - heading "58°" [level=2]
+                        - heading "Austin, TX" [level=3]
+                        - generic: Clear skies with light breeze
+                        - generic:
+                          - generic:
+                            - generic: Tue
+                            - heading "☀️" [level=3]
+                            - generic: 74°
+                          - generic:
+                            - generic: Wed
+                            - heading "☀️" [level=3]
+                            - generic: 76°
+                          - generic:
+                            - generic: Thu
+                            - heading "⛅" [level=3]
+                            - generic: 71°
+                          - generic:
+                            - generic: Fri
+                            - heading "☀️" [level=3]
+                            - generic: 73°
+                          - generic:
+                            - generic: Sat
+                            - heading "☀️" [level=3]
+                            - generic: 75°
+          - button "Product Card Wireless Headphones Pro ★★★★★ (2,847 reviews) $199.99 $249.99 Add to Cart" [ref=e101] [cursor=pointer]:
+            - generic [ref=e102]:
+              - generic [ref=e103]: Product Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading "Wireless Headphones Pro" [level=3]
+                          - generic:
+                            - generic: ★★★★★
+                            - generic: (2,847 reviews)
+                          - generic:
+                            - heading "$199.99" [level=2]
+                            - generic: $249.99
+                          - generic:
+                            - button "Add to Cart":
+                              - generic: Add to Cart
+          - button "Music Player Blinding Lights The Weeknd 0.45 0.45 1:48 4:22 skip_previous pause skip_next" [ref=e105] [cursor=pointer]:
+            - generic [ref=e106]:
+              - generic [ref=e107]: Music Player
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading "Blinding Lights" [level=3]
+                          - generic: The Weeknd
+                        - generic:
+                          - generic:
+                            - generic: "0.45"
+                          - slider: "0"
+                        - generic:
+                          - generic: 1:48
+                          - generic: 4:22
+                        - generic:
+                          - button "skip_previous":
+                            - generic: skip_previous
+                          - button "pause":
+                            - generic: pause
+                          - button "skip_next":
+                            - generic: skip_next
+          - button "Task Card Review pull request Review and approve the authentication module changes. Due Backend priority_high" [ref=e109] [cursor=pointer]:
+            - generic [ref=e110]:
+              - generic [ref=e111]: Task Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - checkbox
+                        - generic:
+                          - heading "Review pull request" [level=3]
+                          - generic: Review and approve the authentication module changes.
+                          - generic:
+                            - generic:
+                              - generic: Due
+                              - textbox "Due"
+                            - generic: Backend
+                        - generic: priority_high
+          - button "User Profile Sarah Chen @sarahchen Product Designer at Tech Co. Creating delightful experiences. 12,400 Followers 892 Following 347 Posts Follow" [ref=e113] [cursor=pointer]:
+            - generic [ref=e114]:
+              - generic [ref=e115]: User Profile
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading "Sarah Chen" [level=2]
+                          - generic: "@sarahchen"
+                        - generic: Product Designer at Tech Co. Creating delightful experiences.
+                        - generic:
+                          - generic:
+                            - heading "12,400" [level=3]
+                            - generic: Followers
+                          - generic:
+                            - heading "892" [level=3]
+                            - generic: Following
+                          - generic:
+                            - heading "347" [level=3]
+                            - generic: Posts
+                        - button "Follow":
+                          - generic: Follow
+          - button "Login Form Welcome back Sign in to your account Email Email is required Password Password is required Sign in Don't have an account? Sign up" [ref=e117] [cursor=pointer]:
+            - generic [ref=e118]:
+              - generic [ref=e119]: Login Form
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading "Welcome back" [level=2]
+                          - generic: Sign in to your account
+                        - generic:
+                          - generic: Email
+                          - textbox "Email"
+                          - generic: Email is required
+                        - generic:
+                          - generic: Password
+                          - textbox "Password"
+                          - generic: Password is required
+                        - button "Sign in":
+                          - generic: Sign in
+                        - generic:
+                          - generic: Don't have an account?
+                          - button "Sign up":
+                            - generic: Sign up
+          - button "Notification Permission check Enable notification Get alerts for order status changes Yes No" [ref=e121] [cursor=pointer]:
+            - generic [ref=e122]:
+              - generic [ref=e123]: Notification Permission
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: check
+                        - heading "Enable notification" [level=3]
+                        - generic: Get alerts for order status changes
+                        - generic:
+                          - button "Yes":
+                            - generic: "Yes"
+                          - button "No":
+                            - generic: "No"
+          - 'button "Purchase Complete check Purchase Complete Wireless Headphones Pro $199.99 arrow_forward Arrives Dec 18 - Dec 20 Sold by: TechStore Official View Order Details" [ref=e125] [cursor=pointer]':
+            - generic [ref=e126]:
+              - generic [ref=e127]: Purchase Complete
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: check
+                        - heading "Purchase Complete" [level=2]
+                        - generic:
+                          - generic:
+                            - heading "Wireless Headphones Pro" [level=4]
+                            - generic: $199.99
+                        - generic:
+                          - generic:
+                            - generic: arrow_forward
+                            - generic: Arrives Dec 18 - Dec 20
+                          - generic:
+                            - generic: "Sold by:"
+                            - generic: TechStore Official
+                        - button "View Order Details":
+                          - generic: View Order Details
+          - button "Chat Message info project-updates Mike Chen 11:32 AM Just pushed the new API changes. Ready for review. Sarah Kim 11:45 AM Great! I'll take a look after standup." [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]:
+              - generic [ref=e131]: Chat Message
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: info
+                          - heading "project-updates" [level=3]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - heading "Mike Chen" [level=4]
+                                - generic: 11:32 AM
+                              - generic: Just pushed the new API changes. Ready for review.
+                          - generic:
+                            - generic:
+                              - generic:
+                                - heading "Sarah Kim" [level=4]
+                                - generic: 11:45 AM
+                              - generic: Great! I'll take a look after standup.
+          - button "Coffee Order favorite Sunrise Coffee Oat Milk Latte Grande, Extra Shot $6.45 Chocolate Croissant Warmed $4.25 Subtotal $10.70 Tax $0.96 Total $11.66 Purchase Add to cart" [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]:
+              - generic [ref=e135]: Coffee Order
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: favorite
+                          - heading "Sunrise Coffee" [level=3]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic: Oat Milk Latte
+                              - generic: Grande, Extra Shot
+                            - generic: $6.45
+                          - generic:
+                            - generic:
+                              - generic: Chocolate Croissant
+                              - generic: Warmed
+                            - generic: $4.25
+                        - generic:
+                          - generic:
+                            - generic: Subtotal
+                            - generic: $10.70
+                          - generic:
+                            - generic: Tax
+                            - generic: $0.96
+                          - generic:
+                            - heading "Total" [level=4]
+                            - heading "$11.66" [level=4]
+                        - generic:
+                          - button "Purchase":
+                            - generic: Purchase
+                          - button "Add to cart":
+                            - generic: Add to cart
+          - 'button "Sports Player Marcus Johnson #23 LA Lakers 28.4 PPG 7.2 RPG 6.8 APG" [ref=e137] [cursor=pointer]':
+            - generic [ref=e138]:
+              - generic [ref=e139]: Sports Player
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading "Marcus Johnson" [level=2]
+                          - generic:
+                            - heading "#23" [level=3]
+                            - generic: LA Lakers
+                        - generic:
+                          - generic:
+                            - heading "28.4" [level=3]
+                            - generic: PPG
+                          - generic:
+                            - heading "7.2" [level=3]
+                            - generic: RPG
+                          - generic:
+                            - heading "6.8" [level=3]
+                            - generic: APG
+          - button "Account Balance payment Primary Checking $12,458.32 Updated just now Transfer Pay Bill" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]:
+              - generic [ref=e143]: Account Balance
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: payment
+                          - heading "Primary Checking" [level=4]
+                        - heading "$12,458.32" [level=1]
+                        - generic: Updated just now
+                        - generic:
+                          - button "Transfer":
+                            - generic: Transfer
+                          - button "Pay Bill":
+                            - generic: Pay Bill
+          - button "Workout Summary directions_run Workout Complete 32:15 Duration 385 Calories 5.2 km Distance Monday, Dec 15 at 8:30 AM" [ref=e145] [cursor=pointer]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: Workout Summary
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: directions_run
+                          - heading "Workout Complete" [level=3]
+                        - generic:
+                          - generic:
+                            - heading "32:15" [level=3]
+                            - generic: Duration
+                          - generic:
+                            - heading "385" [level=3]
+                            - generic: Calories
+                          - generic:
+                            - heading "5.2 km" [level=3]
+                            - generic: Distance
+                        - generic: Monday, Dec 15 at 8:30 AM
+          - button "Event Detail Product Launch Meeting calendar_today Fri, Dec 19 • 3:00 PM - 4:30 PM location_on Conference Room A, Building 2 Review final product specs and marketing materials before the Q1 launch. Accept Decline" [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]:
+              - generic [ref=e151]: Event Detail
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Product Launch Meeting" [level=2]
+                        - generic:
+                          - generic: calendar_today
+                          - generic: Fri, Dec 19 • 3:00 PM - 4:30 PM
+                        - generic:
+                          - generic: location_on
+                          - generic: Conference Room A, Building 2
+                        - generic: Review final product specs and marketing materials before the Q1 launch.
+                        - generic:
+                          - button "Accept":
+                            - generic: Accept
+                          - button "Decline":
+                            - generic: Decline
+          - button "Track List play_arrow Focus Flow 1 Weightless Marconi Union 8:09 2 Clair de Lune Debussy 5:12 3 Ambient Light Brian Eno 6:45" [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]:
+              - generic [ref=e155]: Track List
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: play_arrow
+                          - heading "Focus Flow" [level=3]
+                        - generic:
+                          - generic:
+                            - generic: "1"
+                            - generic:
+                              - generic: Weightless
+                              - generic: Marconi Union
+                            - generic: 8:09
+                          - generic:
+                            - generic: "2"
+                            - generic:
+                              - generic: Clair de Lune
+                              - generic: Debussy
+                            - generic: 5:12
+                          - generic:
+                            - generic: "3"
+                            - generic:
+                              - generic: Ambient Light
+                              - generic: Brian Eno
+                            - generic: 6:45
+          - button "Software Purchase Purchase License Design Suite Pro Number of seats 10 seats Billing period Annual Monthly Total $1,188.00/year Confirm Purchase Cancel" [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]:
+              - generic [ref=e159]: Software Purchase
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Purchase License" [level=3]
+                        - heading "Design Suite Pro" [level=2]
+                        - generic:
+                          - generic:
+                            - generic: Number of seats
+                            - heading "10 seats" [level=4]
+                          - generic:
+                            - generic: Billing period
+                            - generic:
+                              - generic:
+                                - button "Annual"
+                                - button "Monthly"
+                        - generic:
+                          - heading "Total" [level=4]
+                          - heading "$1,188.00/year" [level=2]
+                        - generic:
+                          - button "Confirm Purchase":
+                            - generic: Confirm Purchase
+                          - button "Cancel":
+                            - generic: Cancel
+          - button "Restaurant Card The Italian Kitchen $$$ Italian • Pasta • Wine Bar star 4.8 (2,847 reviews) 0.8 mi 25-35 min" [ref=e161] [cursor=pointer]:
+            - generic [ref=e162]:
+              - generic [ref=e163]: Restaurant Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "The Italian Kitchen" [level=3]
+                            - generic: $$$
+                          - generic: Italian • Pasta • Wine Bar
+                          - generic:
+                            - generic: star
+                            - generic: "4.8"
+                            - generic: (2,847 reviews)
+                          - generic:
+                            - generic: 0.8 mi
+                            - generic: 25-35 min
+          - 'button "Shipping Status info Package Status Tracking: 1Z999AA10123456784 check Order Placed check Shipped send Out for Delivery check Delivered calendar_today Estimated delivery: Today by 8 PM" [ref=e165] [cursor=pointer]':
+            - generic [ref=e166]:
+              - generic [ref=e167]: Shipping Status
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: info
+                          - heading "Package Status" [level=3]
+                        - generic: "Tracking: 1Z999AA10123456784"
+                        - generic:
+                          - generic:
+                            - generic: check
+                            - generic: Order Placed
+                          - generic:
+                            - generic: check
+                            - generic: Shipped
+                          - generic:
+                            - generic: send
+                            - generic: Out for Delivery
+                          - generic:
+                            - generic: check
+                            - generic: Delivered
+                        - generic:
+                          - generic: calendar_today
+                          - generic: "Estimated delivery: Today by 8 PM"
+          - button "Credit Card payment VISA •••• •••• •••• 4242 CARD HOLDER SARAH JOHNSON EXPIRES 09/27" [ref=e169] [cursor=pointer]:
+            - generic [ref=e170]:
+              - generic [ref=e171]: Credit Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: payment
+                          - heading "VISA" [level=4]
+                        - heading "•••• •••• •••• 4242" [level=2]
+                        - generic:
+                          - generic:
+                            - generic: CARD HOLDER
+                            - generic: SARAH JOHNSON
+                          - generic:
+                            - generic: EXPIRES
+                            - generic: 09/27
+          - button "Step Counter person Today's Steps 8,432 84% of 10,000 goal 3.8 mi Distance 312 Calories" [ref=e173] [cursor=pointer]:
+            - generic [ref=e174]:
+              - generic [ref=e175]: Step Counter
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: person
+                          - heading "Today's Steps" [level=4]
+                        - heading "8,432" [level=1]
+                        - generic: 84% of 10,000 goal
+                        - generic:
+                          - generic:
+                            - heading "3.8 mi" [level=3]
+                            - generic: Distance
+                          - generic:
+                            - heading "312" [level=3]
+                            - generic: Calories
+          - button "Recipe Card Overview Ingredients Instructions Mediterranean Quinoa Bowl star 4.9 (1,247 reviews) calendar_today 15 min prep warning 20 min cook Serves 4" [ref=e177] [cursor=pointer]:
+            - generic [ref=e178]:
+              - generic [ref=e179]: Recipe Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - button "Overview"
+                          - button "Ingredients"
+                          - button "Instructions"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - heading "Mediterranean Quinoa Bowl" [level=3]
+                              - generic:
+                                - generic: star
+                                - generic: "4.9"
+                                - generic: (1,247 reviews)
+                              - generic:
+                                - generic:
+                                  - generic: calendar_today
+                                  - generic: 15 min prep
+                                - generic:
+                                  - generic: warning
+                                  - generic: 20 min cook
+                              - generic: Serves 4
+          - button "Contact Card David Park Engineering Manager phone +1 (555) 234-5678 mail david.park@company.com location_on San Francisco, CA Call Message" [ref=e181] [cursor=pointer]:
+            - generic [ref=e182]:
+              - generic [ref=e183]: Contact Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "David Park" [level=2]
+                        - generic: Engineering Manager
+                        - generic:
+                          - generic:
+                            - generic: phone
+                            - generic: +1 (555) 234-5678
+                          - generic:
+                            - generic: mail
+                            - generic: david.park@company.com
+                          - generic:
+                            - generic: location_on
+                            - generic: San Francisco, CA
+                        - generic:
+                          - button "Call":
+                            - generic: Call
+                          - button "Message":
+                            - generic: Message
+          - button "Podcast Episode Tech Talk Daily The Future of AI in Product Design 45 min Dec 15, 2024 How AI is transforming the way we design and build products. The Future of AI in Product Design" [ref=e185] [cursor=pointer]:
+            - generic [ref=e186]:
+              - generic [ref=e187]: Podcast Episode
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Tech Talk Daily
+                          - heading "The Future of AI in Product Design" [level=4]
+                          - generic:
+                            - generic: 45 min
+                            - generic: Dec 15, 2024
+                          - generic: How AI is transforming the way we design and build products.
+                          - generic:
+                            - generic: The Future of AI in Product Design
+          - button "Stats Card trending_up Monthly Revenue $48,294.00 arrow_upward +12.5% from last month" [ref=e189] [cursor=pointer]:
+            - generic [ref=e190]:
+              - generic [ref=e191]: Stats Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: trending_up
+                          - generic: Monthly Revenue
+                        - heading "$48,294.00" [level=1]
+                        - generic:
+                          - generic: arrow_upward
+                          - generic: +12.5% from last month
+          - button "Countdown Timer Product Launch 14 Days 08 Hours 32 Minutes January 15, 2025" [ref=e193] [cursor=pointer]:
+            - generic [ref=e194]:
+              - generic [ref=e195]: Countdown Timer
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Product Launch" [level=3]
+                        - generic:
+                          - generic:
+                            - heading "14" [level=1]
+                            - generic: Days
+                          - generic:
+                            - heading "08" [level=1]
+                            - generic: Hours
+                          - generic:
+                            - heading "32" [level=1]
+                            - generic: Minutes
+                        - generic: January 15, 2025
+          - button "Movie Card Interstellar (2014) Sci-Fi • Adventure • Drama star 8.7/10 calendar_today 2h 49min Watch Trailer" [ref=e197] [cursor=pointer]:
+            - generic [ref=e198]:
+              - generic [ref=e199]: Movie Card
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Interstellar" [level=3]
+                            - generic: (2014)
+                          - generic: Sci-Fi • Adventure • Drama
+                          - generic:
+                            - generic: star
+                            - generic: 8.7/10
+                          - generic:
+                            - generic: calendar_today
+                            - generic: 2h 49min
+                        - generic:
+                          - button "Watch Trailer":
+                            - generic: Watch Trailer
+          - 'button "Live Invitation Builder Invitation Builder Customize your invitation Event Name Summer Gala Guest of Honor Alex Johnson Event Date & Time Location Grand Ballroom Sunset Terrace Garden Pavillion Live Preview Summer Gala Celebrating Alex Johnson Tuesday, July 15, 2025 at 9:00 PM Location: terrace" [ref=e201] [cursor=pointer]':
+            - generic [ref=e202]:
+              - generic [ref=e203]: Live Invitation Builder
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - heading "Invitation Builder" [level=1]
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Customize your invitation" [level=3]
+                            - generic:
+                              - generic: Event Name
+                              - textbox "Event Name": Summer Gala
+                            - generic:
+                              - generic: Guest of Honor
+                              - textbox "Guest of Honor": Alex Johnson
+                            - generic:
+                              - generic: Event Date & Time
+                              - textbox "Event Date & Time"
+                            - generic:
+                              - strong: Location
+                              - generic:
+                                - button "Grand Ballroom"
+                                - button "Sunset Terrace"
+                                - button "Garden Pavillion"
+                        - generic:
+                          - generic:
+                            - generic: Live Preview
+                            - generic:
+                              - generic:
+                                - heading "Summer Gala" [level=2]
+                                - generic:
+                                  - generic: Celebrating
+                                  - heading "Alex Johnson" [level=3]
+                                - generic: Tuesday, July 15, 2025 at 9:00 PM
+                                - generic: "Location: terrace"
+          - button "Incremental Dashboard System boot complete. All services healthy. Waiting for user input." [ref=e205] [cursor=pointer]:
+            - generic [ref=e206]:
+              - generic [ref=e207]: Incremental Dashboard
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: System boot complete.
+                            - generic: All services healthy.
+                            - generic: Waiting for user input.
+          - button "Advanced Form Validator Hello! Today is Monday, December 15. Email Address Invalid email format Phone Number Invalid phone format Zip Code Must be exactly 5 digits I agree to the terms and conditions Submit Registration" [ref=e209] [cursor=pointer]:
+            - generic [ref=e210]:
+              - generic [ref=e211]: Advanced Form Validator
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Hello! Today is Monday, December 15." [level=3]
+                        - generic:
+                          - generic: Email Address
+                          - textbox "Email Address"
+                          - generic: Invalid email format
+                        - generic:
+                          - generic: Phone Number
+                          - textbox "Phone Number"
+                          - generic: Invalid phone format
+                        - generic:
+                          - generic: Zip Code
+                          - textbox "Zip Code"
+                          - generic: Must be exactly 5 digits
+                        - generic:
+                          - generic:
+                            - checkbox "I agree to the terms and conditions"
+                            - generic: I agree to the terms and conditions
+                        - button "Submit Registration":
+                          - generic: Submit Registration
+          - button "Financial Data Grid Asset Price 24h Change Market Cap payment Bitcoin BTC $43,500.25 1.2% $850,000,000,000.00 payment Ethereum ETH $2,250.50 -0.5% $270,000,000,000.00 payment Solana SOL $95.80 5.4% $40,000,000,000.00" [ref=e213] [cursor=pointer]:
+            - generic [ref=e214]:
+              - generic [ref=e215]: Financial Data Grid
+              - generic [ref=e217]:
+                - generic [ref=e218]:
+                  - generic [ref=e220]: Asset
+                  - generic [ref=e222]: Price
+                  - generic [ref=e224]: 24h Change
+                  - generic [ref=e226]: Market Cap
+                - generic [ref=e227]:
+                  - generic [ref=e228]:
+                    - generic [ref=e230]:
+                      - generic [ref=e231]: payment
+                      - generic [ref=e232]:
+                        - generic [ref=e233]: Bitcoin
+                        - generic [ref=e234]: BTC
+                    - generic [ref=e236]: $43,500.25
+                    - generic [ref=e238]: 1.2%
+                    - generic [ref=e240]: $850,000,000,000.00
+                  - generic [ref=e241]:
+                    - generic [ref=e243]:
+                      - generic [ref=e244]: payment
+                      - generic [ref=e245]:
+                        - generic [ref=e246]: Ethereum
+                        - generic [ref=e247]: ETH
+                    - generic [ref=e249]: $2,250.50
+                    - generic [ref=e251]: "-0.5%"
+                    - generic [ref=e253]: $270,000,000,000.00
+                  - generic [ref=e254]:
+                    - generic [ref=e256]:
+                      - generic [ref=e257]: payment
+                      - generic [ref=e258]:
+                        - generic [ref=e259]: Solana
+                        - generic [ref=e260]: SOL
+                    - generic [ref=e262]: $95.80
+                    - generic [ref=e264]: 5.4%
+                    - generic [ref=e266]: $40,000,000,000.00
+  - alert [ref=e79]: Gallery | A2UI Composer

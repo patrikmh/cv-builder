@@ -1,0 +1,263 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: https://a2ui.org/concepts/overview/#core-concepts
+  - banner [ref=e3]:
+    - navigation "Header" [ref=e4]:
+      - link "A2UI" [ref=e5] [cursor=pointer]:
+        - /url: https://a2ui.org/
+        - img "logo" [ref=e6]
+      - generic [ref=e8]:
+        - generic [ref=e10]: A2UI
+        - generic:
+          - generic: Overview
+      - generic [ref=e11]:
+        - radio "Switch to dark mode"
+        - generic "Switch to dark mode" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+        - radio "Switch to light mode"
+      - dialog [ref=e15]:
+        - search [ref=e16]:
+          - generic [ref=e17]:
+            - textbox "Search" [ref=e18]
+            - generic:
+              - img
+            - navigation "Search":
+              - button "Clear":
+                - img
+          - generic [ref=e20]: Initializing search
+      - link "google/A2UI 15k 1.2k" [ref=e22] [cursor=pointer]:
+        - /url: https://github.com/google/A2UI
+        - img [ref=e24]
+        - generic [ref=e26]:
+          - text: google/A2UI
+          - list [ref=e27]:
+            - listitem [ref=e28]: 15k
+            - listitem [ref=e29]: 1.2k
+  - generic [ref=e30]:
+    - main [ref=e31]:
+      - generic [ref=e32]:
+        - navigation "Navigation" [ref=e36]:
+          - generic [ref=e37]: A2UI
+          - list [ref=e38]:
+            - listitem [ref=e39]:
+              - link "Home" [ref=e40] [cursor=pointer]:
+                - /url: https://a2ui.org/
+                - generic [ref=e41]: Home
+            - listitem [ref=e42]:
+              - generic [ref=e44]: Introduction & FAQ
+            - listitem [ref=e46]:
+              - link "Quickstart" [ref=e47] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/
+                - generic [ref=e48]: Quickstart
+            - listitem [ref=e49]:
+              - link "A2UI Composer ⭐" [ref=e50] [cursor=pointer]:
+                - /url: https://a2ui.org/composer/
+                - generic [ref=e51]: A2UI Composer ⭐
+            - listitem [ref=e52]:
+              - generic [ref=e54]: Concepts
+              - navigation "Concepts" [ref=e56]:
+                - list [ref=e57]:
+                  - listitem [ref=e58]:
+                    - link "Overview" [ref=e59] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/overview/
+                      - generic [ref=e60]: Overview
+                  - listitem [ref=e61]:
+                    - link "Data Flow" [ref=e62] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/data-flow/
+                      - generic [ref=e63]: Data Flow
+                  - listitem [ref=e64]:
+                    - link "Components & Structure" [ref=e65] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/components/
+                      - generic [ref=e66]: Components & Structure
+                  - listitem [ref=e67]:
+                    - link "Data Binding" [ref=e68] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/data-binding/
+                      - generic [ref=e69]: Data Binding
+                  - listitem [ref=e70]:
+                    - link "Catalogs" [ref=e71] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/catalogs/
+                      - generic [ref=e72]: Catalogs
+                  - listitem [ref=e73]:
+                    - link "Transports" [ref=e74] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/transports/
+                      - generic [ref=e75]: Transports
+                  - listitem [ref=e76]:
+                    - link "Actions" [ref=e77] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/actions/
+                      - generic [ref=e78]: Actions
+            - listitem [ref=e79]:
+              - generic [ref=e81]: Guides
+            - listitem [ref=e83]:
+              - generic [ref=e85]: Reference
+            - listitem [ref=e87]:
+              - generic [ref=e89]: Specifications
+            - listitem [ref=e91]:
+              - generic [ref=e93]: Ecosystem
+            - listitem [ref=e95]:
+              - link "Roadmap" [ref=e96] [cursor=pointer]:
+                - /url: https://a2ui.org/roadmap/
+                - generic [ref=e97]: Roadmap
+        - navigation "Table of contents" [ref=e101]:
+          - generic [ref=e102]: Table of contents
+          - list [ref=e103]:
+            - listitem [ref=e104]:
+              - link "The Big Picture" [ref=e105] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#the-big-picture
+                - generic [ref=e106]: The Big Picture
+            - listitem [ref=e107]:
+              - link "Key Topics" [ref=e108] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#key-topics
+                - generic [ref=e109]: Key Topics
+              - navigation "Key Topics" [ref=e110]:
+                - list [ref=e111]:
+                  - listitem [ref=e112]:
+                    - link "Data Flow" [ref=e113] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/overview/#data-flow
+                      - generic [ref=e114]: Data Flow
+                  - listitem [ref=e115]:
+                    - link "Component Structure" [ref=e116] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/overview/#component-structure
+                      - generic [ref=e117]: Component Structure
+                  - listitem [ref=e118]:
+                    - link "Data Binding" [ref=e119] [cursor=pointer]:
+                      - /url: https://a2ui.org/concepts/overview/#data-binding
+                      - generic [ref=e120]: Data Binding
+            - listitem [ref=e121]:
+              - link "Message Types" [ref=e122] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#message-types
+                - generic [ref=e123]: Message Types
+        - generic [ref=e124]:
+          - navigation "Navigation" [ref=e125]:
+            - list [ref=e126]:
+              - listitem [ref=e127]:
+                - link "Home" [ref=e128] [cursor=pointer]:
+                  - /url: https://a2ui.org/
+                  - generic [ref=e129]: Home
+              - listitem [ref=e130]:
+                - link "Concepts" [ref=e131] [cursor=pointer]:
+                  - /url: https://a2ui.org/concepts/overview/
+                  - generic [ref=e132]: Concepts
+          - article [ref=e133]:
+            - link "View source of this page" [ref=e134] [cursor=pointer]:
+              - /url: https://github.com/google/A2UI/raw/main/docs/concepts/overview.md
+              - img [ref=e135]
+            - heading "Core Concepts ¶" [level=1] [ref=e137]:
+              - text: Core Concepts
+              - link "¶" [ref=e138] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#core-concepts
+            - paragraph [ref=e139]: This section explains the fundamental architecture of A2UI. Understanding these concepts will help you build effective agent-driven interfaces.
+            - paragraph [ref=e140]:
+              - text: See
+              - link "Glossary" [ref=e141] [cursor=pointer]:
+                - /url: https://a2ui.org/glossary/
+              - text: for short definitions of key terms.
+            - heading "The Big Picture ¶" [level=2] [ref=e142]:
+              - text: The Big Picture
+              - link "¶" [ref=e143] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#the-big-picture
+            - paragraph [ref=e144]: "A2UI is built around three core ideas:"
+            - list [ref=e145]:
+              - listitem [ref=e146]:
+                - strong [ref=e147]: Streaming Messages
+                - text: ": UI updates flow as a sequence of JSON messages from agent to client"
+              - listitem [ref=e148]:
+                - strong [ref=e149]: Declarative Components
+                - text: ": UIs are described as data, not programmed as code"
+              - listitem [ref=e150]:
+                - strong [ref=e151]: Data Binding
+                - text: ": UI structure is separate from application state, enabling reactive updates"
+            - heading "Key Topics ¶" [level=2] [ref=e152]:
+              - text: Key Topics
+              - link "¶" [ref=e153] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#key-topics
+            - heading "Data Flow ¶" [level=3] [ref=e154]:
+              - link "Data Flow" [ref=e155] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/data-flow/
+              - link "¶" [ref=e156] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#data-flow
+            - paragraph [ref=e157]: How messages travel from agents to rendered UI. Includes a complete lifecycle example of a restaurant booking flow, transport options (SSE, WebSockets, A2A), progressive rendering, and error handling.
+            - heading "Component Structure ¶" [level=3] [ref=e158]:
+              - link "Component Structure" [ref=e159] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/components/
+              - link "¶" [ref=e160] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#component-structure
+            - paragraph [ref=e161]:
+              - text: A2UI's
+              - strong [ref=e162]: adjacency list model
+              - text: for representing component hierarchies. Learn why flat lists are better than nested trees, how to use static vs. dynamic children, and best practices for incremental updates.
+            - heading "Data Binding ¶" [level=3] [ref=e163]:
+              - link "Data Binding" [ref=e164] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/data-binding/
+              - link "¶" [ref=e165] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#data-binding
+            - paragraph [ref=e166]: How components connect to application state using JSON Pointer paths. Covers reactive components, dynamic lists, input bindings, and the separation of structure from state that makes A2UI powerful.
+            - heading "Message Types ¶" [level=2] [ref=e167]:
+              - text: Message Types
+              - link "¶" [ref=e168] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/overview/#message-types
+            - generic [ref=e169]:
+              - radio "v0.8 (Stable)" [checked]
+              - radio "v0.9 (Draft)"
+              - generic [ref=e170]:
+                - link "v0.8 (Stable)" [ref=e172] [cursor=pointer]:
+                  - /url: "#v08-stable"
+                - link "v0.9 (Draft)" [ref=e174] [cursor=pointer]:
+                  - /url: "#v09-draft"
+              - generic [ref=e176]:
+                - paragraph [ref=e177]: "Version 0.8 uses the following message types:"
+                - list [ref=e178]:
+                  - listitem [ref=e179]:
+                    - strong [ref=e180]:
+                      - code [ref=e181]: surfaceUpdate
+                    - text: ": Define or update UI components"
+                  - listitem [ref=e182]:
+                    - strong [ref=e183]:
+                      - code [ref=e184]: dataModelUpdate
+                    - text: ": Update application state"
+                  - listitem [ref=e185]:
+                    - strong [ref=e186]:
+                      - code [ref=e187]: beginRendering
+                    - text: ": Signal the client to render"
+                  - listitem [ref=e188]:
+                    - strong [ref=e189]:
+                      - code [ref=e190]: deleteSurface
+                    - text: ": Remove a UI surface"
+              - button [ref=e191] [cursor=pointer]
+              - button [ref=e192] [cursor=pointer]
+            - paragraph [ref=e193]:
+              - text: For complete technical details, see
+              - link "Message Reference" [ref=e194] [cursor=pointer]:
+                - /url: https://a2ui.org/reference/messages/
+              - text: .
+      - button "Back to top":
+        - img
+        - text: Back to top
+    - contentinfo [ref=e195]:
+      - navigation "Footer" [ref=e196]:
+        - 'link "Previous: A2UI Composer ⭐" [ref=e197] [cursor=pointer]':
+          - /url: https://a2ui.org/composer/
+          - img [ref=e199]
+          - generic [ref=e201]:
+            - text: Previous
+            - generic [ref=e202]: A2UI Composer ⭐
+        - 'link "Next: Data Flow" [ref=e203] [cursor=pointer]':
+          - /url: https://a2ui.org/concepts/data-flow/
+          - generic [ref=e204]:
+            - text: Next
+            - generic [ref=e205]: Data Flow
+          - img [ref=e207]
+      - generic [ref=e211]:
+        - generic [ref=e212]:
+          - text: Copyright Google 2025 |
+          - link "Terms" [ref=e213] [cursor=pointer]:
+            - /url: //policies.google.com/terms
+          - text: "|"
+          - link "Privacy" [ref=e214] [cursor=pointer]:
+            - /url: //policies.google.com/privacy
+          - text: "|"
+          - link "Manage cookies" [ref=e215] [cursor=pointer]:
+            - /url: https://a2ui.org/concepts/overview/#__consent
+        - text: Made with
+        - link "Material for MkDocs" [ref=e216] [cursor=pointer]:
+          - /url: https://squidfunk.github.io/mkdocs-material/
+  - progressbar

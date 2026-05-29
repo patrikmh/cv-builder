@@ -1,0 +1,93 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]: A2UI Composer
+      - separator [ref=e11]
+      - navigation [ref=e12]:
+        - link "Create" [ref=e14] [cursor=pointer]:
+          - /url: /
+          - img [ref=e15]
+          - generic [ref=e18]: Create
+        - link "Gallery" [ref=e20] [cursor=pointer]:
+          - /url: /gallery
+          - img [ref=e21]
+          - generic [ref=e27]: Gallery
+        - link "Basic Catalog" [ref=e29] [cursor=pointer]:
+          - /url: /basic-catalog
+          - img [ref=e30]
+          - generic [ref=e34]: Basic Catalog
+        - link "Custom Catalog" [ref=e36] [cursor=pointer]:
+          - /url: /custom-catalog
+          - img [ref=e37]
+          - generic [ref=e41]: Custom Catalog
+        - link "Icons" [ref=e43] [cursor=pointer]:
+          - /url: /icons
+          - img [ref=e44]
+          - generic [ref=e49]: Icons
+        - link "Theater JSONL Playback" [active] [ref=e51] [cursor=pointer]:
+          - /url: /theater
+          - img [ref=e52]
+          - generic [ref=e54]:
+            - generic [ref=e55]: Theater
+            - generic [ref=e56]: JSONL Playback
+        - link "Tutorial CopilotKit + A2UI" [ref=e58] [cursor=pointer]:
+          - /url: https://docs.copilotkit.ai/a2a/generative-ui/declarative-a2ui
+          - img [ref=e59]
+          - generic [ref=e61]:
+            - generic [ref=e62]: Tutorial
+            - generic [ref=e63]: CopilotKit + A2UI
+      - separator [ref=e64]
+      - generic [ref=e65]:
+        - generic [ref=e67]: Widgets
+        - generic [ref=e69]: No widgets yet
+    - main [ref=e70]:
+      - generic [ref=e379]:
+        - generic [ref=e380]:
+          - generic [ref=e381]:
+            - button "Events" [ref=e382]:
+              - img
+              - text: Events
+            - button "Data" [ref=e383]:
+              - img
+              - text: Data
+            - button "Config" [ref=e384]:
+              - img
+              - text: Config
+          - generic [ref=e385]:
+            - generic [ref=e386]:
+              - button [ref=e387]:
+                - img
+              - button [ref=e388]:
+                - img
+            - generic [ref=e389]:
+              - generic [ref=e390]: "0"
+              - slider [ref=e392] [cursor=pointer]: "0"
+              - generic [ref=e394]: "40"
+            - button "1x" [ref=e395]
+          - generic [ref=e397]: 0 B
+        - generic [ref=e398]:
+          - generic [ref=e402]:
+            - generic [ref=e403]:
+              - heading "JSONL Stream" [level=2] [ref=e404]:
+                - img [ref=e405]
+                - text: JSONL Stream
+              - generic [ref=e409]:
+                - button "Pretty" [ref=e410]
+                - button "Wire" [ref=e411]
+            - paragraph [ref=e412]: Press play to stream JSONL chunks...
+          - separator:
+            - img [ref=e415]
+          - generic [ref=e426]:
+            - generic [ref=e427]:
+              - generic [ref=e432]:
+                - img [ref=e433]
+                - text: React Renderer
+              - generic [ref=e437]: restaurant-finder
+            - generic [ref=e439]:
+              - img [ref=e441]
+              - generic [ref=e445]:
+                - paragraph [ref=e446]: <A2UIRenderer />
+                - paragraph [ref=e447]: Press play to start streaming
+  - alert [ref=e79]: A2UI Composer

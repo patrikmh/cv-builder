@@ -1,0 +1,226 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [ref=e12] [cursor=pointer]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Preview" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - text: Preview
+      - button "Load" [ref=e27] [cursor=pointer]
+      - button "Save" [ref=e28] [cursor=pointer]
+      - button "Export PDF" [ref=e29] [cursor=pointer]:
+        - img [ref=e30]
+        - text: Export PDF
+  - generic [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - button "Add" [ref=e35] [cursor=pointer]:
+          - img [ref=e36]
+          - text: Add
+        - button "Style" [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: Style
+        - button "Theme" [ref=e41] [cursor=pointer]:
+          - img [ref=e42]
+          - text: Theme
+      - generic [ref=e45]:
+        - heading "Components" [level=3] [ref=e46]
+        - generic [ref=e47]:
+          - button "👤 Header Name, title, photo, contact info" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: 👤
+            - generic [ref=e50]:
+              - generic [ref=e51]: Header
+              - generic [ref=e52]: Name, title, photo, contact info
+            - img [ref=e53]
+          - button "📂 Section Section with title and divider" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: 📂
+            - generic [ref=e57]:
+              - generic [ref=e58]: Section
+              - generic [ref=e59]: Section with title and divider
+            - img [ref=e60]
+          - button "📝 Text Block Free-form text paragraph" [ref=e62] [cursor=pointer]:
+            - generic [ref=e63]: 📝
+            - generic [ref=e64]:
+              - generic [ref=e65]: Text Block
+              - generic [ref=e66]: Free-form text paragraph
+            - img [ref=e67]
+          - button "💼 Experience Work experience entry" [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: 💼
+            - generic [ref=e71]:
+              - generic [ref=e72]: Experience
+              - generic [ref=e73]: Work experience entry
+            - img [ref=e74]
+          - button "🎓 Education Education entry" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: 🎓
+            - generic [ref=e78]:
+              - generic [ref=e79]: Education
+              - generic [ref=e80]: Education entry
+            - img [ref=e81]
+          - button "⚡ Skills Skill tags with optional levels" [ref=e83] [cursor=pointer]:
+            - generic [ref=e84]: ⚡
+            - generic [ref=e85]:
+              - generic [ref=e86]: Skills
+              - generic [ref=e87]: Skill tags with optional levels
+            - img [ref=e88]
+          - button "🚀 Project Portfolio project entry" [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]: 🚀
+            - generic [ref=e92]:
+              - generic [ref=e93]: Project
+              - generic [ref=e94]: Portfolio project entry
+            - img [ref=e95]
+          - button "📜 Certification Certification or license" [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]: 📜
+            - generic [ref=e99]:
+              - generic [ref=e100]: Certification
+              - generic [ref=e101]: Certification or license
+            - img [ref=e102]
+          - button "🌐 Language Language proficiency" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]: 🌐
+            - generic [ref=e106]:
+              - generic [ref=e107]: Language
+              - generic [ref=e108]: Language proficiency
+            - img [ref=e109]
+          - button "🤝 Reference Professional reference" [ref=e111] [cursor=pointer]:
+            - generic [ref=e112]: 🤝
+            - generic [ref=e113]:
+              - generic [ref=e114]: Reference
+              - generic [ref=e115]: Professional reference
+            - img [ref=e116]
+          - button "➖ Divider Horizontal divider line" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119]: ➖
+            - generic [ref=e120]:
+              - generic [ref=e121]: Divider
+              - generic [ref=e122]: Horizontal divider line
+            - img [ref=e123]
+          - button "🖼️ Image Photo, logo, or picture" [ref=e125] [cursor=pointer]:
+            - generic [ref=e126]: 🖼️
+            - generic [ref=e127]:
+              - generic [ref=e128]: Image
+              - generic [ref=e129]: Photo, logo, or picture
+            - img [ref=e130]
+          - button "▦ 2 Columns Two-column layout with child columns" [active] [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]: ▦
+            - generic [ref=e134]:
+              - generic [ref=e135]: 2 Columns
+              - generic [ref=e136]: Two-column layout with child columns
+            - img [ref=e137]
+          - button "▧ 3 Columns Three-column layout with child columns" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: ▧
+            - generic [ref=e141]:
+              - generic [ref=e142]: 3 Columns
+              - generic [ref=e143]: Three-column layout with child columns
+            - img [ref=e144]
+          - button "▭ Row Horizontal row for side-by-side components" [ref=e146] [cursor=pointer]:
+            - generic [ref=e147]: ▭
+            - generic [ref=e148]:
+              - generic [ref=e149]: Row
+              - generic [ref=e150]: Horizontal row for side-by-side components
+            - img [ref=e151]
+          - button "▯ Column Single column container" [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]: ▯
+            - generic [ref=e155]:
+              - generic [ref=e156]: Column
+              - generic [ref=e157]: Single column container
+            - img [ref=e158]
+          - button "↕️ Spacer Vertical spacing" [ref=e160] [cursor=pointer]:
+            - generic [ref=e161]: ↕️
+            - generic [ref=e162]:
+              - generic [ref=e163]: Spacer
+              - generic [ref=e164]: Vertical spacing
+            - img [ref=e165]
+    - generic [ref=e169]:
+      - generic [ref=e240] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▦
+            - generic: "#1"
+        - button [ref=e241]:
+          - img [ref=e242]
+        - button "Columns Column Column" [ref=e249]:
+          - generic: Columns
+          - generic [ref=e250]:
+            - button "Column" [ref=e251]:
+              - button "Column" [ref=e252]:
+                - generic: Column
+            - button "Column" [ref=e253]:
+              - button "Column" [ref=e254]:
+                - generic: Column
+      - status [ref=e255]
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - button "Form" [ref=e177] [cursor=pointer]:
+          - img [ref=e178]
+          - text: Form
+        - button "Tree" [ref=e180] [cursor=pointer]:
+          - img [ref=e181]
+          - text: Tree
+        - button "Chat" [ref=e183] [cursor=pointer]:
+          - img [ref=e184]
+          - text: Chat
+      - generic [ref=e187]:
+        - generic [ref=e188]:
+          - heading "📋 CV Data" [level=3] [ref=e189]
+          - paragraph [ref=e190]: Fill in your details, then click "Generate CV" to build the canvas.
+        - generic [ref=e191]:
+          - heading "👤 Header / Contact" [level=4] [ref=e192]:
+            - generic [ref=e193]: 👤
+            - text: Header / Contact
+          - generic [ref=e194]:
+            - generic [ref=e195]: Full Name
+            - textbox "John Doe" [ref=e196]
+          - generic [ref=e197]:
+            - generic [ref=e198]: Professional Title
+            - textbox "Senior Software Engineer" [ref=e199]
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]: Email
+              - textbox "john@example.com" [ref=e203]
+            - generic [ref=e204]:
+              - generic [ref=e205]: Phone
+              - textbox "+1 234 567 890" [ref=e206]
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]: LinkedIn
+              - textbox "linkedin.com/in/..." [ref=e210]
+            - generic [ref=e211]:
+              - generic [ref=e212]: Website
+              - textbox "yoursite.com" [ref=e213]
+          - generic [ref=e214]:
+            - generic [ref=e215]: Location
+            - textbox "City, Country" [ref=e216]
+        - generic [ref=e217]:
+          - heading "📝 Professional Summary" [level=4] [ref=e218]:
+            - generic [ref=e219]: 📝
+            - text: Professional Summary
+          - textbox "A brief professional summary highlighting your key strengths and experience..." [ref=e220]
+        - generic [ref=e221]:
+          - heading "💼 Work Experience" [level=4] [ref=e222]:
+            - generic [ref=e223]: 💼
+            - text: Work Experience
+          - button "+ Add Experience" [ref=e224] [cursor=pointer]
+        - generic [ref=e225]:
+          - heading "🎓 Education" [level=4] [ref=e226]:
+            - generic [ref=e227]: 🎓
+            - text: Education
+          - button "+ Add Education" [ref=e228] [cursor=pointer]
+        - generic [ref=e229]:
+          - heading "⚡ Skills" [level=4] [ref=e230]:
+            - generic [ref=e231]: ⚡
+            - text: Skills
+          - generic [ref=e232]:
+            - generic [ref=e233]: Skills (comma-separated)
+            - textbox "JavaScript, Python, React, Node.js, PostgreSQL" [ref=e234]
+        - generic [ref=e235]:
+          - heading "🌐 Languages" [level=4] [ref=e236]:
+            - generic [ref=e237]: 🌐
+            - text: Languages
+          - button "+ Add Language" [ref=e238] [cursor=pointer]
+        - button "🚀 Generate CV from Form Data" [ref=e239] [cursor=pointer]

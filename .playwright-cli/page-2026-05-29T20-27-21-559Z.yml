@@ -1,0 +1,169 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [disabled] [ref=e12]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Load" [active] [ref=e23] [cursor=pointer]
+      - button "Save" [ref=e24] [cursor=pointer]
+      - button "Export PDF" [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - text: Export PDF
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - button "Add" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Add
+        - button "Style" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: Style
+        - button "Theme" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - text: Theme
+      - generic [ref=e1207]:
+        - img [ref=e1208]
+        - paragraph [ref=e1210]: Select a component on the canvas to edit its properties
+    - generic [ref=e165]:
+      - generic [ref=e1194] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: 📂
+            - generic: "#1"
+        - button [ref=e1195]:
+          - img [ref=e1196]
+        - heading "New Section" [level=2] [ref=e1206]
+      - generic [ref=e756] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: 📂
+            - generic: "#2"
+        - button [ref=e757]:
+          - img [ref=e758]
+        - heading "New Section" [level=2] [ref=e768]
+      - generic [ref=e769] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: 💼
+            - generic: "#3"
+        - button [ref=e770]:
+          - img [ref=e771]
+        - generic [ref=e779]:
+          - generic [ref=e780]:
+            - heading "Job Title" [level=3] [ref=e781]
+            - generic [ref=e782]: 2020 – 2024
+          - generic [ref=e783]:
+            - generic [ref=e784]: Company Name
+            - generic [ref=e785]: ·
+            - generic [ref=e786]: City
+          - list [ref=e787]:
+            - listitem [ref=e788]:
+              - generic [ref=e789]: •
+              - generic [ref=e790]: Key achievement or responsibility
+            - listitem [ref=e791]:
+              - generic [ref=e792]: •
+              - generic [ref=e793]: Another accomplishment
+      - generic [ref=e794] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: 🎓
+            - generic: "#4"
+        - button [ref=e795]:
+          - img [ref=e796]
+        - generic [ref=e805]:
+          - generic [ref=e806]:
+            - heading "Degree Name" [level=3] [ref=e807]
+            - text: University Name
+          - generic [ref=e808]: 2016 – 2020
+      - generic:
+        - generic:
+          - generic:
+            - generic: ▦
+            - generic: "#5"
+        - button [ref=e809]:
+          - img [ref=e810]
+      - generic:
+        - generic:
+          - generic:
+            - generic: ▭
+            - generic: "#6"
+        - button [ref=e836]:
+          - img [ref=e837]
+      - status [ref=e844]
+    - generic [ref=e171]:
+      - generic [ref=e172]:
+        - button "Form" [ref=e173] [cursor=pointer]:
+          - img [ref=e174]
+          - text: Form
+        - button "Tree" [ref=e176] [cursor=pointer]:
+          - img [ref=e177]
+          - text: Tree
+        - button "Chat" [ref=e179] [cursor=pointer]:
+          - img [ref=e180]
+          - text: Chat
+      - generic [ref=e679]:
+        - generic [ref=e680]:
+          - heading "📋 CV Data" [level=3] [ref=e681]
+          - paragraph [ref=e682]: Fill in your details, then click "Generate CV" to build the canvas.
+        - generic [ref=e683]:
+          - heading "👤 Header / Contact" [level=4] [ref=e684]:
+            - generic [ref=e685]: 👤
+            - text: Header / Contact
+          - generic [ref=e686]:
+            - generic [ref=e687]: Full Name
+            - textbox "John Doe" [ref=e688]
+          - generic [ref=e689]:
+            - generic [ref=e690]: Professional Title
+            - textbox "Senior Software Engineer" [ref=e691]
+          - generic [ref=e692]:
+            - generic [ref=e693]:
+              - generic [ref=e694]: Email
+              - textbox "john@example.com" [ref=e695]
+            - generic [ref=e696]:
+              - generic [ref=e697]: Phone
+              - textbox "+1 234 567 890" [ref=e698]
+          - generic [ref=e699]:
+            - generic [ref=e700]:
+              - generic [ref=e701]: LinkedIn
+              - textbox "linkedin.com/in/..." [ref=e702]
+            - generic [ref=e703]:
+              - generic [ref=e704]: Website
+              - textbox "yoursite.com" [ref=e705]
+          - generic [ref=e706]:
+            - generic [ref=e707]: Location
+            - textbox "City, Country" [ref=e708]
+        - generic [ref=e709]:
+          - heading "📝 Professional Summary" [level=4] [ref=e710]:
+            - generic [ref=e711]: 📝
+            - text: Professional Summary
+          - textbox "A brief professional summary highlighting your key strengths and experience..." [ref=e712]
+        - generic [ref=e713]:
+          - heading "💼 Work Experience" [level=4] [ref=e714]:
+            - generic [ref=e715]: 💼
+            - text: Work Experience
+          - button "+ Add Experience" [ref=e716] [cursor=pointer]
+        - generic [ref=e717]:
+          - heading "🎓 Education" [level=4] [ref=e718]:
+            - generic [ref=e719]: 🎓
+            - text: Education
+          - button "+ Add Education" [ref=e720] [cursor=pointer]
+        - generic [ref=e721]:
+          - heading "⚡ Skills" [level=4] [ref=e722]:
+            - generic [ref=e723]: ⚡
+            - text: Skills
+          - generic [ref=e724]:
+            - generic [ref=e725]: Skills (comma-separated)
+            - textbox "JavaScript, Python, React, Node.js, PostgreSQL" [ref=e726]
+        - generic [ref=e727]:
+          - heading "🌐 Languages" [level=4] [ref=e728]:
+            - generic [ref=e729]: 🌐
+            - text: Languages
+          - button "+ Add Language" [ref=e730] [cursor=pointer]
+        - button "🚀 Generate CV from Form Data" [ref=e731] [cursor=pointer]

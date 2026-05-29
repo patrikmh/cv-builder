@@ -1,0 +1,369 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [disabled] [ref=e12]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Load" [ref=e23] [cursor=pointer]
+      - button "Save" [ref=e24] [cursor=pointer]
+      - button "Export PDF" [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - text: Export PDF
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - button "Add" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Add
+        - button "Style" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: Style
+        - button "Theme" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - text: Theme
+      - generic [ref=e41]:
+        - heading "Components" [level=3] [ref=e42]
+        - generic [ref=e43]:
+          - button "👤 Header Name, title, photo, contact info" [ref=e44] [cursor=pointer]:
+            - generic [ref=e45]: 👤
+            - generic [ref=e46]:
+              - generic [ref=e47]: Header
+              - generic [ref=e48]: Name, title, photo, contact info
+            - img [ref=e49]
+          - button "📂 Section Section with title and divider" [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: 📂
+            - generic [ref=e53]:
+              - generic [ref=e54]: Section
+              - generic [ref=e55]: Section with title and divider
+            - img [ref=e56]
+          - button "📝 Text Block Free-form text paragraph" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: 📝
+            - generic [ref=e60]:
+              - generic [ref=e61]: Text Block
+              - generic [ref=e62]: Free-form text paragraph
+            - img [ref=e63]
+          - button "💼 Experience Work experience entry" [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]: 💼
+            - generic [ref=e67]:
+              - generic [ref=e68]: Experience
+              - generic [ref=e69]: Work experience entry
+            - img [ref=e70]
+          - button "🎓 Education Education entry" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: 🎓
+            - generic [ref=e74]:
+              - generic [ref=e75]: Education
+              - generic [ref=e76]: Education entry
+            - img [ref=e77]
+          - button "⚡ Skills Skill tags with optional levels" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: ⚡
+            - generic [ref=e81]:
+              - generic [ref=e82]: Skills
+              - generic [ref=e83]: Skill tags with optional levels
+            - img [ref=e84]
+          - button "🚀 Project Portfolio project entry" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: 🚀
+            - generic [ref=e88]:
+              - generic [ref=e89]: Project
+              - generic [ref=e90]: Portfolio project entry
+            - img [ref=e91]
+          - button "📜 Certification Certification or license" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]: 📜
+            - generic [ref=e95]:
+              - generic [ref=e96]: Certification
+              - generic [ref=e97]: Certification or license
+            - img [ref=e98]
+          - button "🌐 Language Language proficiency" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: 🌐
+            - generic [ref=e102]:
+              - generic [ref=e103]: Language
+              - generic [ref=e104]: Language proficiency
+            - img [ref=e105]
+          - button "🤝 Reference Professional reference" [ref=e107] [cursor=pointer]:
+            - generic [ref=e108]: 🤝
+            - generic [ref=e109]:
+              - generic [ref=e110]: Reference
+              - generic [ref=e111]: Professional reference
+            - img [ref=e112]
+          - button "➖ Divider Horizontal divider line" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: ➖
+            - generic [ref=e116]:
+              - generic [ref=e117]: Divider
+              - generic [ref=e118]: Horizontal divider line
+            - img [ref=e119]
+          - button "🖼️ Image Photo, logo, or picture" [ref=e121] [cursor=pointer]:
+            - generic [ref=e122]: 🖼️
+            - generic [ref=e123]:
+              - generic [ref=e124]: Image
+              - generic [ref=e125]: Photo, logo, or picture
+            - img [ref=e126]
+          - button "▦ 2 Columns Two-column layout with child columns" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: ▦
+            - generic [ref=e130]:
+              - generic [ref=e131]: 2 Columns
+              - generic [ref=e132]: Two-column layout with child columns
+            - img [ref=e133]
+          - button "▧ 3 Columns Three-column layout with child columns" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: ▧
+            - generic [ref=e137]:
+              - generic [ref=e138]: 3 Columns
+              - generic [ref=e139]: Three-column layout with child columns
+            - img [ref=e140]
+          - button "▭ Row Horizontal row for side-by-side components" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: ▭
+            - generic [ref=e144]:
+              - generic [ref=e145]: Row
+              - generic [ref=e146]: Horizontal row for side-by-side components
+            - img [ref=e147]
+          - button "▯ Column Single column container" [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: ▯
+            - generic [ref=e151]:
+              - generic [ref=e152]: Column
+              - generic [ref=e153]: Single column container
+            - img [ref=e154]
+          - button "↕️ Spacer Vertical spacing" [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: ↕️
+            - generic [ref=e158]:
+              - generic [ref=e159]: Spacer
+              - generic [ref=e160]: Vertical spacing
+            - img [ref=e161]
+    - generic [ref=e165]:
+      - generic [ref=e448] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: 👤
+            - generic: "#1"
+        - button [ref=e449]:
+          - img [ref=e450]
+        - generic [ref=e459]:
+          - heading "Aisha Patel" [level=1] [ref=e460]
+          - paragraph [ref=e461]: Software Engineer — AI & ML
+          - generic [ref=e462]:
+            - generic [ref=e463]:
+              - text: ✉
+              - link "aisha.patel@tech.io" [ref=e464]:
+                - /url: mailto:aisha.patel@tech.io
+            - generic [ref=e465]: ☎ +1 (555) 987-6543
+            - generic [ref=e466]:
+              - text: 🔗
+              - link "LinkedIn" [ref=e467]:
+                - /url: linkedin.com/in/aishapatel
+            - generic [ref=e468]: 📍 Austin, TX
+      - generic [ref=e469] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: 📝
+            - generic: "#2"
+        - button [ref=e470]:
+          - img [ref=e471]
+        - paragraph [ref=e479]: Machine Learning Engineer with 5+ years building production-grade NLP and computer vision systems. MS in Computer Science from UT Austin. Published researcher with 8 papers at NeurIPS, ICML, and CVPR.
+      - generic [ref=e480] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▭
+            - generic: "#3"
+        - button [ref=e481]:
+          - img [ref=e482]
+        - button "Row Languages Python★★★★★ C++★★★★☆ Rust★★★☆☆ TypeScript★★★★☆ Frameworks PyTorch★★★★★ TensorFlow★★★★☆ Hugging Face★★★★★ OpenCV★★★★☆ Platforms AWS★★★★☆ GCP★★★★☆ Docker★★★★★ Kubernetes★★★☆☆" [ref=e489]:
+          - generic: Row
+          - generic [ref=e490]:
+            - generic [ref=e493]:
+              - heading "Languages" [level=3] [ref=e494]
+              - generic [ref=e495]:
+                - generic [ref=e496]: Python★★★★★
+                - generic [ref=e497]:
+                  - text: C++
+                  - generic [ref=e498]: ★★★★☆
+                - generic [ref=e499]:
+                  - text: Rust
+                  - generic [ref=e500]: ★★★☆☆
+                - generic [ref=e501]:
+                  - text: TypeScript
+                  - generic [ref=e502]: ★★★★☆
+            - generic [ref=e505]:
+              - heading "Frameworks" [level=3] [ref=e506]
+              - generic [ref=e507]:
+                - generic [ref=e508]: PyTorch★★★★★
+                - generic [ref=e509]:
+                  - text: TensorFlow
+                  - generic [ref=e510]: ★★★★☆
+                - generic [ref=e511]: Hugging Face★★★★★
+                - generic [ref=e512]:
+                  - text: OpenCV
+                  - generic [ref=e513]: ★★★★☆
+            - generic [ref=e516]:
+              - heading "Platforms" [level=3] [ref=e517]
+              - generic [ref=e518]:
+                - generic [ref=e519]:
+                  - text: AWS
+                  - generic [ref=e520]: ★★★★☆
+                - generic [ref=e521]:
+                  - text: GCP
+                  - generic [ref=e522]: ★★★★☆
+                - generic [ref=e523]: Docker★★★★★
+                - generic [ref=e524]:
+                  - text: Kubernetes
+                  - generic [ref=e525]: ★★★☆☆
+      - generic [ref=e526] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▦
+            - generic: "#4"
+        - button [ref=e527]:
+          - img [ref=e528]
+        - button "Columns Column Experience ML Engineer 2021 – Present Google AI · Austin, TX • Built large-language-model fine-tuning pipeline serving 10M+ daily queries • Reduced model inference latency by 60% through quantization and pruning • Led cross-functional team of 6 engineers and researchers Software Engineer 2019 – 2021 Meta AI · Menlo Park, CA • Developed computer vision models for AR glasses, improving object detection accuracy by 18% • Built distributed training framework on 512-GPU clusters Column Education M.S. Computer Science University of Texas at Austin 2019 GPA 3.9/4.0 B.S. Computer Engineering University of Mumbai 2017 First Class Projects DocuMind AI ↗ Open-source document intelligence platform. 5.2K GitHub stars. PyTorch Transformers FastAPI VisionLens ↗ Real-time object detection for mobile devices. 30fps on mid-tier phones. OpenCV TensorFlow Lite Kotlin" [ref=e535]:
+          - generic: Columns
+          - generic [ref=e536]:
+            - button "Column Experience ML Engineer 2021 – Present Google AI · Austin, TX • Built large-language-model fine-tuning pipeline serving 10M+ daily queries • Reduced model inference latency by 60% through quantization and pruning • Led cross-functional team of 6 engineers and researchers Software Engineer 2019 – 2021 Meta AI · Menlo Park, CA • Developed computer vision models for AR glasses, improving object detection accuracy by 18% • Built distributed training framework on 512-GPU clusters" [ref=e538]:
+              - generic: Column
+              - generic [ref=e539]:
+                - heading "Experience" [level=2] [ref=e544]
+                - generic [ref=e547]:
+                  - generic [ref=e548]:
+                    - heading "ML Engineer" [level=3] [ref=e549]
+                    - generic [ref=e550]: 2021 – Present
+                  - generic [ref=e551]:
+                    - generic [ref=e552]: Google AI
+                    - generic [ref=e553]: ·
+                    - generic [ref=e554]: Austin, TX
+                  - list [ref=e555]:
+                    - listitem [ref=e556]:
+                      - generic [ref=e557]: •
+                      - generic [ref=e558]: Built large-language-model fine-tuning pipeline serving 10M+ daily queries
+                    - listitem [ref=e559]:
+                      - generic [ref=e560]: •
+                      - generic [ref=e561]: Reduced model inference latency by 60% through quantization and pruning
+                    - listitem [ref=e562]:
+                      - generic [ref=e563]: •
+                      - generic [ref=e564]: Led cross-functional team of 6 engineers and researchers
+                - generic [ref=e567]:
+                  - generic [ref=e568]:
+                    - heading "Software Engineer" [level=3] [ref=e569]
+                    - generic [ref=e570]: 2019 – 2021
+                  - generic [ref=e571]:
+                    - generic [ref=e572]: Meta AI
+                    - generic [ref=e573]: ·
+                    - generic [ref=e574]: Menlo Park, CA
+                  - list [ref=e575]:
+                    - listitem [ref=e576]:
+                      - generic [ref=e577]: •
+                      - generic [ref=e578]: Developed computer vision models for AR glasses, improving object detection accuracy by 18%
+                    - listitem [ref=e579]:
+                      - generic [ref=e580]: •
+                      - generic [ref=e581]: Built distributed training framework on 512-GPU clusters
+            - button "Column Education M.S. Computer Science University of Texas at Austin 2019 GPA 3.9/4.0 B.S. Computer Engineering University of Mumbai 2017 First Class Projects DocuMind AI ↗ Open-source document intelligence platform. 5.2K GitHub stars. PyTorch Transformers FastAPI VisionLens ↗ Real-time object detection for mobile devices. 30fps on mid-tier phones. OpenCV TensorFlow Lite Kotlin" [ref=e583]:
+              - generic: Column
+              - generic [ref=e584]:
+                - heading "Education" [level=2] [ref=e589]
+                - generic [ref=e592]:
+                  - generic [ref=e593]:
+                    - generic [ref=e594]:
+                      - heading "M.S. Computer Science" [level=3] [ref=e595]
+                      - text: University of Texas at Austin
+                    - generic [ref=e596]: "2019"
+                  - text: GPA 3.9/4.0
+                - generic [ref=e599]:
+                  - generic [ref=e600]:
+                    - generic [ref=e601]:
+                      - heading "B.S. Computer Engineering" [level=3] [ref=e602]
+                      - text: University of Mumbai
+                    - generic [ref=e603]: "2017"
+                  - text: First Class
+                - heading "Projects" [level=2] [ref=e608]
+                - generic [ref=e611]:
+                  - generic [ref=e612]:
+                    - heading "DocuMind AI" [level=3] [ref=e613]
+                    - link "↗" [ref=e614]:
+                      - /url: github.com/aishapatel/documind
+                  - generic [ref=e615]: Open-source document intelligence platform. 5.2K GitHub stars.
+                  - generic [ref=e616]:
+                    - generic [ref=e617]: PyTorch
+                    - generic [ref=e618]: Transformers
+                    - generic [ref=e619]: FastAPI
+                - generic [ref=e622]:
+                  - generic [ref=e623]:
+                    - heading "VisionLens" [level=3] [ref=e624]
+                    - link "↗" [ref=e625]:
+                      - /url: github.com/aishapatel/visionlens
+                  - generic [ref=e626]: Real-time object detection for mobile devices. 30fps on mid-tier phones.
+                  - generic [ref=e627]:
+                    - generic [ref=e628]: OpenCV
+                    - generic [ref=e629]: TensorFlow Lite
+                    - generic [ref=e630]: Kotlin
+      - status [ref=e631]
+    - generic [ref=e171]:
+      - generic [ref=e172]:
+        - button "Form" [ref=e173] [cursor=pointer]:
+          - img [ref=e174]
+          - text: Form
+        - button "Tree" [ref=e176] [cursor=pointer]:
+          - img [ref=e177]
+          - text: Tree
+        - button "Chat" [ref=e179] [cursor=pointer]:
+          - img [ref=e180]
+          - text: Chat
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - heading "📋 CV Data" [level=3] [ref=e185]
+          - paragraph [ref=e186]: Fill in your details, then click "Generate CV" to build the canvas.
+        - generic [ref=e187]:
+          - heading "👤 Header / Contact" [level=4] [ref=e188]:
+            - generic [ref=e189]: 👤
+            - text: Header / Contact
+          - generic [ref=e190]:
+            - generic [ref=e191]: Full Name
+            - textbox "John Doe" [ref=e192]
+          - generic [ref=e193]:
+            - generic [ref=e194]: Professional Title
+            - textbox "Senior Software Engineer" [ref=e195]
+          - generic [ref=e196]:
+            - generic [ref=e197]:
+              - generic [ref=e198]: Email
+              - textbox "john@example.com" [ref=e199]
+            - generic [ref=e200]:
+              - generic [ref=e201]: Phone
+              - textbox "+1 234 567 890" [ref=e202]
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - generic [ref=e205]: LinkedIn
+              - textbox "linkedin.com/in/..." [ref=e206]
+            - generic [ref=e207]:
+              - generic [ref=e208]: Website
+              - textbox "yoursite.com" [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]: Location
+            - textbox "City, Country" [ref=e212]
+        - generic [ref=e213]:
+          - heading "📝 Professional Summary" [level=4] [ref=e214]:
+            - generic [ref=e215]: 📝
+            - text: Professional Summary
+          - textbox "A brief professional summary highlighting your key strengths and experience..." [ref=e216]
+        - generic [ref=e217]:
+          - heading "💼 Work Experience" [level=4] [ref=e218]:
+            - generic [ref=e219]: 💼
+            - text: Work Experience
+          - button "+ Add Experience" [ref=e220] [cursor=pointer]
+        - generic [ref=e221]:
+          - heading "🎓 Education" [level=4] [ref=e222]:
+            - generic [ref=e223]: 🎓
+            - text: Education
+          - button "+ Add Education" [ref=e224] [cursor=pointer]
+        - generic [ref=e225]:
+          - heading "⚡ Skills" [level=4] [ref=e226]:
+            - generic [ref=e227]: ⚡
+            - text: Skills
+          - generic [ref=e228]:
+            - generic [ref=e229]: Skills (comma-separated)
+            - textbox "JavaScript, Python, React, Node.js, PostgreSQL" [ref=e230]
+        - generic [ref=e231]:
+          - heading "🌐 Languages" [level=4] [ref=e232]:
+            - generic [ref=e233]: 🌐
+            - text: Languages
+          - button "+ Add Language" [ref=e234] [cursor=pointer]
+        - button "🚀 Generate CV from Form Data" [ref=e235] [cursor=pointer]

@@ -1,0 +1,77 @@
+{
+  "nextId": 18,
+  "tasks": [
+    {
+      "id": "12",
+      "subject": "Add Python dependencies for browser agent",
+      "description": "Add playwright, beautifulsoup4, pdfplumber, python-docx to requirements.txt. Install them.",
+      "status": "completed",
+      "activeForm": "Adding Python dependencies",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1780082796492,
+      "updatedAt": 1780084351613
+    },
+    {
+      "id": "13",
+      "subject": "Create browser fetcher service (Playwright)",
+      "description": "Create server/app/services/browser_fetcher.py — uses Playwright to fetch and extract text content from URLs (LinkedIn, GitHub, portfolios). Handles JS-rendered pages, extracts main content, returns structured data.",
+      "status": "completed",
+      "activeForm": "Building browser fetcher service",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1780082803985,
+      "updatedAt": 1780084399594
+    },
+    {
+      "id": "14",
+      "subject": "Create file extractor service (PDF/DOCX)",
+      "description": "Create server/app/services/file_extractor.py — extracts text from uploaded PDF and DOCX files using pdfplumber and python-docx.",
+      "status": "completed",
+      "activeForm": "Building file extractor service",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1780082809566,
+      "updatedAt": 1780084426685
+    },
+    {
+      "id": "15",
+      "subject": "Create Data Ingestion Agent",
+      "description": "Create server/app/agents/ingestion_agent.py — Data Ingestion Agent that takes fetched content (from URLs or files), sends it to the LLM to extract structured CV data (name, experience, education, skills, etc.), and returns state_update with components. Register in orchestrator routing.",
+      "status": "completed",
+      "activeForm": "Building data ingestion agent",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1780082815918,
+      "updatedAt": 1780084549940
+    },
+    {
+      "id": "16",
+      "subject": "Add ingestion API endpoints (URL + file upload)",
+      "description": "Add POST /api/ingest/url and POST /api/ingest/file endpoints to routes.py. URL endpoint accepts {url, current_state} → fetches URL → runs through ingestion agent → returns ChatResponse. File endpoint accepts multipart upload → extracts text → runs through ingestion agent → returns ChatResponse.",
+      "status": "completed",
+      "activeForm": "Adding ingestion API endpoints",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1780082821661,
+      "updatedAt": 1780084609957
+    },
+    {
+      "id": "17",
+      "subject": "Add URL and file upload UI to ChatPanel",
+      "description": "Update ChatPanel.tsx to add: (1) URL input bar — paste URL → shows fetch indicator → sends to /api/ingest/url → applies result, (2) file upload button — accepts PDF/DOCX → sends to /api/ingest/file → applies result. Both show as chat messages.",
+      "status": "completed",
+      "activeForm": "Updating chat panel UI",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1780082829057,
+      "updatedAt": 1780084609958
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [disabled] [ref=e12]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Preview On" [active] [ref=e639] [cursor=pointer]:
+        - img [ref=e23]
+        - text: Preview On
+      - button "Load" [ref=e27] [cursor=pointer]
+      - button "Load CV" [ref=e28] [cursor=pointer]:
+        - img [ref=e29]
+        - text: Load CV
+      - button "Save" [ref=e31] [cursor=pointer]
+      - button "Export PDF" [ref=e32] [cursor=pointer]:
+        - img [ref=e33]
+        - text: Export PDF
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - button "Add" [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: Add
+        - button "Style" [ref=e41] [cursor=pointer]:
+          - img [ref=e42]
+          - text: Style
+        - button "Theme" [ref=e44] [cursor=pointer]:
+          - img [ref=e45]
+          - text: Theme
+      - generic [ref=e48]:
+        - heading "Components" [level=3] [ref=e49]
+        - generic [ref=e50]:
+          - button "👤 Header Name, title, photo, contact info" [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: 👤
+            - generic [ref=e53]:
+              - generic [ref=e54]: Header
+              - generic [ref=e55]: Name, title, photo, contact info
+            - img [ref=e56]
+          - button "📂 Section Section with title and divider" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: 📂
+            - generic [ref=e60]:
+              - generic [ref=e61]: Section
+              - generic [ref=e62]: Section with title and divider
+            - img [ref=e63]
+          - button "📝 Text Block Free-form text paragraph" [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]: 📝
+            - generic [ref=e67]:
+              - generic [ref=e68]: Text Block
+              - generic [ref=e69]: Free-form text paragraph
+            - img [ref=e70]
+          - button "💼 Experience Work experience entry" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: 💼
+            - generic [ref=e74]:
+              - generic [ref=e75]: Experience
+              - generic [ref=e76]: Work experience entry
+            - img [ref=e77]
+          - button "🎓 Education Education entry" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: 🎓
+            - generic [ref=e81]:
+              - generic [ref=e82]: Education
+              - generic [ref=e83]: Education entry
+            - img [ref=e84]
+          - button "⚡ Skills Skill tags with optional levels" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: ⚡
+            - generic [ref=e88]:
+              - generic [ref=e89]: Skills
+              - generic [ref=e90]: Skill tags with optional levels
+            - img [ref=e91]
+          - button "🚀 Project Portfolio project entry" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]: 🚀
+            - generic [ref=e95]:
+              - generic [ref=e96]: Project
+              - generic [ref=e97]: Portfolio project entry
+            - img [ref=e98]
+          - button "📜 Certification Certification or license" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: 📜
+            - generic [ref=e102]:
+              - generic [ref=e103]: Certification
+              - generic [ref=e104]: Certification or license
+            - img [ref=e105]
+          - button "🌐 Language Language proficiency" [ref=e107] [cursor=pointer]:
+            - generic [ref=e108]: 🌐
+            - generic [ref=e109]:
+              - generic [ref=e110]: Language
+              - generic [ref=e111]: Language proficiency
+            - img [ref=e112]
+          - button "🤝 Reference Professional reference" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: 🤝
+            - generic [ref=e116]:
+              - generic [ref=e117]: Reference
+              - generic [ref=e118]: Professional reference
+            - img [ref=e119]
+          - button "➖ Divider Horizontal divider line" [ref=e121] [cursor=pointer]:
+            - generic [ref=e122]: ➖
+            - generic [ref=e123]:
+              - generic [ref=e124]: Divider
+              - generic [ref=e125]: Horizontal divider line
+            - img [ref=e126]
+          - button "🖼️ Image Photo, logo, or picture" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: 🖼️
+            - generic [ref=e130]:
+              - generic [ref=e131]: Image
+              - generic [ref=e132]: Photo, logo, or picture
+            - img [ref=e133]
+          - button "▦ 2 Columns Two-column layout with child columns" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: ▦
+            - generic [ref=e137]:
+              - generic [ref=e138]: 2 Columns
+              - generic [ref=e139]: Two-column layout with child columns
+            - img [ref=e140]
+          - button "▧ 3 Columns Three-column layout with child columns" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: ▧
+            - generic [ref=e144]:
+              - generic [ref=e145]: 3 Columns
+              - generic [ref=e146]: Three-column layout with child columns
+            - img [ref=e147]
+          - button "▭ Row Horizontal row for side-by-side components" [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: ▭
+            - generic [ref=e151]:
+              - generic [ref=e152]: Row
+              - generic [ref=e153]: Horizontal row for side-by-side components
+            - img [ref=e154]
+          - button "▯ Column Single column container" [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: ▯
+            - generic [ref=e158]:
+              - generic [ref=e159]: Column
+              - generic [ref=e160]: Single column container
+            - img [ref=e161]
+          - button "↕️ Spacer Vertical spacing" [ref=e163] [cursor=pointer]:
+            - generic [ref=e164]: ↕️
+            - generic [ref=e165]:
+              - generic [ref=e166]: Spacer
+              - generic [ref=e167]: Vertical spacing
+            - img [ref=e168]
+    - generic [ref=e172]:
+      - generic [ref=e413]:
+        - button "Alexandra Chen Senior Product Manager ✉ alex.chen@email.com ☎ +1 (555) 234-5678 🔗 LinkedIn 📍 San Francisco, CA" [ref=e414] [cursor=pointer]:
+          - generic [ref=e417]:
+            - heading "Alexandra Chen" [level=1] [ref=e418]
+            - paragraph [ref=e419]: Senior Product Manager
+            - generic [ref=e420]:
+              - generic [ref=e421]:
+                - text: ✉
+                - link "alex.chen@email.com" [ref=e422]:
+                  - /url: mailto:alex.chen@email.com
+              - generic [ref=e423]: ☎ +1 (555) 234-5678
+              - generic [ref=e424]:
+                - text: 🔗
+                - link "LinkedIn" [ref=e425]:
+                  - /url: linkedin.com/in/alexchen
+              - generic [ref=e426]: 📍 San Francisco, CA
+        - button "Results-driven Product Manager with 8+ years of experience leading cross-functional teams to deliver innovative SaaS products. Proven track record of increasing revenue by 40% through data-driven strategy and customer-centric design." [ref=e427] [cursor=pointer]:
+          - paragraph [ref=e429]: Results-driven Product Manager with 8+ years of experience leading cross-functional teams to deliver innovative SaaS products. Proven track record of increasing revenue by 40% through data-driven strategy and customer-centric design.
+        - button "Skills Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆ Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★ Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆ Professional Experience Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65% Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e641] [cursor=pointer]:
+          - generic [ref=e432]:
+            - button "Skills Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆ Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★ Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e643]:
+              - button "Skills Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆ Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★ Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e645]:
+                - generic [ref=e438]:
+                  - button "Skills" [ref=e439]:
+                    - heading "Skills" [level=2] [ref=e443]
+                  - button "Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆" [ref=e444]:
+                    - generic [ref=e446]:
+                      - heading "Product" [level=3] [ref=e447]
+                      - generic [ref=e448]:
+                        - generic [ref=e449]: Strategy★★★★★
+                        - generic [ref=e450]: Roadmapping★★★★★
+                        - generic [ref=e451]:
+                          - text: A/B Testing
+                          - generic [ref=e452]: ★★★★☆
+                  - button "Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★" [ref=e453]:
+                    - generic [ref=e455]:
+                      - heading "Data" [level=3] [ref=e456]
+                      - generic [ref=e457]:
+                        - generic [ref=e458]:
+                          - text: SQL
+                          - generic [ref=e459]: ★★★★☆
+                        - generic [ref=e460]:
+                          - text: Python
+                          - generic [ref=e461]: ★★★☆☆
+                        - generic [ref=e462]: Analytics★★★★★
+                  - button "Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e463]:
+                    - generic [ref=e465]:
+                      - heading "Design" [level=3] [ref=e466]
+                      - generic [ref=e467]:
+                        - generic [ref=e468]:
+                          - text: UX Design
+                          - generic [ref=e469]: ★★★★☆
+                        - generic [ref=e470]: Figma★★★★★
+                        - generic [ref=e471]:
+                          - text: User Research
+                          - generic [ref=e472]: ★★★★☆
+            - button "Professional Experience Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65% Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e647]:
+              - button "Professional Experience Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65% Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e649]:
+                - generic [ref=e478]:
+                  - button "Professional Experience" [ref=e479]:
+                    - heading "Professional Experience" [level=2] [ref=e483]
+                  - button "Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65%" [ref=e484]:
+                    - generic [ref=e486]:
+                      - generic [ref=e487]:
+                        - heading "Senior Product Manager" [level=3] [ref=e488]
+                        - generic [ref=e489]: 2020 – Present
+                      - generic [ref=e490]:
+                        - generic [ref=e491]: TechCorp Inc.
+                        - generic [ref=e492]: ·
+                        - generic [ref=e493]: San Francisco, CA
+                      - list [ref=e494]:
+                        - listitem [ref=e495]:
+                          - generic [ref=e496]: •
+                          - generic [ref=e497]: Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year
+                        - listitem [ref=e498]:
+                          - generic [ref=e499]: •
+                          - generic [ref=e500]: Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65%
+                  - button "Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e501]:
+                    - generic [ref=e503]:
+                      - generic [ref=e504]:
+                        - heading "Product Manager" [level=3] [ref=e505]
+                        - generic [ref=e506]: 2017 – 2020
+                      - generic [ref=e507]:
+                        - generic [ref=e508]: InnovateLab
+                        - generic [ref=e509]: ·
+                        - generic [ref=e510]: New York, NY
+                      - list [ref=e511]:
+                        - listitem [ref=e512]:
+                          - generic [ref=e513]: •
+                          - generic [ref=e514]: Managed mobile payment solution with 500K+ users
+                        - listitem [ref=e515]:
+                          - generic [ref=e516]: •
+                          - generic [ref=e517]: Increased conversion rates by 45% through A/B testing and UX optimization
+        - button "Education MBA, Technology Management Stanford University 2017 Dean's List B.S. Computer Science UC Berkeley 2013 Magna Cum Laude Projects AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe Design System Component library used by 40+ designers. Figma Storybook React" [ref=e651] [cursor=pointer]:
+          - generic [ref=e520]:
+            - button "Education MBA, Technology Management Stanford University 2017 Dean's List B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e653]:
+              - button "Education MBA, Technology Management Stanford University 2017 Dean's List B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e655]:
+                - generic [ref=e526]:
+                  - button "Education" [ref=e527]:
+                    - heading "Education" [level=2] [ref=e531]
+                  - button "MBA, Technology Management Stanford University 2017 Dean's List" [ref=e532]:
+                    - generic [ref=e534]:
+                      - generic [ref=e535]:
+                        - generic [ref=e536]:
+                          - heading "MBA, Technology Management" [level=3] [ref=e537]
+                          - text: Stanford University
+                        - generic [ref=e538]: "2017"
+                      - text: Dean's List
+                  - button "B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e539]:
+                    - generic [ref=e541]:
+                      - generic [ref=e542]:
+                        - generic [ref=e543]:
+                          - heading "B.S. Computer Science" [level=3] [ref=e544]
+                          - text: UC Berkeley
+                        - generic [ref=e545]: "2013"
+                      - text: Magna Cum Laude
+            - button "Projects AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe Design System Component library used by 40+ designers. Figma Storybook React" [ref=e657]:
+              - button "Projects AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe Design System Component library used by 40+ designers. Figma Storybook React" [ref=e659]:
+                - generic [ref=e551]:
+                  - button "Projects" [ref=e552]:
+                    - heading "Projects" [level=2] [ref=e556]
+                  - button "AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow" [ref=e557]:
+                    - generic [ref=e559]:
+                      - heading "AI Analytics Platform" [level=3] [ref=e561]
+                      - generic [ref=e562]: Real-time ML dashboard for enterprise SaaS.
+                      - generic [ref=e563]:
+                        - generic [ref=e564]: React
+                        - generic [ref=e565]: Python
+                        - generic [ref=e566]: TensorFlow
+                  - button "Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe" [ref=e567]:
+                    - generic [ref=e569]:
+                      - heading "Mobile Payment SDK" [level=3] [ref=e571]
+                      - generic [ref=e572]: Cross-platform payment integration library.
+                      - generic [ref=e573]:
+                        - generic [ref=e574]: Swift
+                        - generic [ref=e575]: Kotlin
+                        - generic [ref=e576]: Stripe
+                  - button "Design System Component library used by 40+ designers. Figma Storybook React" [ref=e577]:
+                    - generic [ref=e579]:
+                      - heading "Design System" [level=3] [ref=e581]
+                      - generic [ref=e582]: Component library used by 40+ designers.
+                      - generic [ref=e583]:
+                        - generic [ref=e584]: Figma
+                        - generic [ref=e585]: Storybook
+                        - generic [ref=e586]: React
+        - button "Languages English Native Mandarin Fluent Certifications Certified ScrumMaster (CSM) Scrum Alliance · Date Product Analytics Certificate Mixpanel · Date" [ref=e661] [cursor=pointer]:
+          - generic [ref=e589]:
+            - button "Languages English Native Mandarin Fluent" [ref=e663]:
+              - button "Languages English Native Mandarin Fluent" [ref=e665]:
+                - generic [ref=e595]:
+                  - button "Languages" [ref=e596]:
+                    - heading "Languages" [level=2] [ref=e600]
+                  - button "English Native" [ref=e601]:
+                    - generic [ref=e603]:
+                      - generic [ref=e604]: English
+                      - generic [ref=e605]: Native
+                  - button "Mandarin Fluent" [ref=e606]:
+                    - generic [ref=e608]:
+                      - generic [ref=e609]: Mandarin
+                      - generic [ref=e610]: Fluent
+            - button "Certifications Certified ScrumMaster (CSM) Scrum Alliance · Date Product Analytics Certificate Mixpanel · Date" [ref=e667]:
+              - button "Certifications Certified ScrumMaster (CSM) Scrum Alliance · Date Product Analytics Certificate Mixpanel · Date" [ref=e669]:
+                - generic [ref=e616]:
+                  - button "Certifications" [ref=e617]:
+                    - heading "Certifications" [level=2] [ref=e621]
+                  - button "Certified ScrumMaster (CSM) Scrum Alliance · Date" [ref=e622]:
+                    - generic [ref=e624]:
+                      - heading "Certified ScrumMaster (CSM)" [level=3] [ref=e625]
+                      - generic [ref=e626]:
+                        - generic [ref=e627]: Scrum Alliance
+                        - generic [ref=e628]: ·
+                        - generic [ref=e629]: Date
+                  - button "Product Analytics Certificate Mixpanel · Date" [ref=e630]:
+                    - generic [ref=e632]:
+                      - heading "Product Analytics Certificate" [level=3] [ref=e633]
+                      - generic [ref=e634]:
+                        - generic [ref=e635]: Mixpanel
+                        - generic [ref=e636]: ·
+                        - generic [ref=e637]: Date
+      - status [ref=e638]
+    - generic [ref=e178]:
+      - generic [ref=e179]:
+        - button "Form" [ref=e180] [cursor=pointer]:
+          - img [ref=e181]
+          - text: Form
+        - button "Tree" [ref=e183] [cursor=pointer]:
+          - img [ref=e184]
+          - text: Tree
+        - button "Chat" [ref=e186] [cursor=pointer]:
+          - img [ref=e187]
+          - text: Chat
+      - generic [ref=e190]:
+        - generic [ref=e191]:
+          - heading "📋 CV Data" [level=3] [ref=e192]
+          - paragraph [ref=e193]: Fill in your details, then click "Generate CV" to build the canvas.
+        - generic [ref=e194]:
+          - heading "👤 Header / Contact" [level=4] [ref=e195]:
+            - generic [ref=e196]: 👤
+            - text: Header / Contact
+          - generic [ref=e197]:
+            - generic [ref=e198]: Full Name
+            - textbox "John Doe" [ref=e199]
+          - generic [ref=e200]:
+            - generic [ref=e201]: Professional Title
+            - textbox "Senior Software Engineer" [ref=e202]
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - generic [ref=e205]: Email
+              - textbox "john@example.com" [ref=e206]
+            - generic [ref=e207]:
+              - generic [ref=e208]: Phone
+              - textbox "+1 234 567 890" [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]:
+              - generic [ref=e212]: LinkedIn
+              - textbox "linkedin.com/in/..." [ref=e213]
+            - generic [ref=e214]:
+              - generic [ref=e215]: Website
+              - textbox "yoursite.com" [ref=e216]
+          - generic [ref=e217]:
+            - generic [ref=e218]: Location
+            - textbox "City, Country" [ref=e219]
+        - generic [ref=e220]:
+          - heading "📝 Professional Summary" [level=4] [ref=e221]:
+            - generic [ref=e222]: 📝
+            - text: Professional Summary
+          - textbox "A brief professional summary highlighting your key strengths and experience..." [ref=e223]
+        - generic [ref=e224]:
+          - heading "💼 Work Experience" [level=4] [ref=e225]:
+            - generic [ref=e226]: 💼
+            - text: Work Experience
+          - button "+ Add Experience" [ref=e227] [cursor=pointer]
+        - generic [ref=e228]:
+          - heading "🎓 Education" [level=4] [ref=e229]:
+            - generic [ref=e230]: 🎓
+            - text: Education
+          - button "+ Add Education" [ref=e231] [cursor=pointer]
+        - generic [ref=e232]:
+          - heading "⚡ Skills" [level=4] [ref=e233]:
+            - generic [ref=e234]: ⚡
+            - text: Skills
+          - generic [ref=e235]:
+            - generic [ref=e236]: Skills (comma-separated)
+            - textbox "JavaScript, Python, React, Node.js, PostgreSQL" [ref=e237]
+        - generic [ref=e238]:
+          - heading "🌐 Languages" [level=4] [ref=e239]:
+            - generic [ref=e240]: 🌐
+            - text: Languages
+          - button "+ Add Language" [ref=e241] [cursor=pointer]
+        - button "🚀 Generate CV from Form Data" [ref=e242] [cursor=pointer]

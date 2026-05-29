@@ -1,0 +1,509 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [disabled] [ref=e12]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Load" [ref=e23] [cursor=pointer]
+      - button "Save" [ref=e24] [cursor=pointer]
+      - button "Export PDF" [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - text: Export PDF
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - button "Add" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Add
+        - button "Style" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: Style
+        - button "Theme" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - text: Theme
+      - generic [ref=e41]:
+        - heading "Components" [level=3] [ref=e42]
+        - generic [ref=e43]:
+          - button "👤 Header Name, title, photo, contact info" [ref=e44] [cursor=pointer]:
+            - generic [ref=e45]: 👤
+            - generic [ref=e46]:
+              - generic [ref=e47]: Header
+              - generic [ref=e48]: Name, title, photo, contact info
+            - img [ref=e49]
+          - button "📂 Section Section with title and divider" [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: 📂
+            - generic [ref=e53]:
+              - generic [ref=e54]: Section
+              - generic [ref=e55]: Section with title and divider
+            - img [ref=e56]
+          - button "📝 Text Block Free-form text paragraph" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: 📝
+            - generic [ref=e60]:
+              - generic [ref=e61]: Text Block
+              - generic [ref=e62]: Free-form text paragraph
+            - img [ref=e63]
+          - button "💼 Experience Work experience entry" [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]: 💼
+            - generic [ref=e67]:
+              - generic [ref=e68]: Experience
+              - generic [ref=e69]: Work experience entry
+            - img [ref=e70]
+          - button "🎓 Education Education entry" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: 🎓
+            - generic [ref=e74]:
+              - generic [ref=e75]: Education
+              - generic [ref=e76]: Education entry
+            - img [ref=e77]
+          - button "⚡ Skills Skill tags with optional levels" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: ⚡
+            - generic [ref=e81]:
+              - generic [ref=e82]: Skills
+              - generic [ref=e83]: Skill tags with optional levels
+            - img [ref=e84]
+          - button "🚀 Project Portfolio project entry" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: 🚀
+            - generic [ref=e88]:
+              - generic [ref=e89]: Project
+              - generic [ref=e90]: Portfolio project entry
+            - img [ref=e91]
+          - button "📜 Certification Certification or license" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]: 📜
+            - generic [ref=e95]:
+              - generic [ref=e96]: Certification
+              - generic [ref=e97]: Certification or license
+            - img [ref=e98]
+          - button "🌐 Language Language proficiency" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: 🌐
+            - generic [ref=e102]:
+              - generic [ref=e103]: Language
+              - generic [ref=e104]: Language proficiency
+            - img [ref=e105]
+          - button "🤝 Reference Professional reference" [ref=e107] [cursor=pointer]:
+            - generic [ref=e108]: 🤝
+            - generic [ref=e109]:
+              - generic [ref=e110]: Reference
+              - generic [ref=e111]: Professional reference
+            - img [ref=e112]
+          - button "➖ Divider Horizontal divider line" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: ➖
+            - generic [ref=e116]:
+              - generic [ref=e117]: Divider
+              - generic [ref=e118]: Horizontal divider line
+            - img [ref=e119]
+          - button "🖼️ Image Photo, logo, or picture" [ref=e121] [cursor=pointer]:
+            - generic [ref=e122]: 🖼️
+            - generic [ref=e123]:
+              - generic [ref=e124]: Image
+              - generic [ref=e125]: Photo, logo, or picture
+            - img [ref=e126]
+          - button "▦ 2 Columns Two-column layout with child columns" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: ▦
+            - generic [ref=e130]:
+              - generic [ref=e131]: 2 Columns
+              - generic [ref=e132]: Two-column layout with child columns
+            - img [ref=e133]
+          - button "▧ 3 Columns Three-column layout with child columns" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: ▧
+            - generic [ref=e137]:
+              - generic [ref=e138]: 3 Columns
+              - generic [ref=e139]: Three-column layout with child columns
+            - img [ref=e140]
+          - button "▭ Row Horizontal row for side-by-side components" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: ▭
+            - generic [ref=e144]:
+              - generic [ref=e145]: Row
+              - generic [ref=e146]: Horizontal row for side-by-side components
+            - img [ref=e147]
+          - button "▯ Column Single column container" [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: ▯
+            - generic [ref=e151]:
+              - generic [ref=e152]: Column
+              - generic [ref=e153]: Single column container
+            - img [ref=e154]
+          - button "↕️ Spacer Vertical spacing" [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: ↕️
+            - generic [ref=e158]:
+              - generic [ref=e159]: Spacer
+              - generic [ref=e160]: Vertical spacing
+            - img [ref=e161]
+    - generic [ref=e165]:
+      - generic [ref=e1112] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▐
+            - generic: "#1"
+        - button [ref=e1113]:
+          - img [ref=e1114]
+        - button "Column Liam O'Connor Full-Stack Developer & UX Designer ✉ liam@oconnor.dev ☎ +353 87 123 4567 🔗 LinkedIn 📍 Dublin, Ireland Columns Column Column Experience Column Senior Developer 2021 – Present Stripe · Dublin • Built payment processing UI used by 1M+ merchants • Improved frontend performance by 40% through code splitting UX Engineer 2019 – 2021 Intercom · Dublin • Redesigned onboarding flow increasing activation by 25% Column Column Column Skills Column Frontend React★★★★★ TypeScript★★★★★ CSS★★★★☆ Figma★★★★☆ Backend Node.js★★★★☆ PostgreSQL★★★★☆ GraphQL★★★★☆ AWS★★★☆☆ Column Education Column B.S. Computer Science Trinity College Dublin 2019 Column Column Column Projects Column PayFlow Open-source payment dashboard. 3.5K stars. React D3.js Node.js DesignTokens Design system token manager. TypeScript Vite Tailwind Column Languages Column English Native Irish Conversational" [ref=e1121]:
+          - generic: Column
+          - generic [ref=e1122]:
+            - generic [ref=e1126]:
+              - heading "Liam O'Connor" [level=1] [ref=e1127]
+              - paragraph [ref=e1128]: Full-Stack Developer & UX Designer
+              - generic [ref=e1129]:
+                - generic [ref=e1130]:
+                  - text: ✉
+                  - link "liam@oconnor.dev" [ref=e1131]:
+                    - /url: mailto:liam@oconnor.dev
+                - generic [ref=e1132]: ☎ +353 87 123 4567
+                - generic [ref=e1133]:
+                  - text: 🔗
+                  - link "LinkedIn" [ref=e1134]:
+                    - /url: linkedin.com/in/liamoconnor
+                - generic [ref=e1135]: 📍 Dublin, Ireland
+            - button "Columns Column Column Experience Column Senior Developer 2021 – Present Stripe · Dublin • Built payment processing UI used by 1M+ merchants • Improved frontend performance by 40% through code splitting UX Engineer 2019 – 2021 Intercom · Dublin • Redesigned onboarding flow increasing activation by 25% Column Column Column Skills Column Frontend React★★★★★ TypeScript★★★★★ CSS★★★★☆ Figma★★★★☆ Backend Node.js★★★★☆ PostgreSQL★★★★☆ GraphQL★★★★☆ AWS★★★☆☆ Column Education Column B.S. Computer Science Trinity College Dublin 2019 Column Column Column Projects Column PayFlow Open-source payment dashboard. 3.5K stars. React D3.js Node.js DesignTokens Design system token manager. TypeScript Vite Tailwind Column Languages Column English Native Irish Conversational" [ref=e1137]:
+              - generic: Columns
+              - generic [ref=e1138]:
+                - button "Column Column Experience Column Senior Developer 2021 – Present Stripe · Dublin • Built payment processing UI used by 1M+ merchants • Improved frontend performance by 40% through code splitting UX Engineer 2019 – 2021 Intercom · Dublin • Redesigned onboarding flow increasing activation by 25%" [ref=e1140]:
+                  - generic: Column
+                  - button "Column Experience Column Senior Developer 2021 – Present Stripe · Dublin • Built payment processing UI used by 1M+ merchants • Improved frontend performance by 40% through code splitting UX Engineer 2019 – 2021 Intercom · Dublin • Redesigned onboarding flow increasing activation by 25%" [ref=e1143]:
+                    - generic: Column
+                    - generic [ref=e1144]:
+                      - heading "Experience" [level=2] [ref=e1149]
+                      - button "Column Senior Developer 2021 – Present Stripe · Dublin • Built payment processing UI used by 1M+ merchants • Improved frontend performance by 40% through code splitting UX Engineer 2019 – 2021 Intercom · Dublin • Redesigned onboarding flow increasing activation by 25%" [ref=e1151]:
+                        - generic: Column
+                        - generic [ref=e1152]:
+                          - generic [ref=e1155]:
+                            - generic [ref=e1156]:
+                              - heading "Senior Developer" [level=3] [ref=e1157]
+                              - generic [ref=e1158]: 2021 – Present
+                            - generic [ref=e1159]:
+                              - generic [ref=e1160]: Stripe
+                              - generic [ref=e1161]: ·
+                              - generic [ref=e1162]: Dublin
+                            - list [ref=e1163]:
+                              - listitem [ref=e1164]:
+                                - generic [ref=e1165]: •
+                                - generic [ref=e1166]: Built payment processing UI used by 1M+ merchants
+                              - listitem [ref=e1167]:
+                                - generic [ref=e1168]: •
+                                - generic [ref=e1169]: Improved frontend performance by 40% through code splitting
+                          - generic [ref=e1172]:
+                            - generic [ref=e1173]:
+                              - heading "UX Engineer" [level=3] [ref=e1174]
+                              - generic [ref=e1175]: 2019 – 2021
+                            - generic [ref=e1176]:
+                              - generic [ref=e1177]: Intercom
+                              - generic [ref=e1178]: ·
+                              - generic [ref=e1179]: Dublin
+                            - list [ref=e1180]:
+                              - listitem [ref=e1181]:
+                                - generic [ref=e1182]: •
+                                - generic [ref=e1183]: Redesigned onboarding flow increasing activation by 25%
+                - button "Column Column Column Skills Column Frontend React★★★★★ TypeScript★★★★★ CSS★★★★☆ Figma★★★★☆ Backend Node.js★★★★☆ PostgreSQL★★★★☆ GraphQL★★★★☆ AWS★★★☆☆ Column Education Column B.S. Computer Science Trinity College Dublin 2019" [ref=e1185]:
+                  - generic: Column
+                  - button "Column Column Skills Column Frontend React★★★★★ TypeScript★★★★★ CSS★★★★☆ Figma★★★★☆ Backend Node.js★★★★☆ PostgreSQL★★★★☆ GraphQL★★★★☆ AWS★★★☆☆ Column Education Column B.S. Computer Science Trinity College Dublin 2019" [ref=e1188]:
+                    - generic: Column
+                    - generic [ref=e1189]:
+                      - button "Column Skills Column Frontend React★★★★★ TypeScript★★★★★ CSS★★★★☆ Figma★★★★☆ Backend Node.js★★★★☆ PostgreSQL★★★★☆ GraphQL★★★★☆ AWS★★★☆☆" [ref=e1191]:
+                        - generic: Column
+                        - generic [ref=e1192]:
+                          - heading "Skills" [level=2] [ref=e1197]
+                          - button "Column Frontend React★★★★★ TypeScript★★★★★ CSS★★★★☆ Figma★★★★☆ Backend Node.js★★★★☆ PostgreSQL★★★★☆ GraphQL★★★★☆ AWS★★★☆☆" [ref=e1199]:
+                            - generic: Column
+                            - generic [ref=e1200]:
+                              - generic [ref=e1203]:
+                                - heading "Frontend" [level=3] [ref=e1204]
+                                - generic [ref=e1205]:
+                                  - generic [ref=e1206]: React★★★★★
+                                  - generic [ref=e1207]: TypeScript★★★★★
+                                  - generic [ref=e1208]:
+                                    - text: CSS
+                                    - generic [ref=e1209]: ★★★★☆
+                                  - generic [ref=e1210]:
+                                    - text: Figma
+                                    - generic [ref=e1211]: ★★★★☆
+                              - generic [ref=e1214]:
+                                - heading "Backend" [level=3] [ref=e1215]
+                                - generic [ref=e1216]:
+                                  - generic [ref=e1217]:
+                                    - text: Node.js
+                                    - generic [ref=e1218]: ★★★★☆
+                                  - generic [ref=e1219]:
+                                    - text: PostgreSQL
+                                    - generic [ref=e1220]: ★★★★☆
+                                  - generic [ref=e1221]:
+                                    - text: GraphQL
+                                    - generic [ref=e1222]: ★★★★☆
+                                  - generic [ref=e1223]:
+                                    - text: AWS
+                                    - generic [ref=e1224]: ★★★☆☆
+                      - button "Column Education Column B.S. Computer Science Trinity College Dublin 2019" [ref=e1226]:
+                        - generic: Column
+                        - generic [ref=e1227]:
+                          - heading "Education" [level=2] [ref=e1232]
+                          - button "Column B.S. Computer Science Trinity College Dublin 2019" [ref=e1234]:
+                            - generic: Column
+                            - generic [ref=e1239]:
+                              - generic [ref=e1240]:
+                                - heading "B.S. Computer Science" [level=3] [ref=e1241]
+                                - text: Trinity College Dublin
+                              - generic [ref=e1242]: "2019"
+                - button "Column Column Column Projects Column PayFlow Open-source payment dashboard. 3.5K stars. React D3.js Node.js DesignTokens Design system token manager. TypeScript Vite Tailwind Column Languages Column English Native Irish Conversational" [ref=e1244]:
+                  - generic: Column
+                  - button "Column Column Projects Column PayFlow Open-source payment dashboard. 3.5K stars. React D3.js Node.js DesignTokens Design system token manager. TypeScript Vite Tailwind Column Languages Column English Native Irish Conversational" [ref=e1247]:
+                    - generic: Column
+                    - generic [ref=e1248]:
+                      - button "Column Projects Column PayFlow Open-source payment dashboard. 3.5K stars. React D3.js Node.js DesignTokens Design system token manager. TypeScript Vite Tailwind" [ref=e1250]:
+                        - generic: Column
+                        - generic [ref=e1251]:
+                          - heading "Projects" [level=2] [ref=e1256]
+                          - button "Column PayFlow Open-source payment dashboard. 3.5K stars. React D3.js Node.js DesignTokens Design system token manager. TypeScript Vite Tailwind" [ref=e1258]:
+                            - generic: Column
+                            - generic [ref=e1259]:
+                              - generic [ref=e1262]:
+                                - heading "PayFlow" [level=3] [ref=e1264]
+                                - generic [ref=e1265]: Open-source payment dashboard. 3.5K stars.
+                                - generic [ref=e1266]:
+                                  - generic [ref=e1267]: React
+                                  - generic [ref=e1268]: D3.js
+                                  - generic [ref=e1269]: Node.js
+                              - generic [ref=e1272]:
+                                - heading "DesignTokens" [level=3] [ref=e1274]
+                                - generic [ref=e1275]: Design system token manager.
+                                - generic [ref=e1276]:
+                                  - generic [ref=e1277]: TypeScript
+                                  - generic [ref=e1278]: Vite
+                                  - generic [ref=e1279]: Tailwind
+                      - button "Column Languages Column English Native Irish Conversational" [ref=e1281]:
+                        - generic: Column
+                        - generic [ref=e1282]:
+                          - heading "Languages" [level=2] [ref=e1287]
+                          - button "Column English Native Irish Conversational" [ref=e1289]:
+                            - generic: Column
+                            - generic [ref=e1290]:
+                              - generic [ref=e1293]:
+                                - generic [ref=e1294]: English
+                                - generic [ref=e1295]: Native
+                              - generic [ref=e1298]:
+                                - generic [ref=e1299]: Irish
+                                - generic [ref=e1300]: Conversational
+      - status [ref=e625]
+    - generic [ref=e171]:
+      - generic [ref=e172]:
+        - button "Form" [ref=e173] [cursor=pointer]:
+          - img [ref=e174]
+          - text: Form
+        - button "Tree" [ref=e176] [cursor=pointer]:
+          - img [ref=e177]
+          - text: Tree
+        - button "Chat" [ref=e179] [cursor=pointer]:
+          - img [ref=e180]
+          - text: Chat
+      - generic [ref=e626]:
+        - heading "Component Tree" [level=3] [ref=e627]
+        - generic [ref=e1301]:
+          - generic [ref=e1302] [cursor=pointer]:
+            - generic [ref=e1303]: "1"
+            - generic [ref=e1304]: ▫
+            - generic [ref=e1305]: column
+            - generic [ref=e1306]: (2)
+            - button [ref=e1307]:
+              - img [ref=e1308]
+          - generic [ref=e1310]:
+            - generic [ref=e1312] [cursor=pointer]:
+              - generic [ref=e1313]: 👤
+              - generic [ref=e1314]: Liam O'Connor
+              - button [ref=e1315]:
+                - img [ref=e1316]
+            - generic [ref=e1318]:
+              - generic [ref=e1319] [cursor=pointer]:
+                - generic [ref=e1320]: ▥
+                - generic [ref=e1321]: columns
+                - generic [ref=e1322]: (3)
+                - button [ref=e1323]:
+                  - img [ref=e1324]
+              - generic [ref=e1326]:
+                - generic [ref=e1327]:
+                  - generic [ref=e1328] [cursor=pointer]:
+                    - generic [ref=e1329]: ▫
+                    - generic [ref=e1330]: column
+                    - generic [ref=e1331]: (1)
+                    - button [ref=e1332]:
+                      - img [ref=e1333]
+                  - generic [ref=e1336]:
+                    - generic [ref=e1337] [cursor=pointer]:
+                      - generic [ref=e1338]: ▫
+                      - generic [ref=e1339]: column
+                      - generic [ref=e1340]: (2)
+                      - button [ref=e1341]:
+                        - img [ref=e1342]
+                    - generic [ref=e1344]:
+                      - generic [ref=e1346] [cursor=pointer]:
+                        - generic [ref=e1347]: 📂
+                        - generic [ref=e1348]: Experience
+                        - button [ref=e1349]:
+                          - img [ref=e1350]
+                      - generic [ref=e1352]:
+                        - generic [ref=e1353] [cursor=pointer]:
+                          - generic [ref=e1354]: ▫
+                          - generic [ref=e1355]: column
+                          - generic [ref=e1356]: (2)
+                          - button [ref=e1357]:
+                            - img [ref=e1358]
+                        - generic [ref=e1360]:
+                          - generic [ref=e1362] [cursor=pointer]:
+                            - generic [ref=e1363]: 💼
+                            - generic [ref=e1364]: Senior Developer
+                            - button [ref=e1365]:
+                              - img [ref=e1366]
+                          - generic [ref=e1369] [cursor=pointer]:
+                            - generic [ref=e1370]: 💼
+                            - generic [ref=e1371]: UX Engineer
+                            - button [ref=e1372]:
+                              - img [ref=e1373]
+                - generic [ref=e1375]:
+                  - generic [ref=e1376] [cursor=pointer]:
+                    - generic [ref=e1377]: ▫
+                    - generic [ref=e1378]: column
+                    - generic [ref=e1379]: (1)
+                    - button [ref=e1380]:
+                      - img [ref=e1381]
+                  - generic [ref=e1384]:
+                    - generic [ref=e1385] [cursor=pointer]:
+                      - generic [ref=e1386]: ▫
+                      - generic [ref=e1387]: column
+                      - generic [ref=e1388]: (2)
+                      - button [ref=e1389]:
+                        - img [ref=e1390]
+                    - generic [ref=e1392]:
+                      - generic [ref=e1393]:
+                        - generic [ref=e1394] [cursor=pointer]:
+                          - generic [ref=e1395]: ▫
+                          - generic [ref=e1396]: column
+                          - generic [ref=e1397]: (2)
+                          - button [ref=e1398]:
+                            - img [ref=e1399]
+                        - generic [ref=e1401]:
+                          - generic [ref=e1403] [cursor=pointer]:
+                            - generic [ref=e1404]: 📂
+                            - generic [ref=e1405]: Skills
+                            - button [ref=e1406]:
+                              - img [ref=e1407]
+                          - generic [ref=e1409]:
+                            - generic [ref=e1410] [cursor=pointer]:
+                              - generic [ref=e1411]: ▫
+                              - generic [ref=e1412]: column
+                              - generic [ref=e1413]: (2)
+                              - button [ref=e1414]:
+                                - img [ref=e1415]
+                            - generic [ref=e1417]:
+                              - generic [ref=e1419] [cursor=pointer]:
+                                - generic [ref=e1420]: ⚡
+                                - generic [ref=e1421]: Skills
+                                - button [ref=e1422]:
+                                  - img [ref=e1423]
+                              - generic [ref=e1426] [cursor=pointer]:
+                                - generic [ref=e1427]: ⚡
+                                - generic [ref=e1428]: Skills
+                                - button [ref=e1429]:
+                                  - img [ref=e1430]
+                      - generic [ref=e1432]:
+                        - generic [ref=e1433] [cursor=pointer]:
+                          - generic [ref=e1434]: ▫
+                          - generic [ref=e1435]: column
+                          - generic [ref=e1436]: (2)
+                          - button [ref=e1437]:
+                            - img [ref=e1438]
+                        - generic [ref=e1440]:
+                          - generic [ref=e1442] [cursor=pointer]:
+                            - generic [ref=e1443]: 📂
+                            - generic [ref=e1444]: Education
+                            - button [ref=e1445]:
+                              - img [ref=e1446]
+                          - generic [ref=e1448]:
+                            - generic [ref=e1449] [cursor=pointer]:
+                              - generic [ref=e1450]: ▫
+                              - generic [ref=e1451]: column
+                              - generic [ref=e1452]: (1)
+                              - button [ref=e1453]:
+                                - img [ref=e1454]
+                            - generic [ref=e1458] [cursor=pointer]:
+                              - generic [ref=e1459]: 🎓
+                              - generic [ref=e1460]: B.S. Computer Science
+                              - button [ref=e1461]:
+                                - img [ref=e1462]
+                - generic [ref=e1464]:
+                  - generic [ref=e1465] [cursor=pointer]:
+                    - generic [ref=e1466]: ▫
+                    - generic [ref=e1467]: column
+                    - generic [ref=e1468]: (1)
+                    - button [ref=e1469]:
+                      - img [ref=e1470]
+                  - generic [ref=e1473]:
+                    - generic [ref=e1474] [cursor=pointer]:
+                      - generic [ref=e1475]: ▫
+                      - generic [ref=e1476]: column
+                      - generic [ref=e1477]: (2)
+                      - button [ref=e1478]:
+                        - img [ref=e1479]
+                    - generic [ref=e1481]:
+                      - generic [ref=e1482]:
+                        - generic [ref=e1483] [cursor=pointer]:
+                          - generic [ref=e1484]: ▫
+                          - generic [ref=e1485]: column
+                          - generic [ref=e1486]: (2)
+                          - button [ref=e1487]:
+                            - img [ref=e1488]
+                        - generic [ref=e1490]:
+                          - generic [ref=e1492] [cursor=pointer]:
+                            - generic [ref=e1493]: 📂
+                            - generic [ref=e1494]: Projects
+                            - button [ref=e1495]:
+                              - img [ref=e1496]
+                          - generic [ref=e1498]:
+                            - generic [ref=e1499] [cursor=pointer]:
+                              - generic [ref=e1500]: ▫
+                              - generic [ref=e1501]: column
+                              - generic [ref=e1502]: (2)
+                              - button [ref=e1503]:
+                                - img [ref=e1504]
+                            - generic [ref=e1506]:
+                              - generic [ref=e1508] [cursor=pointer]:
+                                - generic [ref=e1509]: 🚀
+                                - generic [ref=e1510]: PayFlow
+                                - button [ref=e1511]:
+                                  - img [ref=e1512]
+                              - generic [ref=e1515] [cursor=pointer]:
+                                - generic [ref=e1516]: 🚀
+                                - generic [ref=e1517]: DesignTokens
+                                - button [ref=e1518]:
+                                  - img [ref=e1519]
+                      - generic [ref=e1521]:
+                        - generic [ref=e1522] [cursor=pointer]:
+                          - generic [ref=e1523]: ▫
+                          - generic [ref=e1524]: column
+                          - generic [ref=e1525]: (2)
+                          - button [ref=e1526]:
+                            - img [ref=e1527]
+                        - generic [ref=e1529]:
+                          - generic [ref=e1531] [cursor=pointer]:
+                            - generic [ref=e1532]: 📂
+                            - generic [ref=e1533]: Languages
+                            - button [ref=e1534]:
+                              - img [ref=e1535]
+                          - generic [ref=e1537]:
+                            - generic [ref=e1538] [cursor=pointer]:
+                              - generic [ref=e1539]: ▫
+                              - generic [ref=e1540]: column
+                              - generic [ref=e1541]: (2)
+                              - button [ref=e1542]:
+                                - img [ref=e1543]
+                            - generic [ref=e1545]:
+                              - generic [ref=e1547] [cursor=pointer]:
+                                - generic [ref=e1548]: 🌐
+                                - generic [ref=e1549]: Language
+                                - button [ref=e1550]:
+                                  - img [ref=e1551]
+                              - generic [ref=e1554] [cursor=pointer]:
+                                - generic [ref=e1555]: 🌐
+                                - generic [ref=e1556]: Language
+                                - button [ref=e1557]:
+                                  - img [ref=e1558]

@@ -1,0 +1,583 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: https://a2ui.org/guides/client-setup/#client-setup-guide
+  - banner [ref=e3]:
+    - navigation "Header" [ref=e4]:
+      - link "A2UI" [ref=e5] [cursor=pointer]:
+        - /url: https://a2ui.org/
+        - img "logo" [ref=e6]
+      - generic [ref=e8]:
+        - generic [ref=e10]: A2UI
+        - generic:
+          - generic: Client Setup
+      - generic [ref=e11]:
+        - radio "Switch to dark mode"
+        - generic "Switch to dark mode" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+        - radio "Switch to light mode"
+      - dialog [ref=e15]:
+        - search [ref=e16]:
+          - generic [ref=e17]:
+            - textbox "Search" [ref=e18]
+            - generic:
+              - img
+            - navigation "Search":
+              - button "Clear":
+                - img
+          - generic [ref=e20]: Initializing search
+      - link "google/A2UI 15k 1.2k" [ref=e22] [cursor=pointer]:
+        - /url: https://github.com/google/A2UI
+        - img [ref=e24]
+        - generic [ref=e26]:
+          - text: google/A2UI
+          - list [ref=e27]:
+            - listitem [ref=e28]: 15k
+            - listitem [ref=e29]: 1.2k
+  - generic [ref=e30]:
+    - main [ref=e31]:
+      - generic [ref=e32]:
+        - navigation "Navigation" [ref=e36]:
+          - generic [ref=e37]: A2UI
+          - list [ref=e38]:
+            - listitem [ref=e39]:
+              - link "Home" [ref=e40] [cursor=pointer]:
+                - /url: https://a2ui.org/
+                - generic [ref=e41]: Home
+            - listitem [ref=e42]:
+              - generic [ref=e44]: Introduction & FAQ
+            - listitem [ref=e46]:
+              - link "Quickstart" [ref=e47] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/
+                - generic [ref=e48]: Quickstart
+            - listitem [ref=e49]:
+              - link "A2UI Composer ⭐" [ref=e50] [cursor=pointer]:
+                - /url: https://a2ui.org/composer/
+                - generic [ref=e51]: A2UI Composer ⭐
+            - listitem [ref=e52]:
+              - generic [ref=e54]: Concepts
+            - listitem [ref=e56]:
+              - generic [ref=e58]: Guides
+              - navigation "Guides" [ref=e60]:
+                - list [ref=e61]:
+                  - listitem [ref=e62]:
+                    - link "Client Setup" [ref=e63] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/client-setup/
+                      - generic [ref=e64]: Client Setup
+                  - listitem [ref=e65]:
+                    - link "Agent Development" [ref=e66] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/agent-development/
+                      - generic [ref=e67]: Agent Development
+                  - listitem [ref=e68]:
+                    - link "Use A2UI with Any Agent Framework (AG-UI)" [ref=e69] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/a2ui-with-any-agent-framework/
+                      - generic [ref=e70]: Use A2UI with Any Agent Framework (AG-UI)
+                  - listitem [ref=e71]:
+                    - link "Renderer Development" [ref=e72] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/renderer-development/
+                      - generic [ref=e73]: Renderer Development
+                  - listitem [ref=e74]:
+                    - link "Defining Your Own Catalog" [ref=e75] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/defining-your-own-catalog/
+                      - generic [ref=e76]: Defining Your Own Catalog
+                  - listitem [ref=e77]:
+                    - link "Authoring Custom Components" [ref=e78] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/authoring-components/
+                      - generic [ref=e79]: Authoring Custom Components
+                  - listitem [ref=e80]:
+                    - link "Theming & Styling" [ref=e81] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/theming/
+                      - generic [ref=e82]: Theming & Styling
+                  - listitem [ref=e83]:
+                    - link "A2UI over MCP" [ref=e84] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/a2ui_over_mcp/
+                      - generic [ref=e85]: A2UI over MCP
+                  - listitem [ref=e86]:
+                    - link "MCP Apps in A2UI" [ref=e87] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/mcp-apps-in-a2ui/
+                      - generic [ref=e88]: MCP Apps in A2UI
+                  - listitem [ref=e89]:
+                    - link "A2UI in MCP Apps" [ref=e90] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/a2ui-in-mcp-apps/
+                      - generic [ref=e91]: A2UI in MCP Apps
+            - listitem [ref=e92]:
+              - generic [ref=e94]: Reference
+            - listitem [ref=e96]:
+              - generic [ref=e98]: Specifications
+            - listitem [ref=e100]:
+              - generic [ref=e102]: Ecosystem
+            - listitem [ref=e104]:
+              - link "Roadmap" [ref=e105] [cursor=pointer]:
+                - /url: https://a2ui.org/roadmap/
+                - generic [ref=e106]: Roadmap
+        - navigation "Table of contents" [ref=e110]:
+          - generic [ref=e111]: Table of contents
+          - list [ref=e112]:
+            - listitem [ref=e113]:
+              - link "Renderers" [ref=e114] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#renderers
+                - generic [ref=e115]: Renderers
+            - listitem [ref=e116]:
+              - link "Component Catalogs" [ref=e117] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#component-catalogs
+                - generic [ref=e118]: Component Catalogs
+            - listitem [ref=e119]:
+              - link "Shared Web Library" [ref=e120] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#shared-web-library
+                - generic [ref=e121]: Shared Web Library
+            - listitem [ref=e122]:
+              - link "Web Components (Lit)" [ref=e123] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#web-components-lit
+                - generic [ref=e124]: Web Components (Lit)
+            - listitem [ref=e125]:
+              - link "Angular" [ref=e126] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#angular
+                - generic [ref=e127]: Angular
+              - navigation "Angular" [ref=e128]:
+                - list [ref=e129]:
+                  - listitem [ref=e130]:
+                    - link "Setup Example (v0.9)" [ref=e131] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/client-setup/#setup-example-v09
+                      - generic [ref=e132]: Setup Example (v0.9)
+                  - listitem [ref=e133]:
+                    - link "Streaming" [ref=e134] [cursor=pointer]:
+                      - /url: https://a2ui.org/guides/client-setup/#streaming
+                      - generic [ref=e135]: Streaming
+            - listitem [ref=e136]:
+              - link "React" [ref=e137] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#react
+                - generic [ref=e138]: React
+            - listitem [ref=e139]:
+              - link "Flutter (GenUI SDK)" [ref=e140] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#flutter-genui-sdk
+                - generic [ref=e141]: Flutter (GenUI SDK)
+            - listitem [ref=e142]:
+              - link "Connecting to Agents" [ref=e143] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#connecting-to-agents
+                - generic [ref=e144]: Connecting to Agents
+            - listitem [ref=e145]:
+              - link "Handling User Actions" [ref=e146] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#handling-user-actions
+                - generic [ref=e147]: Handling User Actions
+            - listitem [ref=e148]:
+              - link "Error Handling" [ref=e149] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#error-handling
+                - generic [ref=e150]: Error Handling
+            - listitem [ref=e151]:
+              - link "Next Steps" [ref=e152] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#next-steps
+                - generic [ref=e153]: Next Steps
+        - generic [ref=e154]:
+          - navigation "Navigation" [ref=e155]:
+            - list [ref=e156]:
+              - listitem [ref=e157]:
+                - link "Home" [ref=e158] [cursor=pointer]:
+                  - /url: https://a2ui.org/
+                  - generic [ref=e159]: Home
+              - listitem [ref=e160]:
+                - link "Guides" [ref=e161] [cursor=pointer]:
+                  - /url: https://a2ui.org/guides/client-setup/
+                  - generic [ref=e162]: Guides
+          - article [ref=e163]:
+            - link "View source of this page" [ref=e164] [cursor=pointer]:
+              - /url: https://github.com/google/A2UI/raw/main/docs/guides/client-setup.md
+              - img [ref=e165]
+            - heading "Client Setup Guide ¶" [level=1] [ref=e167]:
+              - text: Client Setup Guide
+              - link "¶" [ref=e168] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#client-setup-guide
+            - paragraph [ref=e169]: Integrate A2UI into your application using the renderer for your platform.
+            - heading "Renderers ¶" [level=2] [ref=e170]:
+              - text: Renderers
+              - link "¶" [ref=e171] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#renderers
+            - table [ref=e174]:
+              - rowgroup [ref=e175]:
+                - row "Renderer Platform v0.8 v0.9 Status" [ref=e176]:
+                  - columnheader "Renderer" [ref=e177]
+                  - columnheader "Platform" [ref=e178]
+                  - columnheader "v0.8" [ref=e179]
+                  - columnheader "v0.9" [ref=e180]
+                  - columnheader "Status" [ref=e181]
+              - rowgroup [ref=e182]:
+                - row "React Web ✅ ✅ ✅ Stable" [ref=e183]:
+                  - cell "React" [ref=e184]:
+                    - strong [ref=e185]:
+                      - link "React" [ref=e186] [cursor=pointer]:
+                        - /url: https://github.com/google/A2UI/tree/main/renderers/react
+                  - cell "Web" [ref=e187]
+                  - cell "✅" [ref=e188]
+                  - cell "✅" [ref=e189]
+                  - cell "✅ Stable" [ref=e190]
+                - row "Lit (Web Components) Web ✅ ✅ ✅ Stable" [ref=e191]:
+                  - cell "Lit (Web Components)" [ref=e192]:
+                    - strong [ref=e193]:
+                      - link "Lit (Web Components)" [ref=e194] [cursor=pointer]:
+                        - /url: https://github.com/google/A2UI/tree/main/renderers/lit
+                  - cell "Web" [ref=e195]
+                  - cell "✅" [ref=e196]
+                  - cell "✅" [ref=e197]
+                  - cell "✅ Stable" [ref=e198]
+                - row "Angular Web ✅ ✅ ✅ Stable" [ref=e199]:
+                  - cell "Angular" [ref=e200]:
+                    - strong [ref=e201]:
+                      - link "Angular" [ref=e202] [cursor=pointer]:
+                        - /url: https://github.com/google/A2UI/tree/main/renderers/angular
+                  - cell "Web" [ref=e203]
+                  - cell "✅" [ref=e204]
+                  - cell "✅" [ref=e205]
+                  - cell "✅ Stable" [ref=e206]
+                - row "Flutter (GenUI SDK) Mobile/Desktop/Web ✅ ✅ ✅ Stable" [ref=e207]:
+                  - cell "Flutter (GenUI SDK)" [ref=e208]:
+                    - strong [ref=e209]:
+                      - link "Flutter (GenUI SDK)" [ref=e210] [cursor=pointer]:
+                        - /url: https://docs.flutter.dev/ai/genui
+                  - cell "Mobile/Desktop/Web" [ref=e211]
+                  - cell "✅" [ref=e212]
+                  - cell "✅" [ref=e213]
+                  - cell "✅ Stable" [ref=e214]
+                - row "Jetpack Compose Android — — 🚧 Planned Q2 2026" [ref=e215]:
+                  - cell "Jetpack Compose" [ref=e216]:
+                    - strong [ref=e217]: Jetpack Compose
+                  - cell "Android" [ref=e218]
+                  - cell "—" [ref=e219]
+                  - cell "—" [ref=e220]
+                  - cell "🚧 Planned Q2 2026" [ref=e221]
+            - paragraph [ref=e222]:
+              - text: For more see all
+              - link "A2UI Renderers" [ref=e223] [cursor=pointer]:
+                - /url: https://a2ui.org/reference/renderers/
+              - text: and
+              - link "Community A2UI Renderers" [ref=e224] [cursor=pointer]:
+                - /url: https://a2ui.org/ecosystem/renderers/
+              - text: .
+            - heading "Component Catalogs ¶" [level=2] [ref=e225]:
+              - text: Component Catalogs
+              - link "¶" [ref=e226] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#component-catalogs
+            - paragraph [ref=e227]: A component catalog is any collection of components. A2UI provides a "Basic Catalog" but we expect you will add your own components, or shared libraries or fully replace the basic components with your own.
+            - paragraph [ref=e228]:
+              - strong [ref=e229]: Your design system is what matters.
+              - text: You can register any collection of components and functions, and A2UI will work with them. The catalog is just the contract between your agent and your renderer.
+            - paragraph [ref=e230]:
+              - text: See
+              - link "Defining Your Own Catalog" [ref=e231] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/defining-your-own-catalog/
+              - text: for how to define a catalog that matches your design system.
+            - heading "Shared Web Library ¶" [level=2] [ref=e232]:
+              - text: Shared Web Library
+              - link "¶" [ref=e233] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#shared-web-library
+            - paragraph [ref=e234]:
+              - text: "All web renderers (Lit, Angular, React) share a common foundation:"
+              - strong [ref=e235]:
+                - code [ref=e236]: "@a2ui/web_core"
+              - text: . This library provides the message processor, state management, and data binding logic that every web renderer needs. Each framework-specific renderer builds on top of it, adding only the rendering layer for its framework.
+            - paragraph [ref=e237]: This means core protocol handling is consistent across web platforms — only the component rendering differs.
+            - paragraph [ref=e238]:
+              - text: The shared
+              - code [ref=e239]: web_core
+              - text: "library provides:"
+            - list [ref=e240]:
+              - listitem [ref=e241]:
+                - strong [ref=e242]: Message Processor
+                - text: ": Manages A2UI state and processes incoming messages."
+            - heading "Web Components (Lit) ¶" [level=2] [ref=e243]:
+              - text: Web Components (Lit)
+              - link "¶" [ref=e244] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#web-components-lit
+            - generic [ref=e246]:
+              - navigation [ref=e247]:
+                - button "Toggle line selection" [ref=e248] [cursor=pointer]
+                - button "Copy to clipboard" [ref=e249] [cursor=pointer]
+              - code [ref=e250]:
+                - generic [ref=e251]: npm install @a2ui/lit @a2ui/web_core
+            - paragraph [ref=e252]: "Once installed, you can use the renderer in your app. The Lit renderer uses:"
+            - list [ref=e253]:
+              - listitem [ref=e254]:
+                - strong [ref=e255]: Message Processor
+                - text: ": Wraps the A2UI message processor."
+              - listitem [ref=e256]:
+                - strong [ref=e257]:
+                  - code [ref=e258]: <a2ui-surface>
+                  - text: component
+                - text: ": Renders surfaces in your app."
+              - listitem [ref=e259]:
+                - strong [ref=e260]: Lit Signals
+                - text: ": Provides reactive state management for automatic UI updates."
+            - paragraph [ref=e261]:
+              - strong [ref=e262]: "See working example:"
+              - link "Lit shell sample" [ref=e263] [cursor=pointer]:
+                - /url: https://github.com/google/a2ui/tree/main/samples/client/lit/shell
+              - text: — Check its README for detailed run instructions.
+            - heading "Angular ¶" [level=2] [ref=e264]:
+              - text: Angular
+              - link "¶" [ref=e265] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#angular
+            - generic [ref=e267]:
+              - navigation [ref=e268]:
+                - button "Toggle line selection" [ref=e269] [cursor=pointer]
+                - button "Copy to clipboard" [ref=e270] [cursor=pointer]
+              - code [ref=e271]:
+                - generic [ref=e272]: npm install @a2ui/angular @a2ui/web_core
+            - paragraph [ref=e273]: "Once installed, you can use the renderer in your app. The Angular renderer provides:"
+            - list [ref=e274]:
+              - listitem [ref=e275]:
+                - strong [ref=e276]:
+                  - code [ref=e277]: A2uiRendererService
+                - text: ": A service that manages the A2UI message processor and reactive model."
+              - listitem [ref=e278]:
+                - strong [ref=e279]:
+                  - code [ref=e280]: a2ui-v09-component-host
+                  - text: component
+                - text: ": A dynamic component host that renders A2UI components from a surface."
+              - listitem [ref=e281]:
+                - strong [ref=e282]:
+                  - code [ref=e283]: A2UI_RENDERER_CONFIG
+                  - text: token
+                - text: ": Used to configure the renderer with catalogs and action handlers."
+            - heading "Setup Example (v0.9) ¶" [level=3] [ref=e284]:
+              - text: Setup Example (v0.9)
+              - link "¶" [ref=e285] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#setup-example-v09
+            - paragraph [ref=e286]: "A2UI uses versioned imports for its protocol-specific implementations. For v0.9, configure your application providers as follows:"
+            - generic [ref=e288]:
+              - navigation [ref=e289]:
+                - button "Toggle line selection" [ref=e290] [cursor=pointer]
+                - button "Copy to clipboard" [ref=e291] [cursor=pointer]
+              - code [ref=e292]:
+                - generic [ref=e293]: "import {ApplicationConfig} from '@angular/core';"
+                - generic [ref=e294]: "import {A2UI_RENDERER_CONFIG, A2uiRendererService, minimalCatalog} from '@a2ui/angular/v0_9';"
+                - generic [ref=e296]: "export const appConfig: ApplicationConfig = {"
+                - generic [ref=e297]: "providers: ["
+                - generic [ref=e298]: "{"
+                - generic [ref=e299]: "provide: A2UI_RENDERER_CONFIG,"
+                - generic [ref=e300]: "useValue: {"
+                - generic [ref=e301]: "catalogs: [minimalCatalog],"
+                - generic [ref=e302]: "actionHandler: action => {"
+                - generic [ref=e303]: console.log('Action dispatched:', action);
+                - generic [ref=e304]: "},"
+                - generic [ref=e305]: "},"
+                - generic [ref=e306]: "},"
+                - generic [ref=e307]: A2uiRendererService,
+                - generic [ref=e308]: "],"
+                - generic [ref=e309]: "};"
+            - paragraph [ref=e310]:
+              - strong [ref=e311]: "See working example:"
+              - link "Angular samples" [ref=e312] [cursor=pointer]:
+                - /url: https://github.com/google/a2ui/tree/main/samples/client/angular
+            - heading "Streaming ¶" [level=3] [ref=e313]:
+              - text: Streaming
+              - link "¶" [ref=e314] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#streaming
+            - paragraph [ref=e315]:
+              - text: By default, the Angular client uses the non-streaming API. To enable streaming, set the
+              - code [ref=e316]: ENABLE_STREAMING
+              - text: environment variable to
+              - code [ref=e317]: "true"
+              - text: "before starting the app:"
+            - generic [ref=e319]:
+              - navigation [ref=e320]:
+                - button "Toggle line selection" [ref=e321] [cursor=pointer]
+                - button "Copy to clipboard" [ref=e322] [cursor=pointer]
+              - code [ref=e323]:
+                - generic [ref=e324]: export ENABLE_STREAMING=true
+                - generic [ref=e325]: npm start -- restaurant
+            - heading "React ¶" [level=2] [ref=e326]:
+              - text: React
+              - link "¶" [ref=e327] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#react
+            - generic [ref=e329]:
+              - navigation [ref=e330]:
+                - button "Toggle line selection" [ref=e331] [cursor=pointer]
+                - button "Copy to clipboard" [ref=e332] [cursor=pointer]
+              - code [ref=e333]:
+                - generic [ref=e334]: npm install @a2ui/react @a2ui/web_core
+            - paragraph [ref=e335]: "The React renderer provides:"
+            - list [ref=e336]:
+              - listitem [ref=e337]:
+                - strong [ref=e338]:
+                  - code [ref=e339]: MessageProcessor
+                  - text: class
+                - text: ": A class that manages the A2UI message processor and reactive model."
+              - listitem [ref=e340]:
+                - strong [ref=e341]:
+                  - code [ref=e342]: <A2UISurface>
+                  - text: component
+                - text: ": Renders A2UI surfaces in your React app"
+              - listitem [ref=e343]:
+                - strong [ref=e344]:
+                  - code [ref=e345]: useA2UI()
+                  - text: hook
+                - text: ": Accesses the message processor from any component"
+            - paragraph [ref=e346]:
+              - strong [ref=e347]: "See working example:"
+              - link "React shell" [ref=e348] [cursor=pointer]:
+                - /url: https://github.com/google/A2UI/tree/main/samples/client/react/shell
+            - heading "Flutter (GenUI SDK) ¶" [level=2] [ref=e349]:
+              - text: Flutter (GenUI SDK)
+              - link "¶" [ref=e350] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#flutter-genui-sdk
+            - generic [ref=e352]:
+              - navigation [ref=e353]:
+                - button "Toggle line selection" [ref=e354] [cursor=pointer]
+                - button "Copy to clipboard" [ref=e355] [cursor=pointer]
+              - code [ref=e356]:
+                - generic [ref=e357]: flutter pub add flutter_genui
+            - paragraph [ref=e358]: Flutter uses the GenUI SDK which provides native A2UI rendering.
+            - paragraph [ref=e359]:
+              - strong [ref=e360]: "Docs:"
+              - link "GenUI SDK" [ref=e361] [cursor=pointer]:
+                - /url: https://docs.flutter.dev/ai/genui
+              - text: "|"
+              - link "GitHub" [ref=e362] [cursor=pointer]:
+                - /url: https://github.com/flutter/genui
+              - text: "|"
+              - link "README in GenUI Flutter Package" [ref=e363] [cursor=pointer]:
+                - /url: https://github.com/flutter/genui/blob/main/packages/genui/README.md#getting-started-with-genui
+            - heading "Connecting to Agents ¶" [level=2] [ref=e364]:
+              - text: Connecting to Agents
+              - link "¶" [ref=e365] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#connecting-to-agents
+            - paragraph [ref=e366]: "Your client application needs to:"
+            - list [ref=e367]:
+              - listitem [ref=e368]:
+                - strong [ref=e369]: Receive A2UI messages
+                - text: from the agent (via transport)
+              - listitem [ref=e370]:
+                - strong [ref=e371]: Process messages
+                - text: using the Message Processor
+              - listitem [ref=e372]:
+                - strong [ref=e373]: Send user actions
+                - text: back to the agent
+            - paragraph [ref=e374]: "Common transport options:"
+            - list [ref=e375]:
+              - listitem [ref=e376]:
+                - strong [ref=e377]: Server-Sent Events (SSE)
+                - text: ": One-way streaming from server to client"
+              - listitem [ref=e378]:
+                - strong [ref=e379]: WebSockets
+                - text: ": Bidirectional real-time communication"
+              - listitem [ref=e380]:
+                - strong [ref=e381]: A2A Protocol
+                - text: ": Standardized agent-to-agent communication with A2UI support"
+            - paragraph [ref=e382]:
+              - text: See
+              - link "samples/client/lit/shell/client.ts" [ref=e383] [cursor=pointer]:
+                - /url: https://github.com/google/a2ui/tree/main/samples/client/lit/shell/client.ts
+              - text: for an example of using the A2A protocol client.
+            - paragraph [ref=e384]:
+              - strong [ref=e385]: "See:"
+              - link "Transports guide" [ref=e386] [cursor=pointer]:
+                - /url: https://a2ui.org/concepts/transports/
+            - heading "Handling User Actions ¶" [level=2] [ref=e387]:
+              - text: Handling User Actions
+              - link "¶" [ref=e388] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#handling-user-actions
+            - paragraph [ref=e389]: "When users interact with A2UI components (clicking buttons, submitting forms, etc.), the client:"
+            - list [ref=e390]:
+              - listitem [ref=e391]: Captures the action event from the component
+              - listitem [ref=e392]: Resolves any data context needed for the action
+              - listitem [ref=e393]: Sends the action to the agent
+              - listitem [ref=e394]: Processes the agent's response messages
+            - paragraph [ref=e395]:
+              - text: See the
+              - code [ref=e396]: "@a2uiaction"
+              - text: event handler in
+              - code [ref=e397]: "#maybeRenderData"
+              - text: in
+              - link "samples/client/lit/shell/app.ts" [ref=e398] [cursor=pointer]:
+                - /url: https://github.com/google/a2ui/tree/main/samples/client/lit/shell/app.ts
+              - text: for an example of handling button clicks and form submissions.
+            - heading "Error Handling ¶" [level=2] [ref=e399]:
+              - text: Error Handling
+              - link "¶" [ref=e400] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#error-handling
+            - paragraph [ref=e401]: "Common errors to handle:"
+            - list [ref=e402]:
+              - listitem [ref=e403]:
+                - strong [ref=e404]: Invalid Surface ID
+                - text: ": Surface referenced before"
+                - code [ref=e405]: beginRendering
+                - text: (v0.8) or
+                - code [ref=e406]: createSurface
+                - text: (v0.9) was received.
+              - listitem [ref=e407]:
+                - strong [ref=e408]: Invalid Component ID
+                - text: ": Component IDs must be unique within a surface."
+              - listitem [ref=e409]:
+                - strong [ref=e410]: Invalid Data Path
+                - text: ": Check data model structure and JSON Pointer syntax."
+              - listitem [ref=e411]:
+                - strong [ref=e412]: Schema Validation Failed
+                - text: ": Verify message format matches A2UI specification."
+            - paragraph [ref=e413]:
+              - text: See
+              - code [ref=e414]: try...catch
+              - text: blocks in
+              - code [ref=e415]: "#sendMessage"
+              - text: in
+              - link "samples/client/lit/shell/app.ts" [ref=e416] [cursor=pointer]:
+                - /url: https://github.com/google/a2ui/tree/main/samples/client/lit/shell/app.ts
+              - text: for examples of handling communication errors.
+            - heading "Next Steps ¶" [level=2] [ref=e417]:
+              - text: Next Steps
+              - link "¶" [ref=e418] [cursor=pointer]:
+                - /url: https://a2ui.org/guides/client-setup/#next-steps
+            - list [ref=e419]:
+              - listitem [ref=e420]:
+                - strong [ref=e421]:
+                  - link "Quickstart" [ref=e422] [cursor=pointer]:
+                    - /url: https://a2ui.org/quickstart/
+                - text: ": Try the demo application"
+              - listitem [ref=e423]:
+                - strong [ref=e424]:
+                  - link "Theming & Styling" [ref=e425] [cursor=pointer]:
+                    - /url: https://a2ui.org/guides/theming/
+                - text: ": Customize the look and feel"
+              - listitem [ref=e426]:
+                - strong [ref=e427]:
+                  - link "Defining Your Own Catalog" [ref=e428] [cursor=pointer]:
+                    - /url: https://a2ui.org/guides/defining-your-own-catalog/
+                - text: ": Extend the component catalog"
+              - listitem [ref=e429]:
+                - strong [ref=e430]:
+                  - link "Agent Development" [ref=e431] [cursor=pointer]:
+                    - /url: https://a2ui.org/guides/agent-development/
+                - text: ": Build agents that generate A2UI"
+              - listitem [ref=e432]:
+                - strong [ref=e433]:
+                  - link "Reference Documentation" [ref=e434] [cursor=pointer]:
+                    - /url: https://a2ui.org/reference/messages/
+                - text: ": Deep dive into the protocol"
+      - button "Back to top":
+        - img
+        - text: Back to top
+    - contentinfo [ref=e435]:
+      - navigation "Footer" [ref=e436]:
+        - 'link "Previous: Actions" [ref=e437] [cursor=pointer]':
+          - /url: https://a2ui.org/concepts/actions/
+          - img [ref=e439]
+          - generic [ref=e441]:
+            - text: Previous
+            - generic [ref=e442]: Actions
+        - 'link "Next: Agent Development" [ref=e443] [cursor=pointer]':
+          - /url: https://a2ui.org/guides/agent-development/
+          - generic [ref=e444]:
+            - text: Next
+            - generic [ref=e445]: Agent Development
+          - img [ref=e447]
+      - generic [ref=e451]:
+        - generic [ref=e452]:
+          - text: Copyright Google 2025 |
+          - link "Terms" [ref=e453] [cursor=pointer]:
+            - /url: //policies.google.com/terms
+          - text: "|"
+          - link "Privacy" [ref=e454] [cursor=pointer]:
+            - /url: //policies.google.com/privacy
+          - text: "|"
+          - link "Manage cookies" [ref=e455] [cursor=pointer]:
+            - /url: https://a2ui.org/guides/client-setup/#__consent
+        - text: Made with
+        - link "Material for MkDocs" [ref=e456] [cursor=pointer]:
+          - /url: https://squidfunk.github.io/mkdocs-material/
+  - progressbar

@@ -1,0 +1,26 @@
+[    6655ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/editor/ComponentTree.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/layout/Header.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'generateId' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/form/CVForm.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/Canvas.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/chat/ChatPanel.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/ComponentContextMenu.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/StyleToolbar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/PropertiesPanel.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/ThemeEditor.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/TemplateGallery.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/layout/AppLayout.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'generateId' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/ComponentLibrary.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] SyntaxError: The requested module '/src/store/cv-store.ts?t=1780088455784' does not provide an export named 'useCVStore' @ http://localhost:3000/@vite/client:881
+[    6656ms] [ERROR] [vite] Failed to reload /src/components/canvas/CanvasComponent.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:881

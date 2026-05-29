@@ -1,0 +1,265 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [ref=e12] [cursor=pointer]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Load" [ref=e23] [cursor=pointer]
+      - button "Save" [ref=e24] [cursor=pointer]
+      - button "Export PDF" [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - text: Export PDF
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - button "Add" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Add
+        - button "Style" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: Style
+        - button "Theme" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - text: Theme
+      - generic [ref=e252]:
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - generic [ref=e255]: column
+            - generic [ref=e256]: 001824-2
+          - generic [ref=e257]:
+            - button "Move up" [disabled] [ref=e258]:
+              - img [ref=e259]
+            - button "Move down" [ref=e261] [cursor=pointer]:
+              - img [ref=e262]
+            - button "Duplicate" [ref=e264] [cursor=pointer]:
+              - img [ref=e265]
+            - button "Delete" [ref=e267] [cursor=pointer]:
+              - img [ref=e268]
+        - generic [ref=e270]:
+          - button "🔤 Typography" [ref=e271] [cursor=pointer]:
+            - generic [ref=e272]: 🔤 Typography
+            - img [ref=e273]
+          - generic [ref=e275]:
+            - generic [ref=e276]:
+              - generic [ref=e277]: Font
+              - combobox [ref=e278]:
+                - option "Inter" [selected]
+                - option "Georgia"
+                - option "Arial"
+                - option "Helvetica"
+                - option "Times"
+                - option "Courier"
+                - option "Menlo"
+                - option "Verdana"
+                - option "Trebuchet"
+                - option "Palatino"
+                - option "Garamond"
+                - option "Futura"
+            - generic [ref=e279]:
+              - generic [ref=e280]:
+                - generic [ref=e281]: Size
+                - combobox [ref=e283]:
+                  - option "8px"
+                  - option "9px"
+                  - option "10px"
+                  - option "11px"
+                  - option "12px"
+                  - option "13px"
+                  - option "14px" [selected]
+                  - option "16px"
+                  - option "18px"
+                  - option "20px"
+                  - option "22px"
+                  - option "24px"
+                  - option "28px"
+                  - option "32px"
+                  - option "36px"
+                  - option "40px"
+                  - option "48px"
+                  - option "56px"
+                  - option "64px"
+              - generic [ref=e284]:
+                - generic [ref=e285]: Weight
+                - combobox [ref=e286]:
+                  - option "Thin"
+                  - option "Extra Light"
+                  - option "Light"
+                  - option "Regular" [selected]
+                  - option "Medium"
+                  - option "Semi Bold"
+                  - option "Bold"
+                  - option "Extra Bold"
+                  - option "Black"
+            - generic [ref=e287]:
+              - generic [ref=e288]:
+                - generic [ref=e289]: Style
+                - generic [ref=e290]:
+                  - button "Normal" [ref=e291] [cursor=pointer]
+                  - button "𝐼" [ref=e292] [cursor=pointer]
+              - generic [ref=e293]:
+                - generic [ref=e294]: Transform
+                - combobox [ref=e295]:
+                  - option "None" [selected]
+                  - option "UPPER"
+                  - option "lower"
+                  - option "Capitalize"
+            - generic [ref=e296]:
+              - generic [ref=e297]:
+                - generic [ref=e298]: Line Height
+                - combobox [ref=e299]:
+                  - option "1"
+                  - option "1.1"
+                  - option "1.2"
+                  - option "1.3"
+                  - option "1.4"
+                  - option "1.5" [selected]
+                  - option "1.6"
+                  - option "1.7"
+                  - option "1.8"
+                  - option "2"
+                  - option "2.5"
+              - generic [ref=e300]:
+                - generic [ref=e301]: Letter Space
+                - combobox [ref=e302]:
+                  - option "0px" [selected]
+                  - option "0.5px"
+                  - option "1px"
+                  - option "1.5px"
+                  - option "2px"
+                  - option "3px"
+                  - option "4px"
+                  - option "5px"
+                  - option "8px"
+                  - option "10px"
+            - generic [ref=e303]:
+              - generic [ref=e304]: Text Color
+              - generic [ref=e305]:
+                - button [ref=e306] [cursor=pointer]
+                - textbox "#000000" [ref=e307]
+            - generic [ref=e308]:
+              - generic [ref=e309]: Alignment
+              - generic [ref=e310]:
+                - button "⬱" [ref=e311] [cursor=pointer]
+                - button "☰" [ref=e312] [cursor=pointer]
+                - button "⤃" [ref=e313] [cursor=pointer]
+                - button "☰▬" [ref=e314] [cursor=pointer]
+        - button "🎨 Background" [ref=e316] [cursor=pointer]:
+          - generic [ref=e317]: 🎨 Background
+          - img [ref=e318]
+        - button "↔️ Spacing" [ref=e321] [cursor=pointer]:
+          - generic [ref=e322]: ↔️ Spacing
+          - img [ref=e323]
+        - button "▢ Border" [ref=e326] [cursor=pointer]:
+          - generic [ref=e327]: ▢ Border
+          - img [ref=e328]
+        - button "📐 Layout" [ref=e331] [cursor=pointer]:
+          - generic [ref=e332]: 📐 Layout
+          - img [ref=e333]
+        - generic [ref=e335]:
+          - button "▦ Container Layout" [ref=e336] [cursor=pointer]:
+            - generic [ref=e337]: ▦ Container Layout
+            - img [ref=e338]
+          - generic [ref=e341]: Vertical flex container. Children stack top to bottom.
+        - generic [ref=e342]:
+          - button "👶 Children" [ref=e343] [cursor=pointer]:
+            - generic [ref=e344]: 👶 Children
+            - img [ref=e345]
+          - generic [ref=e348]: No children yet. Select this container and add components from the library.
+        - button "⚙️ Options" [ref=e350] [cursor=pointer]:
+          - generic [ref=e351]: ⚙️ Options
+          - img [ref=e352]
+    - generic [ref=e165]:
+      - generic [ref=e236] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▦
+            - generic: "#1"
+        - button [ref=e237]:
+          - img [ref=e238]
+        - generic [ref=e245]:
+          - generic: Columns
+          - generic [ref=e246]:
+            - generic [ref=e248]:
+              - generic: Column
+              - generic:
+                - generic: Click a component in the library to add inside
+            - generic [ref=e250]:
+              - generic: Column
+      - status [ref=e251]
+    - generic [ref=e171]:
+      - generic [ref=e172]:
+        - button "Form" [ref=e173] [cursor=pointer]:
+          - img [ref=e174]
+          - text: Form
+        - button "Tree" [ref=e176] [cursor=pointer]:
+          - img [ref=e177]
+          - text: Tree
+        - button "Chat" [ref=e179] [cursor=pointer]:
+          - img [ref=e180]
+          - text: Chat
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - heading "📋 CV Data" [level=3] [ref=e185]
+          - paragraph [ref=e186]: Fill in your details, then click "Generate CV" to build the canvas.
+        - generic [ref=e187]:
+          - heading "👤 Header / Contact" [level=4] [ref=e188]:
+            - generic [ref=e189]: 👤
+            - text: Header / Contact
+          - generic [ref=e190]:
+            - generic [ref=e191]: Full Name
+            - textbox "John Doe" [ref=e192]
+          - generic [ref=e193]:
+            - generic [ref=e194]: Professional Title
+            - textbox "Senior Software Engineer" [ref=e195]
+          - generic [ref=e196]:
+            - generic [ref=e197]:
+              - generic [ref=e198]: Email
+              - textbox "john@example.com" [ref=e199]
+            - generic [ref=e200]:
+              - generic [ref=e201]: Phone
+              - textbox "+1 234 567 890" [ref=e202]
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - generic [ref=e205]: LinkedIn
+              - textbox "linkedin.com/in/..." [ref=e206]
+            - generic [ref=e207]:
+              - generic [ref=e208]: Website
+              - textbox "yoursite.com" [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]: Location
+            - textbox "City, Country" [ref=e212]
+        - generic [ref=e213]:
+          - heading "📝 Professional Summary" [level=4] [ref=e214]:
+            - generic [ref=e215]: 📝
+            - text: Professional Summary
+          - textbox "A brief professional summary highlighting your key strengths and experience..." [ref=e216]
+        - generic [ref=e217]:
+          - heading "💼 Work Experience" [level=4] [ref=e218]:
+            - generic [ref=e219]: 💼
+            - text: Work Experience
+          - button "+ Add Experience" [ref=e220] [cursor=pointer]
+        - generic [ref=e221]:
+          - heading "🎓 Education" [level=4] [ref=e222]:
+            - generic [ref=e223]: 🎓
+            - text: Education
+          - button "+ Add Education" [ref=e224] [cursor=pointer]
+        - generic [ref=e225]:
+          - heading "⚡ Skills" [level=4] [ref=e226]:
+            - generic [ref=e227]: ⚡
+            - text: Skills
+          - generic [ref=e228]:
+            - generic [ref=e229]: Skills (comma-separated)
+            - textbox "JavaScript, Python, React, Node.js, PostgreSQL" [ref=e230]
+        - generic [ref=e231]:
+          - heading "🌐 Languages" [level=4] [ref=e232]:
+            - generic [ref=e233]: 🌐
+            - text: Languages
+          - button "+ Add Language" [ref=e234] [cursor=pointer]
+        - button "🚀 Generate CV from Form Data" [ref=e235] [cursor=pointer]

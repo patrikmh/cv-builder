@@ -1,0 +1,150 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]: A2UI Composer
+      - separator [ref=e11]
+      - navigation [ref=e12]:
+        - link "Create" [ref=e14] [cursor=pointer]:
+          - /url: /
+          - img [ref=e15]
+          - generic [ref=e18]: Create
+        - link "Gallery" [ref=e20] [cursor=pointer]:
+          - /url: /gallery
+          - img [ref=e21]
+          - generic [ref=e27]: Gallery
+        - link "Basic Catalog" [active] [ref=e29] [cursor=pointer]:
+          - /url: /basic-catalog
+          - img [ref=e30]
+          - generic [ref=e34]: Basic Catalog
+        - link "Custom Catalog" [ref=e36] [cursor=pointer]:
+          - /url: /custom-catalog
+          - img [ref=e37]
+          - generic [ref=e41]: Custom Catalog
+        - link "Icons" [ref=e43] [cursor=pointer]:
+          - /url: /icons
+          - img [ref=e44]
+          - generic [ref=e49]: Icons
+        - link "Theater JSONL Playback" [ref=e51] [cursor=pointer]:
+          - /url: /theater
+          - img [ref=e52]
+          - generic [ref=e54]:
+            - generic [ref=e55]: Theater
+            - generic [ref=e56]: JSONL Playback
+        - link "Tutorial CopilotKit + A2UI" [ref=e58] [cursor=pointer]:
+          - /url: https://docs.copilotkit.ai/a2a/generative-ui/declarative-a2ui
+          - img [ref=e59]
+          - generic [ref=e61]:
+            - generic [ref=e62]: Tutorial
+            - generic [ref=e63]: CopilotKit + A2UI
+      - separator [ref=e64]
+      - generic [ref=e65]:
+        - generic [ref=e67]: Widgets
+        - generic [ref=e69]: No widgets yet
+    - main [ref=e70]:
+      - generic [ref=e267]:
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - heading "Basic Catalog" [level=1] [ref=e270]
+            - generic [ref=e271]:
+              - 'link "Concept: The Basic Catalog" [ref=e272] [cursor=pointer]':
+                - /url: https://a2ui.org/concepts/catalogs/#the-basic-catalog
+                - text: "Concept: The Basic Catalog"
+                - img [ref=e273]
+              - 'link "Reference: Component Gallery" [ref=e277] [cursor=pointer]':
+                - /url: https://a2ui.org/reference/components/
+                - text: "Reference: Component Gallery"
+                - img [ref=e278]
+          - paragraph [ref=e282]: To help developers get started quickly, the A2UI team maintains the Basic Catalog.
+        - generic [ref=e283]:
+          - navigation [ref=e284]:
+            - generic [ref=e285]:
+              - generic [ref=e286]:
+                - generic [ref=e287]: Layout
+                - generic [ref=e288]:
+                  - button "Row" [ref=e289]
+                  - button "Column" [ref=e290]
+                  - button "List" [ref=e291]
+                  - button "Card" [ref=e292]
+              - generic [ref=e293]:
+                - generic [ref=e294]: Content
+                - generic [ref=e295]:
+                  - button "Text" [ref=e296]
+                  - button "Image" [ref=e297]
+                  - button "Icon" [ref=e298]
+                  - button "Video" [ref=e299]
+                  - button "AudioPlayer" [ref=e300]
+              - generic [ref=e301]:
+                - generic [ref=e302]: Input
+                - generic [ref=e303]:
+                  - button "TextField" [ref=e304]
+                  - button "CheckBox" [ref=e305]
+                  - button "Slider" [ref=e306]
+                  - button "DateTimeInput" [ref=e307]
+                  - button "ChoicePicker" [ref=e308]
+              - generic [ref=e309]:
+                - generic [ref=e310]: Navigation
+                - generic [ref=e311]:
+                  - button "Button" [ref=e312]
+                  - button "Tabs" [ref=e313]
+                  - button "Modal" [ref=e314]
+              - generic [ref=e315]:
+                - generic [ref=e316]: Decoration
+                - button "Divider" [ref=e318]
+          - generic [ref=e319]:
+            - heading "Row" [level=1] [ref=e320]
+            - paragraph [ref=e321]: Horizontal flex container that arranges children in a row with configurable alignment and justification.
+            - generic [ref=e322]:
+              - heading "Preview" [level=2] [ref=e323]
+              - generic [ref=e326]:
+                - generic [ref=e327]: Left
+                - generic [ref=e328]: Center
+                - generic [ref=e329]: Right
+            - heading "Usage" [level=2] [ref=e330]
+            - generic [ref=e331]:
+              - generic [ref=e332]: "{ \"id\": \"row-1\", \"component\": \"Row\", \"align\": \"center\", \"justify\": \"spaceBetween\", \"children\": [\"child-1\", \"child-2\"] }"
+              - button "Copy to clipboard" [ref=e333]:
+                - img [ref=e334]
+            - heading "Props" [level=2] [ref=e337]
+            - table [ref=e339]:
+              - rowgroup [ref=e340]:
+                - row "Name Description Default" [ref=e341]:
+                  - columnheader "Name" [ref=e342]
+                  - columnheader "Description" [ref=e343]
+                  - columnheader "Default" [ref=e344]
+              - rowgroup [ref=e345]:
+                - row "children Array of child component IDs to render inside the row. string[] —" [ref=e346]:
+                  - cell "children" [ref=e347]:
+                    - code [ref=e348]: children
+                  - cell "Array of child component IDs to render inside the row. string[]" [ref=e349]:
+                    - generic [ref=e350]: Array of child component IDs to render inside the row.
+                    - code [ref=e351]: string[]
+                  - cell "—" [ref=e352]
+                - row "align Vertical alignment of children within the row. \"start\" \"center\" \"end\" \"stretch\" \"baseline\" stretch" [ref=e353]:
+                  - cell "align" [ref=e354]:
+                    - code [ref=e355]: align
+                  - cell "Vertical alignment of children within the row. \"start\" \"center\" \"end\" \"stretch\" \"baseline\"" [ref=e356]:
+                    - generic [ref=e357]: Vertical alignment of children within the row.
+                    - generic [ref=e358]:
+                      - code [ref=e359]: "\"start\""
+                      - code [ref=e360]: "\"center\""
+                      - code [ref=e361]: "\"end\""
+                      - code [ref=e362]: "\"stretch\""
+                      - code [ref=e363]: "\"baseline\""
+                  - cell "stretch" [ref=e364]:
+                    - code [ref=e365]: stretch
+                - row "justify Horizontal distribution of children along the row. \"start\" \"center\" \"end\" \"spaceBetween\" \"spaceAround\" start" [ref=e366]:
+                  - cell "justify" [ref=e367]:
+                    - code [ref=e368]: justify
+                  - cell "Horizontal distribution of children along the row. \"start\" \"center\" \"end\" \"spaceBetween\" \"spaceAround\"" [ref=e369]:
+                    - generic [ref=e370]: Horizontal distribution of children along the row.
+                    - generic [ref=e371]:
+                      - code [ref=e372]: "\"start\""
+                      - code [ref=e373]: "\"center\""
+                      - code [ref=e374]: "\"end\""
+                      - code [ref=e375]: "\"spaceBetween\""
+                      - code [ref=e376]: "\"spaceAround\""
+                  - cell "start" [ref=e377]:
+                    - code [ref=e378]: start
+  - alert [ref=e79]: Basic Catalog | A2UI Composer

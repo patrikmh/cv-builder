@@ -1,0 +1,416 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [disabled] [ref=e12]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [active] [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Load" [ref=e23] [cursor=pointer]
+      - button "Save" [ref=e24] [cursor=pointer]
+      - button "Export PDF" [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - text: Export PDF
+  - generic [ref=e533]:
+    - generic [ref=e534]:
+      - generic [ref=e535]:
+        - heading "Template Gallery" [level=2] [ref=e536]
+        - paragraph [ref=e537]: Choose a template to start, or save your current design
+      - generic [ref=e538]:
+        - button "💾 Save Current as Template" [ref=e539] [cursor=pointer]
+        - button [ref=e540] [cursor=pointer]:
+          - img [ref=e541]
+    - generic [ref=e543]:
+      - button "📋 All" [ref=e544] [cursor=pointer]:
+        - generic [ref=e545]: 📋
+        - text: All
+      - button "👔 Professional" [ref=e546] [cursor=pointer]:
+        - generic [ref=e547]: 👔
+        - text: Professional
+      - button "🌙 Modern" [ref=e548] [cursor=pointer]:
+        - generic [ref=e549]: 🌙
+        - text: Modern
+      - button "🎨 Creative" [ref=e550] [cursor=pointer]:
+        - generic [ref=e551]: 🎨
+        - text: Creative
+      - button "✨ Minimal" [ref=e552] [cursor=pointer]:
+        - generic [ref=e553]: ✨
+        - text: Minimal
+      - button "🎓 Academic" [ref=e554] [cursor=pointer]:
+        - generic [ref=e555]: 🎓
+        - text: Academic
+    - generic [ref=e557]:
+      - generic [ref=e558] [cursor=pointer]:
+        - generic [ref=e560]:
+          - generic [ref=e562]: Professional Template
+          - generic [ref=e564]: 1 components
+        - generic [ref=e565]:
+          - heading "Professional" [level=3] [ref=e567]
+          - paragraph [ref=e568]: Classic single-column layout with blue accents. Ideal for corporate roles.
+      - generic [ref=e569] [cursor=pointer]:
+        - generic [ref=e571]:
+          - generic [ref=e573]: Modern Dark Template
+          - generic [ref=e575]: 1 components
+        - generic [ref=e576]:
+          - heading "Modern Dark" [level=3] [ref=e578]
+          - paragraph [ref=e579]: Dark theme with gold accents. Great for tech and creative roles.
+      - generic [ref=e580] [cursor=pointer]:
+        - generic [ref=e582]:
+          - generic [ref=e584]: Elegant Serif Template
+          - generic [ref=e586]: 1 components
+        - generic [ref=e587]:
+          - heading "Elegant Serif" [level=3] [ref=e589]
+          - paragraph [ref=e590]: Academic style with serif typography. Perfect for research and academia.
+      - generic [ref=e591] [cursor=pointer]:
+        - generic [ref=e593]:
+          - generic [ref=e595]: Minimal Clean Template
+          - generic [ref=e597]: 1 components
+        - generic [ref=e598]:
+          - heading "Minimal Clean" [level=3] [ref=e600]
+          - paragraph [ref=e601]: Ultra-clean with generous whitespace. For those who let their work speak.
+      - generic [ref=e602] [cursor=pointer]:
+        - generic [ref=e604]:
+          - generic [ref=e606]: Creative Sidebar Template
+          - generic [ref=e608]: 1 components
+        - generic [ref=e609]:
+          - heading "Creative Sidebar" [level=3] [ref=e611]
+          - paragraph [ref=e612]: Two-column layout with green sidebar. Bold and eye-catching.
+      - generic [ref=e613] [cursor=pointer]:
+        - generic [ref=e615]:
+          - generic [ref=e617]: Tech Portfolio Template
+          - generic [ref=e622]: 4 components
+        - generic [ref=e623]:
+          - heading "Tech Portfolio" [level=3] [ref=e625]
+          - paragraph [ref=e626]: Header + skills row + two-column body. Perfect for developers.
+      - generic [ref=e627] [cursor=pointer]:
+        - generic [ref=e629]:
+          - generic [ref=e631]: Executive Template
+          - generic [ref=e636]: 4 components
+        - generic [ref=e637]:
+          - heading "Executive" [level=3] [ref=e639]
+          - paragraph [ref=e640]: Metrics row + two-column layout. For senior leadership and C-suite.
+      - generic [ref=e641] [cursor=pointer]:
+        - generic [ref=e643]:
+          - generic [ref=e645]: Warm Terracotta Template
+          - generic [ref=e649]: 3 components
+        - generic [ref=e650]:
+          - heading "Warm Terracotta" [level=3] [ref=e652]
+          - paragraph [ref=e653]: Warm two-column layout for creative and marketing professionals.
+      - generic [ref=e654] [cursor=pointer]:
+        - generic [ref=e656]:
+          - generic [ref=e658]: Academic Template
+          - generic [ref=e661]: 2 components
+        - generic [ref=e662]:
+          - heading "Academic" [level=3] [ref=e664]
+          - paragraph [ref=e665]: Two-column layout with research focus. For professors and researchers.
+      - generic [ref=e666] [cursor=pointer]:
+        - generic [ref=e668]:
+          - generic [ref=e670]: Entry Level Template
+          - generic [ref=e674]: 3 components
+        - generic [ref=e675]:
+          - heading "Entry Level" [level=3] [ref=e677]
+          - paragraph [ref=e678]: Clean two-column layout for new graduates and internships.
+      - generic [ref=e679] [cursor=pointer]:
+        - generic [ref=e681]:
+          - generic [ref=e683]: Healthcare Template
+          - generic [ref=e686]: 2 components
+        - generic [ref=e687]:
+          - heading "Healthcare" [level=3] [ref=e689]
+          - paragraph [ref=e690]: Professional two-column layout for medical professionals.
+      - generic [ref=e691] [cursor=pointer]:
+        - generic [ref=e693]:
+          - generic [ref=e695]: Three Column Template
+          - generic [ref=e698]: 2 components
+        - generic [ref=e699]:
+          - heading "Three Column" [level=3] [ref=e701]
+          - paragraph [ref=e702]: Equal three-column layout. Great for compact skill-heavy CVs.
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - button "Add" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Add
+        - button "Style" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: Style
+        - button "Theme" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - text: Theme
+      - generic [ref=e41]:
+        - heading "Components" [level=3] [ref=e42]
+        - generic [ref=e43]:
+          - button "👤 Header Name, title, photo, contact info" [ref=e44] [cursor=pointer]:
+            - generic [ref=e45]: 👤
+            - generic [ref=e46]:
+              - generic [ref=e47]: Header
+              - generic [ref=e48]: Name, title, photo, contact info
+            - img [ref=e49]
+          - button "📂 Section Section with title and divider" [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: 📂
+            - generic [ref=e53]:
+              - generic [ref=e54]: Section
+              - generic [ref=e55]: Section with title and divider
+            - img [ref=e56]
+          - button "📝 Text Block Free-form text paragraph" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: 📝
+            - generic [ref=e60]:
+              - generic [ref=e61]: Text Block
+              - generic [ref=e62]: Free-form text paragraph
+            - img [ref=e63]
+          - button "💼 Experience Work experience entry" [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]: 💼
+            - generic [ref=e67]:
+              - generic [ref=e68]: Experience
+              - generic [ref=e69]: Work experience entry
+            - img [ref=e70]
+          - button "🎓 Education Education entry" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: 🎓
+            - generic [ref=e74]:
+              - generic [ref=e75]: Education
+              - generic [ref=e76]: Education entry
+            - img [ref=e77]
+          - button "⚡ Skills Skill tags with optional levels" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: ⚡
+            - generic [ref=e81]:
+              - generic [ref=e82]: Skills
+              - generic [ref=e83]: Skill tags with optional levels
+            - img [ref=e84]
+          - button "🚀 Project Portfolio project entry" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: 🚀
+            - generic [ref=e88]:
+              - generic [ref=e89]: Project
+              - generic [ref=e90]: Portfolio project entry
+            - img [ref=e91]
+          - button "📜 Certification Certification or license" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]: 📜
+            - generic [ref=e95]:
+              - generic [ref=e96]: Certification
+              - generic [ref=e97]: Certification or license
+            - img [ref=e98]
+          - button "🌐 Language Language proficiency" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: 🌐
+            - generic [ref=e102]:
+              - generic [ref=e103]: Language
+              - generic [ref=e104]: Language proficiency
+            - img [ref=e105]
+          - button "🤝 Reference Professional reference" [ref=e107] [cursor=pointer]:
+            - generic [ref=e108]: 🤝
+            - generic [ref=e109]:
+              - generic [ref=e110]: Reference
+              - generic [ref=e111]: Professional reference
+            - img [ref=e112]
+          - button "➖ Divider Horizontal divider line" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: ➖
+            - generic [ref=e116]:
+              - generic [ref=e117]: Divider
+              - generic [ref=e118]: Horizontal divider line
+            - img [ref=e119]
+          - button "🖼️ Image Photo, logo, or picture" [ref=e121] [cursor=pointer]:
+            - generic [ref=e122]: 🖼️
+            - generic [ref=e123]:
+              - generic [ref=e124]: Image
+              - generic [ref=e125]: Photo, logo, or picture
+            - img [ref=e126]
+          - button "▦ 2 Columns Two-column layout with child columns" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: ▦
+            - generic [ref=e130]:
+              - generic [ref=e131]: 2 Columns
+              - generic [ref=e132]: Two-column layout with child columns
+            - img [ref=e133]
+          - button "▧ 3 Columns Three-column layout with child columns" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: ▧
+            - generic [ref=e137]:
+              - generic [ref=e138]: 3 Columns
+              - generic [ref=e139]: Three-column layout with child columns
+            - img [ref=e140]
+          - button "▭ Row Horizontal row for side-by-side components" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: ▭
+            - generic [ref=e144]:
+              - generic [ref=e145]: Row
+              - generic [ref=e146]: Horizontal row for side-by-side components
+            - img [ref=e147]
+          - button "▯ Column Single column container" [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: ▯
+            - generic [ref=e151]:
+              - generic [ref=e152]: Column
+              - generic [ref=e153]: Single column container
+            - img [ref=e154]
+          - button "↕️ Spacer Vertical spacing" [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: ↕️
+            - generic [ref=e158]:
+              - generic [ref=e159]: Spacer
+              - generic [ref=e160]: Vertical spacing
+            - img [ref=e161]
+    - generic [ref=e165]:
+      - generic [ref=e409] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▦
+            - generic: "#1"
+        - button [ref=e410]:
+          - img [ref=e411]
+        - button [ref=e418]:
+          - generic: Columns
+          - generic [ref=e419]:
+            - button "Column Alexandra Chen Senior Product Manager ✉ alex.chen@email.com ☎ +1 (555) 234-5678 🔗 LinkedIn 📍 San Francisco, CA Skills Product Strategy★★★★★ Data Analytics★★★★☆ Agile/Scrum★★★★★ SQL & Python★★★☆☆ UX Design★★★★☆ Languages English Native Mandarin Fluent Education MBA, Technology Management Stanford University 2017 Dean's List" [ref=e421]:
+              - generic: Column
+              - generic [ref=e422]:
+                - generic [ref=e426]:
+                  - heading "Alexandra Chen" [level=1] [ref=e427]
+                  - paragraph [ref=e428]: Senior Product Manager
+                  - generic [ref=e429]:
+                    - generic [ref=e430]:
+                      - text: ✉
+                      - link "alex.chen@email.com" [ref=e431]:
+                        - /url: mailto:alex.chen@email.com
+                    - generic [ref=e432]: ☎ +1 (555) 234-5678
+                    - generic [ref=e433]:
+                      - text: 🔗
+                      - link "LinkedIn" [ref=e434]:
+                        - /url: linkedin.com/in/alexchen
+                    - generic [ref=e435]: 📍 San Francisco, CA
+                - heading "Skills" [level=2] [ref=e440]
+                - generic [ref=e444]:
+                  - generic [ref=e445]: Product Strategy★★★★★
+                  - generic [ref=e446]:
+                    - text: Data Analytics
+                    - generic [ref=e447]: ★★★★☆
+                  - generic [ref=e448]: Agile/Scrum★★★★★
+                  - generic [ref=e449]:
+                    - text: SQL & Python
+                    - generic [ref=e450]: ★★★☆☆
+                  - generic [ref=e451]:
+                    - text: UX Design
+                    - generic [ref=e452]: ★★★★☆
+                - heading "Languages" [level=2] [ref=e457]
+                - generic [ref=e460]:
+                  - generic [ref=e461]: English
+                  - generic [ref=e462]: Native
+                - generic [ref=e465]:
+                  - generic [ref=e466]: Mandarin
+                  - generic [ref=e467]: Fluent
+                - heading "Education" [level=2] [ref=e472]
+                - generic [ref=e475]:
+                  - generic [ref=e476]:
+                    - generic [ref=e477]:
+                      - heading "MBA, Technology Management" [level=3] [ref=e478]
+                      - text: Stanford University
+                    - generic [ref=e479]: "2017"
+                  - text: Dean's List
+            - button [ref=e481]:
+              - generic: Column
+              - generic [ref=e482]:
+                - paragraph [ref=e485]: Results-driven Product Manager with 8+ years of experience leading cross-functional teams to deliver innovative SaaS products. Proven track record of increasing revenue by 40% through data-driven strategy and customer-centric design.
+                - heading "Professional Experience" [level=2] [ref=e490]
+                - generic [ref=e493]:
+                  - generic [ref=e494]:
+                    - heading "Senior Product Manager" [level=3] [ref=e495]
+                    - generic [ref=e496]: 2020 – Present
+                  - generic [ref=e497]:
+                    - generic [ref=e498]: TechCorp Inc.
+                    - generic [ref=e499]: ·
+                    - generic [ref=e500]: San Francisco, CA
+                  - list [ref=e501]:
+                    - listitem [ref=e502]:
+                      - generic [ref=e503]: •
+                      - generic [ref=e504]: Led a team of 12 engineers and designers to launch AI-powered analytics platform, achieving $2.4M ARR in first year
+                    - listitem [ref=e505]:
+                      - generic [ref=e506]: •
+                      - generic [ref=e507]: Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65%
+                    - listitem [ref=e508]:
+                      - generic [ref=e509]: •
+                      - generic [ref=e510]: Established data-driven decision framework reducing time-to-market by 30%
+                - generic [ref=e513]:
+                  - generic [ref=e514]:
+                    - heading "Product Manager" [level=3] [ref=e515]
+                    - generic [ref=e516]: 2017 – 2020
+                  - generic [ref=e517]:
+                    - generic [ref=e518]: InnovateLab
+                    - generic [ref=e519]: ·
+                    - generic [ref=e520]: New York, NY
+                  - list [ref=e521]:
+                    - listitem [ref=e522]:
+                      - generic [ref=e523]: •
+                      - generic [ref=e524]: Managed end-to-end product lifecycle for mobile payment solution with 500K+ users
+                    - listitem [ref=e525]:
+                      - generic [ref=e526]: •
+                      - generic [ref=e527]: Increased conversion rates by 45% through A/B testing and UX optimization
+                    - listitem [ref=e528]:
+                      - generic [ref=e529]: •
+                      - generic [ref=e530]: Collaborated with engineering leads to implement agile methodology across 4 squads
+      - status [ref=e531]
+    - generic [ref=e171]:
+      - generic [ref=e172]:
+        - button "Form" [ref=e173] [cursor=pointer]:
+          - img [ref=e174]
+          - text: Form
+        - button "Tree" [ref=e176] [cursor=pointer]:
+          - img [ref=e177]
+          - text: Tree
+        - button "Chat" [ref=e179] [cursor=pointer]:
+          - img [ref=e180]
+          - text: Chat
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - heading "📋 CV Data" [level=3] [ref=e185]
+          - paragraph [ref=e186]: Fill in your details, then click "Generate CV" to build the canvas.
+        - generic [ref=e187]:
+          - heading "👤 Header / Contact" [level=4] [ref=e188]:
+            - generic [ref=e189]: 👤
+            - text: Header / Contact
+          - generic [ref=e190]:
+            - generic [ref=e191]: Full Name
+            - textbox "John Doe" [ref=e192]
+          - generic [ref=e193]:
+            - generic [ref=e194]: Professional Title
+            - textbox "Senior Software Engineer" [ref=e195]
+          - generic [ref=e196]:
+            - generic [ref=e197]:
+              - generic [ref=e198]: Email
+              - textbox "john@example.com" [ref=e199]
+            - generic [ref=e200]:
+              - generic [ref=e201]: Phone
+              - textbox "+1 234 567 890" [ref=e202]
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - generic [ref=e205]: LinkedIn
+              - textbox "linkedin.com/in/..." [ref=e206]
+            - generic [ref=e207]:
+              - generic [ref=e208]: Website
+              - textbox "yoursite.com" [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]: Location
+            - textbox "City, Country" [ref=e212]
+        - generic [ref=e213]:
+          - heading "📝 Professional Summary" [level=4] [ref=e214]:
+            - generic [ref=e215]: 📝
+            - text: Professional Summary
+          - textbox "A brief professional summary highlighting your key strengths and experience..." [ref=e216]
+        - generic [ref=e217]:
+          - heading "💼 Work Experience" [level=4] [ref=e218]:
+            - generic [ref=e219]: 💼
+            - text: Work Experience
+          - button "+ Add Experience" [ref=e220] [cursor=pointer]
+        - generic [ref=e221]:
+          - heading "🎓 Education" [level=4] [ref=e222]:
+            - generic [ref=e223]: 🎓
+            - text: Education
+          - button "+ Add Education" [ref=e224] [cursor=pointer]
+        - generic [ref=e225]:
+          - heading "⚡ Skills" [level=4] [ref=e226]:
+            - generic [ref=e227]: ⚡
+            - text: Skills
+          - generic [ref=e228]:
+            - generic [ref=e229]: Skills (comma-separated)
+            - textbox "JavaScript, Python, React, Node.js, PostgreSQL" [ref=e230]
+        - generic [ref=e231]:
+          - heading "🌐 Languages" [level=4] [ref=e232]:
+            - generic [ref=e233]: 🌐
+            - text: Languages
+          - button "+ Add Language" [ref=e234] [cursor=pointer]
+        - button "🚀 Generate CV from Form Data" [ref=e235] [cursor=pointer]

@@ -1,0 +1,444 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "CV Builder" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - button "Undo" [ref=e12] [cursor=pointer]:
+        - img [ref=e13]
+      - button "Redo" [disabled] [ref=e15]:
+        - img [ref=e16]
+      - button "Templates" [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Templates
+      - button "Preview" [ref=e674] [cursor=pointer]:
+        - img [ref=e23]
+        - text: Preview
+      - button "Load" [ref=e27] [cursor=pointer]
+      - button "Save" [ref=e28] [cursor=pointer]
+      - button "Export PDF" [ref=e29] [cursor=pointer]:
+        - img [ref=e30]
+        - text: Export PDF
+  - generic [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - button "Add" [ref=e35] [cursor=pointer]:
+          - img [ref=e36]
+          - text: Add
+        - button "Style" [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: Style
+        - button "Theme" [ref=e41] [cursor=pointer]:
+          - img [ref=e42]
+          - text: Theme
+      - generic [ref=e45]:
+        - heading "Components" [level=3] [ref=e46]
+        - generic [ref=e47]:
+          - button "👤 Header Name, title, photo, contact info" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: 👤
+            - generic [ref=e50]:
+              - generic [ref=e51]: Header
+              - generic [ref=e52]: Name, title, photo, contact info
+            - img [ref=e53]
+          - button "📂 Section Section with title and divider" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: 📂
+            - generic [ref=e57]:
+              - generic [ref=e58]: Section
+              - generic [ref=e59]: Section with title and divider
+            - img [ref=e60]
+          - button "📝 Text Block Free-form text paragraph" [ref=e62] [cursor=pointer]:
+            - generic [ref=e63]: 📝
+            - generic [ref=e64]:
+              - generic [ref=e65]: Text Block
+              - generic [ref=e66]: Free-form text paragraph
+            - img [ref=e67]
+          - button "💼 Experience Work experience entry" [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: 💼
+            - generic [ref=e71]:
+              - generic [ref=e72]: Experience
+              - generic [ref=e73]: Work experience entry
+            - img [ref=e74]
+          - button "🎓 Education Education entry" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: 🎓
+            - generic [ref=e78]:
+              - generic [ref=e79]: Education
+              - generic [ref=e80]: Education entry
+            - img [ref=e81]
+          - button "⚡ Skills Skill tags with optional levels" [ref=e83] [cursor=pointer]:
+            - generic [ref=e84]: ⚡
+            - generic [ref=e85]:
+              - generic [ref=e86]: Skills
+              - generic [ref=e87]: Skill tags with optional levels
+            - img [ref=e88]
+          - button "🚀 Project Portfolio project entry" [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]: 🚀
+            - generic [ref=e92]:
+              - generic [ref=e93]: Project
+              - generic [ref=e94]: Portfolio project entry
+            - img [ref=e95]
+          - button "📜 Certification Certification or license" [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]: 📜
+            - generic [ref=e99]:
+              - generic [ref=e100]: Certification
+              - generic [ref=e101]: Certification or license
+            - img [ref=e102]
+          - button "🌐 Language Language proficiency" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]: 🌐
+            - generic [ref=e106]:
+              - generic [ref=e107]: Language
+              - generic [ref=e108]: Language proficiency
+            - img [ref=e109]
+          - button "🤝 Reference Professional reference" [ref=e111] [cursor=pointer]:
+            - generic [ref=e112]: 🤝
+            - generic [ref=e113]:
+              - generic [ref=e114]: Reference
+              - generic [ref=e115]: Professional reference
+            - img [ref=e116]
+          - button "➖ Divider Horizontal divider line" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119]: ➖
+            - generic [ref=e120]:
+              - generic [ref=e121]: Divider
+              - generic [ref=e122]: Horizontal divider line
+            - img [ref=e123]
+          - button "🖼️ Image Photo, logo, or picture" [ref=e125] [cursor=pointer]:
+            - generic [ref=e126]: 🖼️
+            - generic [ref=e127]:
+              - generic [ref=e128]: Image
+              - generic [ref=e129]: Photo, logo, or picture
+            - img [ref=e130]
+          - button "▦ 2 Columns Two-column layout with child columns" [active] [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]: ▦
+            - generic [ref=e134]:
+              - generic [ref=e135]: 2 Columns
+              - generic [ref=e136]: Two-column layout with child columns
+            - img [ref=e137]
+          - button "▧ 3 Columns Three-column layout with child columns" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: ▧
+            - generic [ref=e141]:
+              - generic [ref=e142]: 3 Columns
+              - generic [ref=e143]: Three-column layout with child columns
+            - img [ref=e144]
+          - button "▭ Row Horizontal row for side-by-side components" [ref=e146] [cursor=pointer]:
+            - generic [ref=e147]: ▭
+            - generic [ref=e148]:
+              - generic [ref=e149]: Row
+              - generic [ref=e150]: Horizontal row for side-by-side components
+            - img [ref=e151]
+          - button "▯ Column Single column container" [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]: ▯
+            - generic [ref=e155]:
+              - generic [ref=e156]: Column
+              - generic [ref=e157]: Single column container
+            - img [ref=e158]
+          - button "↕️ Spacer Vertical spacing" [ref=e160] [cursor=pointer]:
+            - generic [ref=e161]: ↕️
+            - generic [ref=e162]:
+              - generic [ref=e163]: Spacer
+              - generic [ref=e164]: Vertical spacing
+            - img [ref=e165]
+    - generic [ref=e169]:
+      - generic [ref=e402] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▐
+            - generic: "#1"
+        - button [ref=e675]:
+          - img [ref=e676]
+        - button [ref=e683]:
+          - generic: Column
+          - generic [ref=e412]:
+            - button "Alexandra Chen Senior Product Manager ✉ alex.chen@email.com ☎ +1 (555) 234-5678 🔗 LinkedIn 📍 San Francisco, CA" [ref=e413]:
+              - generic [ref=e416]:
+                - heading "Alexandra Chen" [level=1] [ref=e417]
+                - paragraph [ref=e418]: Senior Product Manager
+                - generic [ref=e419]:
+                  - generic [ref=e420]:
+                    - text: ✉
+                    - link "alex.chen@email.com" [ref=e421]:
+                      - /url: mailto:alex.chen@email.com
+                  - generic [ref=e422]: ☎ +1 (555) 234-5678
+                  - generic [ref=e423]:
+                    - text: 🔗
+                    - link "LinkedIn" [ref=e424]:
+                      - /url: linkedin.com/in/alexchen
+                  - generic [ref=e425]: 📍 San Francisco, CA
+            - button "Results-driven Product Manager with 8+ years of experience leading cross-functional teams to deliver innovative SaaS products. Proven track record of increasing revenue by 40% through data-driven strategy and customer-centric design." [ref=e426]:
+              - paragraph [ref=e428]: Results-driven Product Manager with 8+ years of experience leading cross-functional teams to deliver innovative SaaS products. Proven track record of increasing revenue by 40% through data-driven strategy and customer-centric design.
+            - button "Column Skills Columns Column Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆ Column Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★ Column Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e684]:
+              - button "Column Skills Columns Column Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆ Column Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★ Column Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e685]:
+                - generic: Column
+                - generic [ref=e431]:
+                  - button "Skills" [ref=e432]:
+                    - heading "Skills" [level=2] [ref=e436]
+                  - button "Columns Column Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆ Column Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★ Column Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e686]:
+                    - button "Columns Column Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆ Column Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★ Column Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e687]:
+                      - generic: Columns
+                      - generic [ref=e439]:
+                        - button "Column Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆" [ref=e688]:
+                          - button "Column Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆" [ref=e689]:
+                            - generic: Column
+                            - button "Product Strategy★★★★★ Roadmapping★★★★★ A/B Testing★★★★☆" [ref=e443]:
+                              - generic [ref=e445]:
+                                - heading "Product" [level=3] [ref=e446]
+                                - generic [ref=e447]:
+                                  - generic [ref=e448]: Strategy★★★★★
+                                  - generic [ref=e449]: Roadmapping★★★★★
+                                  - generic [ref=e450]:
+                                    - text: A/B Testing
+                                    - generic [ref=e451]: ★★★★☆
+                        - button "Column Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★" [ref=e690]:
+                          - button "Column Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★" [ref=e691]:
+                            - generic: Column
+                            - button "Data SQL★★★★☆ Python★★★☆☆ Analytics★★★★★" [ref=e455]:
+                              - generic [ref=e457]:
+                                - heading "Data" [level=3] [ref=e458]
+                                - generic [ref=e459]:
+                                  - generic [ref=e460]:
+                                    - text: SQL
+                                    - generic [ref=e461]: ★★★★☆
+                                  - generic [ref=e462]:
+                                    - text: Python
+                                    - generic [ref=e463]: ★★★☆☆
+                                  - generic [ref=e464]: Analytics★★★★★
+                        - button "Column Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e692]:
+                          - button "Column Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e693]:
+                            - generic: Column
+                            - button "Design UX Design★★★★☆ Figma★★★★★ User Research★★★★☆" [ref=e468]:
+                              - generic [ref=e470]:
+                                - heading "Design" [level=3] [ref=e471]
+                                - generic [ref=e472]:
+                                  - generic [ref=e473]:
+                                    - text: UX Design
+                                    - generic [ref=e474]: ★★★★☆
+                                  - generic [ref=e475]: Figma★★★★★
+                                  - generic [ref=e476]:
+                                    - text: User Research
+                                    - generic [ref=e477]: ★★★★☆
+            - button "Column Professional Experience Column Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65% Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e694]:
+              - button "Column Professional Experience Column Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65% Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e695]:
+                - generic: Column
+                - generic [ref=e480]:
+                  - button "Professional Experience" [ref=e481]:
+                    - heading "Professional Experience" [level=2] [ref=e485]
+                  - button "Column Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65% Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e696]:
+                    - button "Column Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65% Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e697]:
+                      - generic: Column
+                      - generic [ref=e488]:
+                        - button "Senior Product Manager 2020 – Present TechCorp Inc. · San Francisco, CA • Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year • Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65%" [ref=e489]:
+                          - generic [ref=e491]:
+                            - generic [ref=e492]:
+                              - heading "Senior Product Manager" [level=3] [ref=e493]
+                              - generic [ref=e494]: 2020 – Present
+                            - generic [ref=e495]:
+                              - generic [ref=e496]: TechCorp Inc.
+                              - generic [ref=e497]: ·
+                              - generic [ref=e498]: San Francisco, CA
+                            - list [ref=e499]:
+                              - listitem [ref=e500]:
+                                - generic [ref=e501]: •
+                                - generic [ref=e502]: Led a team of 12 engineers to launch AI-powered analytics platform, achieving $2.4M ARR in first year
+                              - listitem [ref=e503]:
+                                - generic [ref=e504]: •
+                                - generic [ref=e505]: Defined product roadmap for enterprise SaaS suite, increasing user engagement by 65%
+                        - button "Product Manager 2017 – 2020 InnovateLab · New York, NY • Managed mobile payment solution with 500K+ users • Increased conversion rates by 45% through A/B testing and UX optimization" [ref=e506]:
+                          - generic [ref=e508]:
+                            - generic [ref=e509]:
+                              - heading "Product Manager" [level=3] [ref=e510]
+                              - generic [ref=e511]: 2017 – 2020
+                            - generic [ref=e512]:
+                              - generic [ref=e513]: InnovateLab
+                              - generic [ref=e514]: ·
+                              - generic [ref=e515]: New York, NY
+                            - list [ref=e516]:
+                              - listitem [ref=e517]:
+                                - generic [ref=e518]: •
+                                - generic [ref=e519]: Managed mobile payment solution with 500K+ users
+                              - listitem [ref=e520]:
+                                - generic [ref=e521]: •
+                                - generic [ref=e522]: Increased conversion rates by 45% through A/B testing and UX optimization
+            - button "Column Projects Columns Column AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow Column Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe Column Design System Component library used by 40+ designers. Figma Storybook React" [ref=e698]:
+              - button "Column Projects Columns Column AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow Column Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe Column Design System Component library used by 40+ designers. Figma Storybook React" [ref=e699]:
+                - generic: Column
+                - generic [ref=e525]:
+                  - button "Projects" [ref=e526]:
+                    - heading "Projects" [level=2] [ref=e530]
+                  - button "Columns Column AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow Column Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe Column Design System Component library used by 40+ designers. Figma Storybook React" [ref=e700]:
+                    - button "Columns Column AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow Column Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe Column Design System Component library used by 40+ designers. Figma Storybook React" [ref=e701]:
+                      - generic: Columns
+                      - generic [ref=e533]:
+                        - button "Column AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow" [ref=e702]:
+                          - button "Column AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow" [ref=e703]:
+                            - generic: Column
+                            - button "AI Analytics Platform Real-time ML dashboard for enterprise SaaS. React Python TensorFlow" [ref=e537]:
+                              - generic [ref=e539]:
+                                - heading "AI Analytics Platform" [level=3] [ref=e541]
+                                - generic [ref=e542]: Real-time ML dashboard for enterprise SaaS.
+                                - generic [ref=e543]:
+                                  - generic [ref=e544]: React
+                                  - generic [ref=e545]: Python
+                                  - generic [ref=e546]: TensorFlow
+                        - button "Column Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe" [ref=e704]:
+                          - button "Column Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe" [ref=e705]:
+                            - generic: Column
+                            - button "Mobile Payment SDK Cross-platform payment integration library. Swift Kotlin Stripe" [ref=e550]:
+                              - generic [ref=e552]:
+                                - heading "Mobile Payment SDK" [level=3] [ref=e554]
+                                - generic [ref=e555]: Cross-platform payment integration library.
+                                - generic [ref=e556]:
+                                  - generic [ref=e557]: Swift
+                                  - generic [ref=e558]: Kotlin
+                                  - generic [ref=e559]: Stripe
+                        - button "Column Design System Component library used by 40+ designers. Figma Storybook React" [ref=e706]:
+                          - button "Column Design System Component library used by 40+ designers. Figma Storybook React" [ref=e707]:
+                            - generic: Column
+                            - button "Design System Component library used by 40+ designers. Figma Storybook React" [ref=e563]:
+                              - generic [ref=e565]:
+                                - heading "Design System" [level=3] [ref=e567]
+                                - generic [ref=e568]: Component library used by 40+ designers.
+                                - generic [ref=e569]:
+                                  - generic [ref=e570]: Figma
+                                  - generic [ref=e571]: Storybook
+                                  - generic [ref=e572]: React
+            - button "Column Education Columns Column MBA, Technology Management Stanford University 2017 Dean's List Column B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e708]:
+              - button "Column Education Columns Column MBA, Technology Management Stanford University 2017 Dean's List Column B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e709]:
+                - generic: Column
+                - generic [ref=e575]:
+                  - button "Education" [ref=e576]:
+                    - heading "Education" [level=2] [ref=e580]
+                  - button "Columns Column MBA, Technology Management Stanford University 2017 Dean's List Column B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e710]:
+                    - button "Columns Column MBA, Technology Management Stanford University 2017 Dean's List Column B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e711]:
+                      - generic: Columns
+                      - generic [ref=e583]:
+                        - button "Column MBA, Technology Management Stanford University 2017 Dean's List" [ref=e712]:
+                          - button "Column MBA, Technology Management Stanford University 2017 Dean's List" [ref=e713]:
+                            - generic: Column
+                            - button "MBA, Technology Management Stanford University 2017 Dean's List" [ref=e587]:
+                              - generic [ref=e589]:
+                                - generic [ref=e590]:
+                                  - generic [ref=e591]:
+                                    - heading "MBA, Technology Management" [level=3] [ref=e592]
+                                    - text: Stanford University
+                                  - generic [ref=e593]: "2017"
+                                - text: Dean's List
+                        - button "Column B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e714]:
+                          - button "Column B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e715]:
+                            - generic: Column
+                            - button "B.S. Computer Science UC Berkeley 2013 Magna Cum Laude" [ref=e597]:
+                              - generic [ref=e599]:
+                                - generic [ref=e600]:
+                                  - generic [ref=e601]:
+                                    - heading "B.S. Computer Science" [level=3] [ref=e602]
+                                    - text: UC Berkeley
+                                  - generic [ref=e603]: "2013"
+                                - text: Magna Cum Laude
+            - button "Column Languages Columns Column English Native Column Mandarin Fluent" [ref=e716]:
+              - button "Column Languages Columns Column English Native Column Mandarin Fluent" [ref=e717]:
+                - generic: Column
+                - generic [ref=e606]:
+                  - button "Languages" [ref=e607]:
+                    - heading "Languages" [level=2] [ref=e611]
+                  - button "Columns Column English Native Column Mandarin Fluent" [ref=e718]:
+                    - button "Columns Column English Native Column Mandarin Fluent" [ref=e719]:
+                      - generic: Columns
+                      - generic [ref=e614]:
+                        - button "Column English Native" [ref=e720]:
+                          - button "Column English Native" [ref=e721]:
+                            - generic: Column
+                            - button "English Native" [ref=e618]:
+                              - generic [ref=e620]:
+                                - generic [ref=e621]: English
+                                - generic [ref=e622]: Native
+                        - button "Column Mandarin Fluent" [ref=e722]:
+                          - button "Column Mandarin Fluent" [ref=e723]:
+                            - generic: Column
+                            - button "Mandarin Fluent" [ref=e626]:
+                              - generic [ref=e628]:
+                                - generic [ref=e629]: Mandarin
+                                - generic [ref=e630]: Fluent
+      - generic [ref=e724] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic: ▦
+            - generic: "#2"
+        - button [ref=e725]:
+          - img [ref=e726]
+        - button "Columns Column Column" [ref=e733]:
+          - generic: Columns
+          - generic [ref=e734]:
+            - button "Column" [ref=e735]:
+              - button "Column" [ref=e736]:
+                - generic: Column
+            - button "Column" [ref=e737]:
+              - button "Column" [ref=e738]:
+                - generic: Column
+      - status [ref=e631]
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - button "Form" [ref=e177] [cursor=pointer]:
+          - img [ref=e178]
+          - text: Form
+        - button "Tree" [ref=e180] [cursor=pointer]:
+          - img [ref=e181]
+          - text: Tree
+        - button "Chat" [ref=e183] [cursor=pointer]:
+          - img [ref=e184]
+          - text: Chat
+      - generic [ref=e187]:
+        - generic [ref=e188]:
+          - heading "📋 CV Data" [level=3] [ref=e189]
+          - paragraph [ref=e190]: Fill in your details, then click "Generate CV" to build the canvas.
+        - generic [ref=e191]:
+          - heading "👤 Header / Contact" [level=4] [ref=e192]:
+            - generic [ref=e193]: 👤
+            - text: Header / Contact
+          - generic [ref=e194]:
+            - generic [ref=e195]: Full Name
+            - textbox "John Doe" [ref=e196]
+          - generic [ref=e197]:
+            - generic [ref=e198]: Professional Title
+            - textbox "Senior Software Engineer" [ref=e199]
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]: Email
+              - textbox "john@example.com" [ref=e203]
+            - generic [ref=e204]:
+              - generic [ref=e205]: Phone
+              - textbox "+1 234 567 890" [ref=e206]
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]: LinkedIn
+              - textbox "linkedin.com/in/..." [ref=e210]
+            - generic [ref=e211]:
+              - generic [ref=e212]: Website
+              - textbox "yoursite.com" [ref=e213]
+          - generic [ref=e214]:
+            - generic [ref=e215]: Location
+            - textbox "City, Country" [ref=e216]
+        - generic [ref=e217]:
+          - heading "📝 Professional Summary" [level=4] [ref=e218]:
+            - generic [ref=e219]: 📝
+            - text: Professional Summary
+          - textbox "A brief professional summary highlighting your key strengths and experience..." [ref=e220]
+        - generic [ref=e221]:
+          - heading "💼 Work Experience" [level=4] [ref=e222]:
+            - generic [ref=e223]: 💼
+            - text: Work Experience
+          - button "+ Add Experience" [ref=e224] [cursor=pointer]
+        - generic [ref=e225]:
+          - heading "🎓 Education" [level=4] [ref=e226]:
+            - generic [ref=e227]: 🎓
+            - text: Education
+          - button "+ Add Education" [ref=e228] [cursor=pointer]
+        - generic [ref=e229]:
+          - heading "⚡ Skills" [level=4] [ref=e230]:
+            - generic [ref=e231]: ⚡
+            - text: Skills
+          - generic [ref=e232]:
+            - generic [ref=e233]: Skills (comma-separated)
+            - textbox "JavaScript, Python, React, Node.js, PostgreSQL" [ref=e234]
+        - generic [ref=e235]:
+          - heading "🌐 Languages" [level=4] [ref=e236]:
+            - generic [ref=e237]: 🌐
+            - text: Languages
+          - button "+ Add Language" [ref=e238] [cursor=pointer]
+        - button "🚀 Generate CV from Form Data" [ref=e239] [cursor=pointer]

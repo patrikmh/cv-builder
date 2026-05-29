@@ -1,0 +1,619 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: https://a2ui.org/quickstart/#quickstart-run-a2ui-in-5-minutes
+  - banner [ref=e3]:
+    - navigation "Header" [ref=e4]:
+      - link "A2UI" [ref=e5] [cursor=pointer]:
+        - /url: https://a2ui.org/
+        - img "logo" [ref=e6]
+      - generic [ref=e8]:
+        - generic [ref=e10]: A2UI
+        - generic:
+          - generic: Quickstart
+      - generic [ref=e11]:
+        - radio "Switch to dark mode"
+        - generic "Switch to dark mode" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+        - radio "Switch to light mode"
+      - dialog [ref=e15]:
+        - search [ref=e16]:
+          - generic [ref=e17]:
+            - textbox "Search" [ref=e18]
+            - generic:
+              - img
+            - navigation "Search":
+              - button "Clear":
+                - img
+          - generic [ref=e20]: Initializing search
+      - link "google/A2UI 15k 1.2k" [ref=e22] [cursor=pointer]:
+        - /url: https://github.com/google/A2UI
+        - img [ref=e24]
+        - generic [ref=e26]:
+          - text: google/A2UI
+          - list [ref=e27]:
+            - listitem [ref=e28]: 15k
+            - listitem [ref=e29]: 1.2k
+  - generic [ref=e30]:
+    - main [ref=e31]:
+      - generic [ref=e32]:
+        - navigation "Navigation" [ref=e36]:
+          - generic [ref=e37]: A2UI
+          - list [ref=e38]:
+            - listitem [ref=e39]:
+              - link "Home" [ref=e40] [cursor=pointer]:
+                - /url: https://a2ui.org/
+                - generic [ref=e41]: Home
+            - listitem [ref=e42]:
+              - generic [ref=e44]: Introduction & FAQ
+            - listitem [ref=e46]:
+              - link "Quickstart" [ref=e47] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/
+                - generic [ref=e48]: Quickstart
+            - listitem [ref=e49]:
+              - link "A2UI Composer ⭐" [ref=e50] [cursor=pointer]:
+                - /url: https://a2ui.org/composer/
+                - generic [ref=e51]: A2UI Composer ⭐
+            - listitem [ref=e52]:
+              - generic [ref=e54]: Concepts
+            - listitem [ref=e56]:
+              - generic [ref=e58]: Guides
+            - listitem [ref=e60]:
+              - generic [ref=e62]: Reference
+            - listitem [ref=e64]:
+              - generic [ref=e66]: Specifications
+            - listitem [ref=e68]:
+              - generic [ref=e70]: Ecosystem
+            - listitem [ref=e72]:
+              - link "Roadmap" [ref=e73] [cursor=pointer]:
+                - /url: https://a2ui.org/roadmap/
+                - generic [ref=e74]: Roadmap
+        - navigation "Table of contents" [ref=e78]:
+          - generic [ref=e79]: Table of contents
+          - list [ref=e80]:
+            - listitem [ref=e81]:
+              - link "What You'll Build" [ref=e82] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/#what-youll-build
+                - generic [ref=e83]: What You'll Build
+            - listitem [ref=e84]:
+              - link "Prerequisites" [ref=e85] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/#prerequisites
+                - generic [ref=e86]: Prerequisites
+            - listitem [ref=e87]:
+              - 'link "Step 1: Clone the Repository" [ref=e88] [cursor=pointer]':
+                - /url: https://a2ui.org/quickstart/#step-1-clone-the-repository
+                - generic [ref=e89]: "Step 1: Clone the Repository"
+            - listitem [ref=e90]:
+              - 'link "Step 2: Set Your API Key" [ref=e91] [cursor=pointer]':
+                - /url: https://a2ui.org/quickstart/#step-2-set-your-api-key
+                - generic [ref=e92]: "Step 2: Set Your API Key"
+            - listitem [ref=e93]:
+              - 'link "Step 3: Navigate to the Lit Client Samples Directory" [ref=e94] [cursor=pointer]':
+                - /url: https://a2ui.org/quickstart/#step-3-navigate-to-the-lit-client-samples-directory
+                - generic [ref=e95]: "Step 3: Navigate to the Lit Client Samples Directory"
+            - listitem [ref=e96]:
+              - 'link "Step 4: Install and Run" [ref=e97] [cursor=pointer]':
+                - /url: https://a2ui.org/quickstart/#step-4-install-and-run
+                - generic [ref=e98]: "Step 4: Install and Run"
+              - 'navigation "Step 4: Install and Run" [ref=e99]':
+                - list [ref=e100]:
+                  - listitem [ref=e101]:
+                    - link "Running Manually (Alternative)" [ref=e102] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#running-manually-alternative
+                      - generic [ref=e103]: Running Manually (Alternative)
+            - listitem [ref=e104]:
+              - 'link "Step 5: Try It Out" [ref=e105] [cursor=pointer]':
+                - /url: https://a2ui.org/quickstart/#step-5-try-it-out
+                - generic [ref=e106]: "Step 5: Try It Out"
+              - 'navigation "Step 5: Try It Out" [ref=e107]':
+                - list [ref=e108]:
+                  - listitem [ref=e109]:
+                    - link "What's Happening Behind the Scenes" [ref=e110] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#whats-happening-behind-the-scenes
+                      - generic [ref=e111]: What's Happening Behind the Scenes
+            - listitem [ref=e112]:
+              - link "Anatomy of an A2UI Message" [ref=e113] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/#anatomy-of-an-a2ui-message
+                - generic [ref=e114]: Anatomy of an A2UI Message
+            - listitem [ref=e115]:
+              - link "Exploring Other Demos" [ref=e116] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/#exploring-other-demos
+                - generic [ref=e117]: Exploring Other Demos
+              - navigation "Exploring Other Demos" [ref=e118]:
+                - list [ref=e119]:
+                  - listitem [ref=e120]:
+                    - link "Component Gallery (No Agent Required)" [ref=e121] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#component-gallery-no-agent-required
+                      - generic [ref=e122]: Component Gallery (No Agent Required)
+                  - listitem [ref=e123]:
+                    - link "Other Languages and Frameworks" [ref=e124] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#other-languages-and-frameworks
+                      - generic [ref=e125]: Other Languages and Frameworks
+            - listitem [ref=e126]:
+              - link "What's Next?" [ref=e127] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/#whats-next
+                - generic [ref=e128]: What's Next?
+            - listitem [ref=e129]:
+              - link "Troubleshooting" [ref=e130] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/#troubleshooting
+                - generic [ref=e131]: Troubleshooting
+              - navigation "Troubleshooting" [ref=e132]:
+                - list [ref=e133]:
+                  - listitem [ref=e134]:
+                    - link "Port Already in Use" [ref=e135] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#port-already-in-use
+                      - generic [ref=e136]: Port Already in Use
+                  - listitem [ref=e137]:
+                    - link "API Key Issues" [ref=e138] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#api-key-issues
+                      - generic [ref=e139]: API Key Issues
+                  - listitem [ref=e140]:
+                    - link "Connection Errors on Startup" [ref=e141] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#connection-errors-on-startup
+                      - generic [ref=e142]: Connection Errors on Startup
+                  - listitem [ref=e143]:
+                    - link "Python / uv Issues" [ref=e144] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#python-uv-issues
+                      - generic [ref=e145]: Python / uv Issues
+                  - listitem [ref=e146]:
+                    - link "Still Having Issues?" [ref=e147] [cursor=pointer]:
+                      - /url: https://a2ui.org/quickstart/#still-having-issues
+                      - generic [ref=e148]: Still Having Issues?
+            - listitem [ref=e149]:
+              - link "Understanding the Demo Code" [ref=e150] [cursor=pointer]:
+                - /url: https://a2ui.org/quickstart/#understanding-the-demo-code
+                - generic [ref=e151]: Understanding the Demo Code
+        - article [ref=e153]:
+          - link "View source of this page" [ref=e154] [cursor=pointer]:
+            - /url: https://github.com/google/A2UI/raw/main/docs/quickstart.md
+            - img [ref=e155]
+          - 'heading "Quickstart: Run A2UI in 5 Minutes ¶" [level=1] [ref=e157]':
+            - text: "Quickstart: Run A2UI in 5 Minutes"
+            - link "¶" [ref=e158] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#quickstart-run-a2ui-in-5-minutes
+          - paragraph [ref=e159]: Get hands-on with A2UI by running the restaurant finder demo. This guide will have you experiencing agent-generated UI in less than 5 minutes.
+          - heading "What You'll Build ¶" [level=2] [ref=e160]:
+            - text: What You'll Build
+            - link "¶" [ref=e161] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#what-youll-build
+          - paragraph [ref=e162]: "By the end of this quickstart, you'll have:"
+          - list [ref=e163]:
+            - listitem [ref=e164]: A running web app with A2UI Lit renderer.
+            - listitem [ref=e165]: A Gemini-powered agent that generates dynamic UIs.
+            - listitem [ref=e166]: An interactive restaurant finder with form generation, time selection, and confirmation flows.
+            - listitem [ref=e167]: Understanding of how A2UI messages flow from agent to UI.
+          - heading "Prerequisites ¶" [level=2] [ref=e168]:
+            - text: Prerequisites
+            - link "¶" [ref=e169] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#prerequisites
+          - paragraph [ref=e170]: "Before you begin, make sure you have:"
+          - list [ref=e171]:
+            - listitem [ref=e172]:
+              - strong [ref=e173]: Node.js
+              - text: (v18 or later) —
+              - link "Download here" [ref=e174] [cursor=pointer]:
+                - /url: https://nodejs.org/
+            - listitem [ref=e175]:
+              - strong [ref=e176]: uv
+              - text: (Python package manager) —
+              - link "Install here" [ref=e177] [cursor=pointer]:
+                - /url: https://docs.astral.sh/uv/getting-started/installation/
+              - text: (used to run the Python agent backend)
+            - listitem [ref=e178]:
+              - strong [ref=e179]: A Gemini API key
+              - text: —
+              - link "Get one free from Google AI Studio" [ref=e180] [cursor=pointer]:
+                - /url: https://aistudio.google.com/apikey
+          - paragraph [ref=e181]: "WARNING: Security Notice"
+          - paragraph [ref=e182]: This demo runs an A2A agent that uses Gemini to generate A2UI responses. The agent has access to your API key and will make requests to Google's Gemini API. Always review agent code before running it in production environments.
+          - 'heading "Step 1: Clone the Repository ¶" [level=2] [ref=e183]':
+            - text: "Step 1: Clone the Repository"
+            - link "¶" [ref=e184] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#step-1-clone-the-repository
+          - generic [ref=e186]:
+            - navigation [ref=e187]:
+              - button "Toggle line selection" [ref=e188] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e189] [cursor=pointer]
+            - code [ref=e190]:
+              - generic [ref=e191]: git clone https://github.com/google/a2ui.git
+              - generic [ref=e192]: cd a2ui
+          - 'heading "Step 2: Set Your API Key ¶" [level=2] [ref=e193]':
+            - text: "Step 2: Set Your API Key"
+            - link "¶" [ref=e194] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#step-2-set-your-api-key
+          - paragraph [ref=e195]: "Export your Gemini API key as an environment variable:"
+          - generic [ref=e197]:
+            - navigation [ref=e198]:
+              - button "Toggle line selection" [ref=e199] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e200] [cursor=pointer]
+            - code [ref=e201]:
+              - generic [ref=e202]: export GEMINI_API_KEY="your_gemini_api_key_here"
+          - 'heading "Step 3: Navigate to the Lit Client Samples Directory ¶" [level=2] [ref=e203]':
+            - text: "Step 3: Navigate to the Lit Client Samples Directory"
+            - link "¶" [ref=e204] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#step-3-navigate-to-the-lit-client-samples-directory
+          - paragraph [ref=e205]:
+            - text: The client application source code is located in
+            - code [ref=e206]: samples/client/lit/shell
+            - text: ". Navigate to the parent samples directory to run the demo:"
+          - generic [ref=e208]:
+            - navigation [ref=e209]:
+              - button "Toggle line selection" [ref=e210] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e211] [cursor=pointer]
+            - code [ref=e212]:
+              - generic [ref=e213]: cd samples/client/lit
+          - 'heading "Step 4: Install and Run ¶" [level=2] [ref=e214]':
+            - text: "Step 4: Install and Run"
+            - link "¶" [ref=e215] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#step-4-install-and-run
+          - paragraph [ref=e216]: "Run the one-command demo launcher:"
+          - generic [ref=e218]:
+            - navigation [ref=e219]:
+              - button "Toggle line selection" [ref=e220] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e221] [cursor=pointer]
+            - code [ref=e222]:
+              - generic [ref=e223]: npm run demo:restaurant
+          - paragraph [ref=e224]: "This command will:"
+          - list [ref=e225]:
+            - listitem [ref=e226]: Install all dependencies
+            - listitem [ref=e227]: Build the A2UI renderer
+            - listitem [ref=e228]: Start the A2A restaurant finder agent (Python backend)
+            - listitem [ref=e229]: Launch the development server
+            - listitem [ref=e230]:
+              - text: Open your browser to
+              - code [ref=e231]: http://localhost:5173
+          - paragraph [ref=e232]:
+            - text: The source code for the Restaurant Finder agent is located in
+            - link "samples/agent/adk/restaurant_finder" [ref=e233] [cursor=pointer]:
+              - /url: https://github.com/google/A2UI/blob/main/samples/agent/adk/restaurant_finder
+              - code [ref=e234]: samples/agent/adk/restaurant_finder
+            - text: .
+          - heading "Running Manually (Alternative) ¶" [level=3] [ref=e235]:
+            - text: Running Manually (Alternative)
+            - link "¶" [ref=e236] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#running-manually-alternative
+          - paragraph [ref=e237]: "If you prefer to run the agent and client in separate terminals, or need to troubleshoot:"
+          - paragraph [ref=e238]:
+            - strong [ref=e239]: "1. Run the Agent:"
+          - generic [ref=e241]:
+            - navigation [ref=e242]:
+              - button "Toggle line selection" [ref=e243] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e244] [cursor=pointer]
+            - code [ref=e245]:
+              - generic [ref=e246]: cd samples/agent/adk/restaurant_finder
+              - generic [ref=e247]: uv run .
+          - paragraph [ref=e248]:
+            - strong [ref=e249]: "2. Run the Client:"
+          - generic [ref=e251]:
+            - navigation [ref=e252]:
+              - button "Toggle line selection" [ref=e253] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e254] [cursor=pointer]
+            - code [ref=e255]:
+              - generic [ref=e256]: cd samples/client/lit/shell
+              - generic [ref=e257]: npm run dev
+          - paragraph [ref=e258]: "NOTE: Demo Running"
+          - paragraph [ref=e259]: If everything worked, you should see the web app in your browser. The agent is now ready to generate UI!
+          - 'heading "Step 5: Try It Out ¶" [level=2] [ref=e260]':
+            - text: "Step 5: Try It Out"
+            - link "¶" [ref=e261] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#step-5-try-it-out
+          - paragraph [ref=e262]: "In the web app, try these prompts:"
+          - list [ref=e263]:
+            - listitem [ref=e264]:
+              - strong [ref=e265]: "\"Book a table for 2\""
+              - text: "- Watch the agent generate a reservation form"
+            - listitem [ref=e266]:
+              - strong [ref=e267]: "\"Find Italian restaurants near me\""
+              - text: "- See dynamic search results"
+            - listitem [ref=e268]:
+              - strong [ref=e269]: "\"What are your hours?\""
+              - text: "- Experience different UI layouts for different intents"
+          - heading "What's Happening Behind the Scenes ¶" [level=3] [ref=e270]:
+            - text: What's Happening Behind the Scenes
+            - link "¶" [ref=e271] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#whats-happening-behind-the-scenes
+          - generic [ref=e273]:
+            - navigation [ref=e274]:
+              - button "Toggle line selection" [ref=e275] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e276] [cursor=pointer]
+            - code [ref=e277]:
+              - generic [ref=e278]: ┌─────────────┐ ┌──────────────┐ ┌────────────────┐
+              - generic [ref=e279]: │ You Type │────────>│ A2A Agent │────────>│ Gemini API │
+              - generic [ref=e280]: │ a Message │ │ (Python) │ │ (LLM) │
+              - generic [ref=e281]: └─────────────┘ └──────────────┘ └────────────────┘
+              - generic [ref=e282]: │ │
+              - generic [ref=e283]: │ Generates A2UI JSON │
+              - generic [ref=e284]: │<────────────────────────┘
+              - generic [ref=e285]: │
+              - generic [ref=e286]: │ Streams JSONL messages
+              - generic [ref=e287]: v
+              - generic [ref=e288]: ┌──────────────┐
+              - generic [ref=e289]: │ Web App │
+              - generic [ref=e290]: │ (A2UI Lit │
+              - generic [ref=e291]: │ Renderer) │
+              - generic [ref=e292]: └──────────────┘
+              - generic [ref=e293]: │
+              - generic [ref=e294]: │ Renders native components
+              - generic [ref=e295]: v
+              - generic [ref=e296]: ┌──────────────┐
+              - generic [ref=e297]: │ Your UI │
+              - generic [ref=e298]: └──────────────┘
+          - list [ref=e299]:
+            - listitem [ref=e300]:
+              - strong [ref=e301]: You send a message
+              - text: via the web UI
+            - listitem [ref=e302]:
+              - strong [ref=e303]: The A2A agent
+              - text: receives it and sends the conversation to Gemini
+            - listitem [ref=e304]:
+              - strong [ref=e305]: Gemini generates
+              - text: A2UI JSON messages describing the UI
+            - listitem [ref=e306]:
+              - strong [ref=e307]: The A2A agent streams
+              - text: these messages back to the web app
+            - listitem [ref=e308]:
+              - strong [ref=e309]: The A2UI renderer
+              - text: converts them into native web components
+            - listitem [ref=e310]:
+              - strong [ref=e311]: You see the UI
+              - text: rendered in your browser
+          - heading "Anatomy of an A2UI Message ¶" [level=2] [ref=e312]:
+            - text: Anatomy of an A2UI Message
+            - link "¶" [ref=e313] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#anatomy-of-an-a2ui-message
+          - paragraph [ref=e314]: "Let's peek at what the agent is sending. Here's a simplified example of the JSON messages:"
+          - generic [ref=e315]:
+            - radio "v0.8 (Stable)" [checked]
+            - radio "v0.9 (Draft)"
+            - generic [ref=e316]:
+              - link "v0.8 (Stable)" [ref=e318] [cursor=pointer]:
+                - /url: "#v08-stable"
+              - link "v0.9 (Draft)" [ref=e320] [cursor=pointer]:
+                - /url: "#v09-draft"
+            - generic [ref=e322]:
+              - paragraph [ref=e323]:
+                - strong [ref=e324]: "Defining the UI:"
+              - generic [ref=e326]:
+                - navigation [ref=e327]:
+                  - button "Toggle line selection" [ref=e328] [cursor=pointer]
+                  - button "Copy to clipboard" [ref=e329] [cursor=pointer]
+                - code [ref=e330]:
+                  - generic [ref=e331]: "{\"surfaceUpdate\": {\"surfaceId\": \"main\", \"components\": ["
+                  - generic [ref=e332]: "{\"id\": \"header\", \"component\": {\"Text\": {\"text\": {\"literalString\": \"Book Your Table\"}, \"usageHint\": \"h1\"}}},"
+                  - generic [ref=e333]: "{\"id\": \"date-picker\", \"component\": {\"DateTimeInput\": {\"label\": {\"literalString\": \"Select Date\"}, \"value\": {\"path\": \"/reservation/date\"}, \"enableDate\": true}}},"
+                  - generic [ref=e334]: "{\"id\": \"submit-text\", \"component\": {\"Text\": {\"text\": {\"literalString\": \"Confirm Reservation\"}}}},"
+                  - generic [ref=e335]: "{\"id\": \"submit-btn\", \"component\": {\"Button\": {\"child\": \"submit-text\", \"action\": {\"name\": \"confirm_booking\"}}}}"
+                  - generic [ref=e336]: "]}}"
+              - paragraph [ref=e337]:
+                - strong [ref=e338]: "Populating data:"
+              - generic [ref=e340]:
+                - navigation [ref=e341]:
+                  - button "Toggle line selection" [ref=e342] [cursor=pointer]
+                  - button "Copy to clipboard" [ref=e343] [cursor=pointer]
+                - code [ref=e344]:
+                  - generic [ref=e345]: "{\"dataModelUpdate\": {\"surfaceId\": \"main\", \"contents\": ["
+                  - generic [ref=e346]: "{\"key\": \"reservation\", \"valueMap\": ["
+                  - generic [ref=e347]: "{\"key\": \"date\", \"valueString\": \"2025-12-15\"},"
+                  - generic [ref=e348]: "{\"key\": \"time\", \"valueString\": \"19:00\"},"
+                  - generic [ref=e349]: "{\"key\": \"guests\", \"valueInt\": 2}"
+                  - generic [ref=e350]: "]}"
+                  - generic [ref=e351]: "]}}"
+              - paragraph [ref=e352]:
+                - strong [ref=e353]: "Signaling render:"
+              - generic [ref=e355]:
+                - navigation [ref=e356]:
+                  - button "Toggle line selection" [ref=e357] [cursor=pointer]
+                  - button "Copy to clipboard" [ref=e358] [cursor=pointer]
+                - code [ref=e359]:
+                  - generic [ref=e360]: "{\"beginRendering\": {\"surfaceId\": \"main\", \"root\": \"header\"}}"
+            - button [ref=e361] [cursor=pointer]
+            - button [ref=e362] [cursor=pointer]
+          - paragraph [ref=e363]: "TIP: It's Just JSON"
+          - paragraph [ref=e364]: Notice how readable and structured this is? LLMs can generate this easily, and it's safe to transmit and render—no code execution required.
+          - heading "Exploring Other Demos ¶" [level=2] [ref=e365]:
+            - text: Exploring Other Demos
+            - link "¶" [ref=e366] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#exploring-other-demos
+          - paragraph [ref=e367]: "The repository includes several other demos:"
+          - heading "Component Gallery (No Agent Required) ¶" [level=3] [ref=e368]:
+            - text: Component Gallery (No Agent Required)
+            - link "¶" [ref=e369] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#component-gallery-no-agent-required
+          - paragraph [ref=e370]: "See all available A2UI components:"
+          - generic [ref=e372]:
+            - navigation [ref=e373]:
+              - button "Toggle line selection" [ref=e374] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e375] [cursor=pointer]
+            - code [ref=e376]:
+              - generic [ref=e377]: npm start -- gallery
+          - paragraph [ref=e378]: This runs a client-only demo showcasing every standard component (Card, Button, TextField, Timeline, etc.) with live examples and code samples.
+          - heading "Other Languages and Frameworks ¶" [level=3] [ref=e379]:
+            - text: Other Languages and Frameworks
+            - link "¶" [ref=e380] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#other-languages-and-frameworks
+          - paragraph [ref=e381]:
+            - text: While this guide uses the Lit client as an example, A2UI provides samples for other popular frameworks in the
+            - code [ref=e382]: samples/client
+            - text: "directory:"
+          - list [ref=e383]:
+            - listitem [ref=e384]:
+              - strong [ref=e385]: Angular
+              - text: ":"
+              - code [ref=e386]: samples/client/angular
+            - listitem [ref=e387]:
+              - strong [ref=e388]: React
+              - text: ":"
+              - code [ref=e389]: samples/client/react
+          - paragraph [ref=e390]:
+            - text: Explore the
+            - link "samples/client" [ref=e391] [cursor=pointer]:
+              - /url: https://github.com/google/A2UI/blob/main/samples/client
+            - text: directory to see all available client implementations.
+          - heading "What's Next? ¶" [level=2] [ref=e392]:
+            - text: What's Next?
+            - link "¶" [ref=e393] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#whats-next
+          - paragraph [ref=e394]: "Now that you've seen A2UI in action, you're ready to:"
+          - list [ref=e395]:
+            - listitem [ref=e396]:
+              - strong [ref=e397]:
+                - link "Learn Core Concepts" [ref=e398] [cursor=pointer]:
+                  - /url: https://a2ui.org/concepts/overview/
+              - text: ": Understand surfaces, components, and data binding"
+            - listitem [ref=e399]:
+              - strong [ref=e400]:
+                - link "Set Up Your Own Client" [ref=e401] [cursor=pointer]:
+                  - /url: https://a2ui.org/guides/client-setup/
+              - text: ": Integrate A2UI into your own app"
+            - listitem [ref=e402]:
+              - strong [ref=e403]:
+                - link "Build an Agent" [ref=e404] [cursor=pointer]:
+                  - /url: https://a2ui.org/guides/agent-development/
+              - text: ": Create agents that generate A2UI responses"
+            - listitem [ref=e405]:
+              - strong [ref=e406]:
+                - link "Explore the Protocol" [ref=e407] [cursor=pointer]:
+                  - /url: https://a2ui.org/reference/messages/
+              - text: ": Dive into the technical specification"
+          - heading "Troubleshooting ¶" [level=2] [ref=e408]:
+            - text: Troubleshooting
+            - link "¶" [ref=e409] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#troubleshooting
+          - heading "Port Already in Use ¶" [level=3] [ref=e410]:
+            - text: Port Already in Use
+            - link "¶" [ref=e411] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#port-already-in-use
+          - paragraph [ref=e412]: If port 5173 is already in use, the dev server will automatically try the next available port. Check the terminal output for the actual URL.
+          - heading "API Key Issues ¶" [level=3] [ref=e413]:
+            - text: API Key Issues
+            - link "¶" [ref=e414] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#api-key-issues
+          - paragraph [ref=e415]: "If you see errors about missing API keys:"
+          - list [ref=e416]:
+            - listitem [ref=e417]:
+              - text: "Verify the key is exported:"
+              - code [ref=e418]: echo $GEMINI_API_KEY
+            - listitem [ref=e419]:
+              - text: Make sure it's a valid Gemini API key from
+              - link "Google AI Studio" [ref=e420] [cursor=pointer]:
+                - /url: https://aistudio.google.com/apikey
+            - listitem [ref=e421]:
+              - text: "Try re-exporting:"
+              - code [ref=e422]: export GEMINI_API_KEY="your_key"
+          - heading "Connection Errors on Startup ¶" [level=3] [ref=e423]:
+            - text: Connection Errors on Startup
+            - link "¶" [ref=e424] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#connection-errors-on-startup
+          - paragraph [ref=e425]:
+            - text: If you see
+            - code [ref=e426]: ERR_CONNECTION_REFUSED
+            - text: errors when the browser opens,
+            - strong [ref=e427]: don't worry
+            - text: — this is a known race condition (
+            - link "#587" [ref=e428] [cursor=pointer]:
+              - /url: https://github.com/google/A2UI/issues/587
+            - text: ). The web app starts faster than the Python agent backend. Just wait a few seconds and refresh the page.
+          - heading "Python / uv Issues ¶" [level=3] [ref=e429]:
+            - text: Python / uv Issues
+            - link "¶" [ref=e430] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#python-uv-issues
+          - paragraph [ref=e431]:
+            - text: The demo agents require
+            - link "uv" [ref=e432] [cursor=pointer]:
+              - /url: https://docs.astral.sh/uv/
+            - text: to run. If you see
+            - code [ref=e433]: "uv: command not found"
+            - text: ":"
+          - generic [ref=e435]:
+            - navigation [ref=e436]:
+              - button "Toggle line selection" [ref=e437] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e438] [cursor=pointer]
+            - code [ref=e439]:
+              - generic [ref=e440]: "# Install uv"
+              - generic [ref=e441]: curl -LsSf https://astral.sh/uv/install.sh | sh
+              - generic [ref=e443]: "# Verify"
+              - generic [ref=e444]: uv --version
+          - paragraph [ref=e445]: "If you encounter other Python errors:"
+          - generic [ref=e447]:
+            - navigation [ref=e448]:
+              - button "Toggle line selection" [ref=e449] [cursor=pointer]
+              - button "Copy to clipboard" [ref=e450] [cursor=pointer]
+            - code [ref=e451]:
+              - generic [ref=e452]: "# Make sure Python 3.10+ is available"
+              - generic [ref=e453]: python3 --version
+              - generic [ref=e455]: "# Try running the agent manually"
+              - generic [ref=e456]: cd samples/agent/adk/restaurant_finder
+              - generic [ref=e457]: uv run .
+          - heading "Still Having Issues? ¶" [level=3] [ref=e458]:
+            - text: Still Having Issues?
+            - link "¶" [ref=e459] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#still-having-issues
+          - list [ref=e460]:
+            - listitem [ref=e461]:
+              - text: Check the
+              - link "GitHub Issues" [ref=e462] [cursor=pointer]:
+                - /url: https://github.com/google/a2ui/issues
+            - listitem [ref=e463]:
+              - text: Review the
+              - link "samples/client/lit/README.md" [ref=e464] [cursor=pointer]:
+                - /url: https://github.com/google/A2UI/blob/main/samples/client/lit
+            - listitem [ref=e465]: Join the community discussions
+          - heading "Understanding the Demo Code ¶" [level=2] [ref=e466]:
+            - text: Understanding the Demo Code
+            - link "¶" [ref=e467] [cursor=pointer]:
+              - /url: https://a2ui.org/quickstart/#understanding-the-demo-code
+          - paragraph [ref=e468]: "Want to see how it works? Check out:"
+          - list [ref=e469]:
+            - listitem [ref=e470]:
+              - strong [ref=e471]: Agent Code
+              - text: ":"
+              - code [ref=e472]: samples/agent/adk/restaurant_finder/
+              - text: — The Python A2A agent
+            - listitem [ref=e473]:
+              - strong [ref=e474]: Client Code
+              - text: ":"
+              - code [ref=e475]: samples/client/lit/
+              - text: — The Lit web client with A2UI renderer
+            - listitem [ref=e476]:
+              - strong [ref=e477]: A2UI Renderers
+              - text: ":"
+              - code [ref=e478]: renderers/lit/
+              - text: (Lit) and
+              - code [ref=e479]: renderers/web_core/
+              - text: (framework-agnostic core)
+          - paragraph [ref=e480]: Each directory has its own README with detailed documentation.
+          - separator [ref=e481]
+          - paragraph [ref=e482]:
+            - strong [ref=e483]: Congratulations!
+            - text: You've successfully run your first A2UI application. You've seen how an AI agent can generate rich, interactive UIs that render natively in a web application—all through safe, declarative JSON messages.
+      - button "Back to top":
+        - img
+        - text: Back to top
+    - contentinfo [ref=e484]:
+      - navigation "Footer" [ref=e485]:
+        - 'link "Previous: How Does A2UI Compare?" [ref=e486] [cursor=pointer]':
+          - /url: https://a2ui.org/introduction/agent-ui-ecosystem/
+          - img [ref=e488]
+          - generic [ref=e490]:
+            - text: Previous
+            - generic [ref=e491]: How Does A2UI Compare?
+        - 'link "Next: A2UI Composer ⭐" [ref=e492] [cursor=pointer]':
+          - /url: https://a2ui.org/composer/
+          - generic [ref=e493]:
+            - text: Next
+            - generic [ref=e494]: A2UI Composer ⭐
+          - img [ref=e496]
+      - generic [ref=e500]:
+        - generic [ref=e501]:
+          - text: Copyright Google 2025 |
+          - link "Terms" [ref=e502] [cursor=pointer]:
+            - /url: //policies.google.com/terms
+          - text: "|"
+          - link "Privacy" [ref=e503] [cursor=pointer]:
+            - /url: //policies.google.com/privacy
+          - text: "|"
+          - link "Manage cookies" [ref=e504] [cursor=pointer]:
+            - /url: https://a2ui.org/quickstart/#__consent
+        - text: Made with
+        - link "Material for MkDocs" [ref=e505] [cursor=pointer]:
+          - /url: https://squidfunk.github.io/mkdocs-material/
+  - progressbar
