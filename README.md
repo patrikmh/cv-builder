@@ -45,3 +45,4 @@ API at http://localhost:8000, Docs at http://localhost:8000/docs
 | ATS | Job description matching, keyword optimization |
 
 See [SPEC.md](SPEC.md) for the full specification.
+# cv-builder
